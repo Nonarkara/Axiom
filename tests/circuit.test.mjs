@@ -172,8 +172,10 @@ test('a quote is never the same sentence as the claim above it', () => {
   // The rebuild once wrote each note into its own quote slot, so every stop
   // printed the same sentence twice in a row. Distinctness is the whole point
   // of having a quote.
+  // Search within the circuit section (after stageSect) to avoid ARCHITECTURES collisions.
+  const circuitStart = appSource.indexOf('stageSect: {');
   for (const key of ['osaka', 'sh', 'leap', 'sg', 'tpe', 'bkk']) {
-    const block = balancedBlock(appSource, appSource.indexOf(`${key}: {`));
+    const block = balancedBlock(appSource, appSource.indexOf(`${key}: {`, circuitStart));
     const note = block.match(/note:\s*'((?:[^'\\]|\\.)*)'/)?.[1];
     const quote = block.match(/quote:\s*'((?:[^'\\]|\\.)*)'/)?.[1];
     assert.ok(note && quote, `${key}: needs both a note and a quote`);

@@ -1557,21 +1557,21 @@
   overflow: auto;
   overscroll-behavior: contain;
 }
-#hero .hero-copy { gap: 8px; flex: 0 0 auto; }
+#hero .hero-copy { gap: 6px; flex: 0 0 auto; }
 #hero .hero-title {
-  font-size: clamp(36px, 3.8vw, 60px);
+  font-size: clamp(32px, 3.5vw, 56px);
   font-weight: 600;
   letter-spacing: var(--tr-display);
-  line-height: 1.05;
+  line-height: 1.08;
   color: var(--ink);
 }
 #hero .hero-title em { font-style: normal; color: var(--accent); }
 #hero .hero-line-accent { min-height: 1.08em; color: var(--accent); }
-#hero .hero-subtitle { font-size: 14px; line-height: 1.4; color: var(--ink); opacity: 1; }
+#hero .hero-subtitle { font-size: 13px; line-height: 1.35; color: var(--ink); opacity: 1; }
 #hero .hero-badge { padding: 0; background: none; color: var(--accent); }
 #hero .hero-badge-dot { background: var(--accent); }
-#hero .hero-actions { margin: 0; gap: 6px; }
-#hero .hero-actions .btn { padding: 6px 8px; font-size: 12px; }
+#hero .hero-actions { margin: 0; gap: 4px; }
+#hero .hero-actions .btn { padding: 5px 8px; font-size: 12px; }
 #hero .hero-node-strip { flex: 0 0 auto; }
 /* Two columns of content-sized pills. Long scopes wrap inside a capped
    measure so both columns always fit the narrow instrument panel — no pill
@@ -1582,11 +1582,11 @@
   justify-content: start;
   justify-items: start;
   align-items: start;
-  gap: 8px;
+  gap: 6px;
 }
-#hero .hero-node { padding: 4px 6px; min-height: 44px; background: transparent; color: var(--ink); border-color: var(--line); }
+#hero .hero-node { padding: 3px 6px; min-height: 40px; background: transparent; color: var(--ink); border-color: var(--line); }
 #hero .hero-node.is-active { background: var(--accent); color: var(--paper); }
-#hero .hero-node-name { font-size: 12px; }
+#hero .hero-node-name { font-size: 11px; }
 #hero .hero-node-meta { max-width: 160px; overflow-wrap: anywhere; }
 
 /* A panel too narrow for two pill columns takes one — every theatre stays
@@ -1628,10 +1628,10 @@
   #heroMap { position: relative; grid-area: map; inset: auto; width: 100%; }
   #hero .hero-map-space { height: 56svh; }
   #hero .hero-content { overflow: visible; }
-  #hero .hero-title { font-size: 34px; }
+  #hero .hero-title { font-size: 30px; }
   /* Compact node pills on phone so primary action stays in first screen */
   #hero .hero-node-strip-scroller { gap: 4px; }
-  #hero .hero-node { min-height: 32px; padding: 2px 6px; }
+  #hero .hero-node { min-height: 40px; padding: 3px 6px; }
   #hero .hero-node-name { font-size: 11px; }
   #hero .hero-node-meta { display: none; }
   #hero .sat-hud { justify-self: start; }

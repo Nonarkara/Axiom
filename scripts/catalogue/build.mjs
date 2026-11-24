@@ -133,17 +133,18 @@ function bookCatalogue() {
   });
 }
 
-/** The reading room states every architecture field, even an empty one. */
+/** The reading room states architecture fields that have a value. */
 function bookArch(arch) {
-  return {
-    ver: arch.ver || '',
-    inputs: arch.inputs || [],
-    core: arch.core,
-    outputs: arch.outputs || [],
-    foot: arch.foot || '',
-    stack: arch.stack || [],
-    ai: arch.ai || '',
-  };
+  const out = {};
+  if (arch.ver) out.ver = arch.ver;
+  if (arch.checked_at) out.checked_at = arch.checked_at;
+  if (arch.inputs) out.inputs = arch.inputs;
+  if (arch.core) out.core = arch.core;
+  if (arch.outputs) out.outputs = arch.outputs;
+  if (arch.foot) out.foot = arch.foot;
+  if (arch.stack) out.stack = arch.stack;
+  if (arch.ai) out.ai = arch.ai;
+  return out;
 }
 
 /** The main site states only the architecture fields that have a value. */
@@ -364,7 +365,9 @@ function cellMarkup(system) {
     `${indent}  <div class="sys-cell__body">`,
     `${indent}    <div class="sys-cell__name" data-i18n="panels.${system.panelsKey}.name">${htmlEscape(name)}</div>`,
     `${indent}    <div class="sys-cell__cat" data-i18n="cats.${system.catKey}">${htmlEscape(system.copy.en.cat)}</div>`,
-    `${indent}    <div class="sys-cell__lede" data-i18n="panels.${system.panelsKey}.lede">${htmlEscape(system.copy.en.lede)}</div>`,
+    `${indent}    <details class="sys-cell__lede-wrap">`,
+    `${indent}      <summary class="sys-cell__lede-summary" data-i18n="panels.${system.panelsKey}.lede">${htmlEscape(system.copy.en.lede)}</summary>`,
+    `${indent}    </details>`,
     `${indent}    <span class="sys-cell__link"><span data-i18n="panels.${system.panelsKey}.cta">${htmlEscape(system.copy.en.cta)}</span> <span class="tri">▸</span></span>`,
     `${indent}  </div>`,
   ].join('\n');

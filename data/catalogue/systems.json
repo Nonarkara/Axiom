@@ -279,7 +279,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.4.1",
         "inputs": [
           "NASA FIRMS",
           "GISTDA",
@@ -442,7 +441,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "AQI sensors",
           "Weather",
@@ -533,7 +531,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "3D city mesh",
           "Satellite",
@@ -626,7 +623,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.2.0",
         "inputs": [
           "Truck GPS",
           "Port traffic",
@@ -717,7 +713,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "3.1.2",
         "inputs": [
           "Transit",
           "Public safety",
@@ -857,7 +852,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.8.0",
         "inputs": [
           "Traffic cameras",
           "Flood sensors",
@@ -1014,7 +1008,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.0.1",
         "inputs": [
           "IMPACT events",
           "Flood gauges",
@@ -1108,7 +1101,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.3.0",
         "inputs": [
           "Foreign exchange",
           "Flights",
@@ -1314,7 +1306,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.4.2",
         "inputs": [
           "Traffic",
           "Incidents",
@@ -1462,7 +1453,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.5.0",
         "inputs": [
           "Weather",
           "Marine state",
@@ -1607,7 +1597,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.3.1",
         "inputs": [
           "Traffic",
           "Incidents",
@@ -1701,7 +1690,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "0.1.0",
         "inputs": [
           "3D city model",
           "Satellite layers",
@@ -1793,7 +1781,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "5.0.0",
         "inputs": [
           "City name",
           "Whatever data exists",
@@ -1917,7 +1904,7 @@
       }
     },
     {
-      "id": "air-dnd",
+      "id": "airdash",
       "cluster": "City Dashboards",
       "idx": "27",
       "panelsKey": "p27",
@@ -1925,7 +1912,7 @@
       "status": "live",
       "statusLabel": "Live",
       "href": "https://air.nonarkara.org/",
-      "domId": null,
+      "domId": "airdash",
       "variant": "link",
       "edition": null,
       "image": {
@@ -1937,7 +1924,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "3.0.0",
         "inputs": [
           "PM2.5 ground obs",
           "CAMS satellite",
@@ -2029,7 +2015,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "OSM buildings",
           "Terrain DEM",
@@ -2127,7 +2112,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Fine Arts register",
           "9 heritage quarters",
@@ -2223,7 +2207,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Jakarta Satu",
           "BMKG bulletins",
@@ -2452,7 +2435,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "3.0.0",
         "inputs": [
           "Traffy Fondue reports",
           "BMA open data",
@@ -2617,7 +2599,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.0.0",
         "inputs": [
           "TMD",
           "NASA FIRMS",
@@ -2780,7 +2761,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "3.2.0",
         "inputs": [
           "157 cities",
           "5 livability pillars",
@@ -2919,7 +2899,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.6.1",
         "inputs": [
           "Middle East",
           "Indo-Pacific",
@@ -3014,7 +2993,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "SE Asia",
           "East Asia",
@@ -3109,7 +3087,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Worldwide ADS-B",
           "Worldwide AIS",
@@ -3202,7 +3179,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.1.0",
         "inputs": [
           "Multi-source news",
           "OSINT feeds",
@@ -3341,7 +3317,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.0.0",
         "inputs": [
           "SET / MAI",
           "US markets",
@@ -3485,7 +3460,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Market lake",
           "Stock search",
@@ -3647,7 +3621,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "6.0.0",
         "inputs": [
           "Myanmar frontier",
           "Cambodia frontier",
@@ -3743,7 +3716,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Anchor Strategy v1.1",
           "Economic Clusters V2",
@@ -3842,7 +3814,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.0.3",
         "inputs": [
           "174 urban areas",
           "7 Smart City pillars",
@@ -3931,7 +3902,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "GPS tracking",
           "Passenger telemetry",
@@ -4070,7 +4040,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.1.0",
         "inputs": [
           "Telegram reports",
           "LINE reports",
@@ -4224,7 +4193,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.1.0",
         "inputs": [
           "21 NBTC-licensed channels",
           "EPG feed",
@@ -4434,7 +4402,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "2017 Thai Constitution",
           "279 Sections",
@@ -4531,7 +4498,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.0.0",
         "inputs": [
           "125 verified startups",
           "7 smart-city domains",
@@ -4889,7 +4855,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "0.1.0",
         "inputs": [
           "Field notes",
           "City systems",
@@ -4980,7 +4945,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Decision question",
           "Personal journals",
@@ -5126,7 +5090,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Employees",
           "Projects",
@@ -5266,7 +5229,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.6.0",
         "inputs": [
           "Obsidian vault",
           "MCP server configs",
@@ -5405,7 +5367,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Real AI tasks",
           "User attempts",
@@ -5495,7 +5456,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.2.0",
         "inputs": [
           "134 ASCN projects",
           "38 cities",
@@ -5686,7 +5646,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "SME balance sheet",
           "Income statement",
@@ -5783,7 +5742,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Sensor network specs",
           "Drainage logic",
@@ -5875,7 +5833,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Pitch decks",
           "Financial statements",
@@ -6185,7 +6142,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Research trainers",
           "Classic carts",
@@ -6276,7 +6232,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.1.0",
         "inputs": [
           "Thai tax invoices",
           "Receipts",
@@ -6420,7 +6375,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.4.0",
         "inputs": [
           "Your draft",
           "Source language",
@@ -6510,7 +6464,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "News feeds",
           "Substack radar",
@@ -6602,7 +6555,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "URLs",
           "Your question",
@@ -6692,7 +6644,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Reference tables",
           "Auction comps",
@@ -6783,7 +6734,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Floor plan / underlay",
           "Site latitude",
@@ -6879,7 +6829,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Machine survey",
           "Local RAM budget",
@@ -6976,7 +6925,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "2,311-building survey",
           "Treasury land value",
@@ -7071,7 +7019,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "3.0.0",
         "inputs": [
           "20 years fieldwork",
           "134 photographs",
@@ -7166,7 +7113,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "0.9.0",
         "inputs": [
           "PDFs",
           "links",
@@ -7622,7 +7568,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "2.1.0",
         "inputs": [
           "5-line DNA",
           "AGENTS.md",
@@ -7717,7 +7662,6 @@
         "crop": null
       },
       "arch": {
-        "ver": "1.0.0",
         "inputs": [
           "Two layers",
           "AGENTS.md",

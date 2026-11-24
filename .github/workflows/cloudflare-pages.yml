@@ -3,11 +3,24 @@ name: Deploy to Cloudflare Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - 'axiom DNA/**'
+      - '.qa/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'design/**'
+      - 'data/**'
   workflow_dispatch:
 
 permissions:
   contents: read
   deployments: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: true
 
 jobs:
   deploy:

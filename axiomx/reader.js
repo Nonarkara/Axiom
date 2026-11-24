@@ -1286,7 +1286,15 @@
       const cat = locSys.cat || entry.system.cat;
       const status = entry.system.status;
       const statusLabel = t('status.' + status, status);
-      const bits = [cat, entry.system.arch && entry.system.arch.ver ? 'v' + entry.system.arch.ver : ''].filter(Boolean);
+      let verBit = '';
+      if (entry.system.arch?.ver) {
+        verBit = 'v' + entry.system.arch.ver;
+        if (entry.system.arch?.checked_at) {
+          const d = new Date(entry.system.arch.checked_at);
+          verBit += ' · checked ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: '2-digit' });
+        }
+      }
+      const bits = [cat, verBit].filter(Boolean);
       if (bits.length) locatorMeta.append(bits.join('  ·  '));
       if (status) {
         if (bits.length) locatorMeta.append('  ·  ');

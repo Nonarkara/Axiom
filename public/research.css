@@ -37,7 +37,7 @@
 .research-preview { padding-inline: 5px; }
 .research-study { flex: 0 0 auto; min-width: 0; max-width: 100%; }
 .research-study[open] { flex-basis: 100%; width: 100%; }
-.research-study summary, .research-provenance summary { box-sizing: border-box; width: fit-content; max-width: 100%; min-height: 32px; padding-block: 6px; cursor: pointer; overflow-wrap: anywhere; }
+.research-study summary, .research-provenance summary { box-sizing: border-box; width: fit-content; max-width: 100%; min-height: 44px; padding-block: 6px; cursor: pointer; overflow-wrap: anywhere; }
 .research-study summary { display: flex; align-items: center; justify-content: center; width: 32px; list-style: none; }
 .research-study summary::-webkit-details-marker { display: none; }
 .research-study dl { max-width: 65ch; margin: 0 0 4px; }
@@ -87,8 +87,8 @@ body:has(.research-noscript) .shell { display: none; }
 body:has(.research-reader[open]) { overflow: hidden; }
 html[data-theme="dark"] .research-icon { filter: invert(1); }
 @media (max-width: 650px), (pointer: coarse) {
-  .research-filter select, .research-actions a, .research-study summary, .research-reader button { min-height: 44px; }
-  .research-actions a, .research-study summary { min-width: 44px; }
+  .research-filter select, .research-actions a, .research-study summary, .research-provenance summary, .research-reader button { min-height: 44px; }
+  .research-actions a, .research-study summary, .research-provenance summary { min-width: 44px; }
   .research-reader button { width: 44px; flex-basis: 44px; }
   .research-atlas .leaflet-control-zoom a { width: 44px !important; height: 44px !important; line-height: 44px !important; }
 }
