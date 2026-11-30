@@ -637,6 +637,8 @@
   });
 
   const stages = [
+    ['songdo', '11.26', 'Songdo', '2026.11.26', 'UNPOG · 10th Regional Symposium on Effective Governance and AI Transformation', 'Public institutions, innovation and cooperation for the 2030 Agenda.', 'images/songdo-unpog-2026.jpg', 'Dr. Non speaking at the UNPOG regional symposium in Songdo', []],
+    ['taoyuan', '11.24', 'Taoyuan', '2026.11.24', 'National Central University · 2026 SDG Impact Week', 'AI for Social Good · Workshop 5.', 'images/taoyuan-ncu-2026.jpg', 'Dr. Non leading an AI for Social Good workshop at National Central University in Taoyuan', []],
     ['bangkok', '11.16', 'Bangkok', '2026.11.16', 'EEC Never Stops · Exclusive Roundtable · InterContinental Bangkok', 'EECiti — the EEC\'s business core and smart livable city. Live, Work, Play across three provinces, on a 30–40 year horizon.', 'images/bangkok-eec-roundtable.jpg', 'Dr. Non at the EECO roundtable on EECiti, InterContinental Bangkok, 16 November 2026', [['8', 'Speakers'], ['3', 'Provinces'], ['30–40', 'Year horizon']]],
     ['osaka', '10.08', 'Osaka', '2026.10.08', 'Osaka Metropolitan University · Morinomiya', 'What happens after the pilot works — and why the constraint is institutional, not technical.', 'images/osaka-keynote.jpg', 'Dr. Non speaking at the Osaka Asia Roundtable 2026', [['3', 'Sessions'], ['7 min', 'On record'], ['4', 'Delegations']]],
     ['shanghai', '09.22', 'Shanghai', '2026.09.22', 'Tomorrow.City Shanghai 2026 · Zhangjiang Science Hall', 'Stop calling it a digital twin — call it God Mode. Raw speed, to cubic metres, to freeboard, to whether the water fits.', 'images/shanghai-stage-screen.jpg', 'Tomorrow.City Shanghai — FloodDash running live on the cube screen', [['4th', 'On this stage'], ['9', 'Data sources'], ['4', 'Takeaways']]],
@@ -647,12 +649,12 @@
 
   book.push(doc('stages', 'Stages', 'Proven in public', [
     { type: 'h', text: 'Proven in public' },
-    { type: 'lede', text: 'Six stages in 2026. Five had a system running live in the room — SLIC Index in Taipei, FloodDash in Singapore, Shanghai and Hong Kong, DEPA in Osaka. The sixth was a conversation in Bangkok.' },
+    { type: 'lede', text: 'Eight appearances in 2026: Taipei, Singapore, Hong Kong, Shanghai, Osaka, Bangkok, Taoyuan and Songdo.' },
     { type: 'plate', plate: 'stages' },
     { type: 'figs', rows: [
-      { v: '6', l: 'Stops', t: 'Bangkok, Osaka, Shanghai, Hong Kong, Singapore, Taipei.' },
-      { v: '6', l: 'Cities', t: 'One thesis, carried into a different room each time.' },
-      { v: '14', l: 'Photographs', t: 'From the stage, not from a stock library.' }
+      { v: '8', l: 'Stops', t: 'Songdo, Taoyuan, Bangkok, Osaka, Shanghai, Hong Kong, Singapore, Taipei.' },
+      { v: '8', l: 'Cities', t: 'One thesis, carried into a different room each time.' },
+      { v: '16', l: 'Photographs', t: 'From the stage, not from a stock library.' }
     ]},
     { type: 'rows', items: stages.map(function (row) {
       return { href: '#' + row[0], title: row[2], meta: row[3] + ' @ ' + row[4].split(' @ ')[0] };
@@ -869,7 +871,7 @@
       { k: 'Countries', v: 'Five. Bangkok, Phuket and the Gulf, Taipei, the Middle East, and Southeast Asia at scale.' },
       { k: 'Public sources', v: '247+ named feeds across the live systems. Each is credited inside the system that reads it.' },
       { k: 'Following', v: '112K on the FloodDash brief — in public, in Thai, since the first flood.' },
-      { k: 'Stages 2026', v: 'Five dated stops: Taipei, Singapore, Hong Kong, Shanghai, Osaka. Each carries the organiser’s date, not ours.' }
+      { k: 'Stages 2026', v: 'Eight dated stops: Taipei, Singapore, Hong Kong, Shanghai, Osaka, Bangkok, Taoyuan and Songdo.' }
     ]},
     { type: 'note', text: 'Case-specific observations are not a guarantee of the next one. Sandbox numbers are a reading, not a verdict.' }
   ]));
