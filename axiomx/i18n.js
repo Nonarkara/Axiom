@@ -365,7 +365,7 @@
           "lede": "Give it a city. It maps it with satellite and base layers, absorbs whatever data you have, starts synthesizing. v.5 — five cities live.",
           "cta": "Open live platform"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "Environmental Watch",
           "lede": "24/7 Thailand air quality and dust watch. Province ranking, 3-day CAMS-minus-rain forecast, top-5 at-risk and PM2.5 provinces, washout logic, national pattern donut — one surface. Every province reads the same air picture from the same public data.",
@@ -883,7 +883,7 @@
           "lede": "City Hub คือแพลตฟอร์มข่าวกรองเมืองที่ปรับใช้ซ้ำได้ — บอกชื่อเมือง ระบบแมปด้วยดาวเทียมและชั้นแผนที่ รับข้อมูลที่มีอยู่ เชื่อมต่อ API และเซ็นเซอร์ แล้วเริ่มสังเคราะห์ภาพรวม v.5 ห้าเมืองออนไลน์แล้ว: กรุงเทพฯ เชียงใหม่ ภูเก็ต สิงคโปร์ กูชิง",
           "cta": "เปิดแพลตฟอร์มสด"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "เฝ้าสิ่งแวดล้อม",
           "lede": "AirDash คือระบบเฝ้าคุณภาพอากาศและฝุ่นของไทย 24/7 — อันดับจังหวัดเสี่ยง 3 วัน พยากรณ์ CAMS ลบ rain washout, 5 จังหวัดเสี่ยง AT-risk และ PM2.5, donut รูปแบบทั้งประเทศ บนหน้าจอเดียว เพื่อให้ทุกจังหวัดอ่านภาพอากาศเดียวกันจากข้อมูลสาธารณะชุดเดียวกัน",
@@ -1401,7 +1401,7 @@
           "lede": "City Hub是可复用的城市智能平台——告诉它城市名字，它就用卫星和底图把它描出来，吸收你已有的任何数据，连接API和传感器，开始把点连成图谱。现在v.5，五座城市在线：曼谷、清迈、普吉、新加坡、古晋。",
           "cta": "打开在线平台"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "环境监测",
           "lede": "AirDash 是 24/7 泰国空气质量与粉尘监测——省份关注度排名、3 天 CAMS 减雨预报、AT-risk 与 PM2.5 前 5 省份、雨洗逻辑、全国模式环图，全部在一张界面上。让每个泰国省份从同一份公开数据看到同一张空气质量图。",
@@ -1919,7 +1919,7 @@
           "lede": "City Hub는 재사용 가능한 도시 인텔리전스 플랫폼 — 도시 이름을 주면 위성·베이스 레이어로 매핑하고 기존 데이터를 연결해 합성을 시작합니다. v.5, 5개 도시 라이브.",
           "cta": "라이브 플랫폼 열기"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "환경 모니터링",
           "lede": "AirDash는 24/7 태국 대기질·미세먼지 모니터링입니다 — 도별 순위, 3일 CAMS-강우 예보, AT 위험·PM2.5 상위 5개 도, 강우 정화 로직, 전국 패턴 도넛을 한 화면에.",
@@ -2437,7 +2437,7 @@
           "lede": "City Hubは再利用可能な都市インテリジェンスプラットフォーム — 都市名を入力すれば衛星・ベースレイヤーでマッピングし、既存データを接続して合成を開始します。v.5、5都市が稼働中。",
           "cta": "稼働中のプラットフォームを開く"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "環境モニタリング",
           "lede": "AirDashは24/7タイ大気質・ダスト監視です — 州別ランキング、3日CAMS-降雨予測、ATリスク・PM2.5上位5州、ウォッシュアウトロジック、全国パターンドーナツを1画面に。",
@@ -2955,7 +2955,7 @@
           "lede": "City Hub là nền tảng tình báo đô thị tái sử dụng — cho tên thành phố, nó lập bản đồ bằng lớp vệ tinh và nền, kết nối dữ liệu sẵn có và bắt đầu tổng hợp. v.5, năm thành phố đang chạy.",
           "cta": "Mở nền tảng đang chạy"
         },
-        "air-dnd": {
+        "airdash": {
           "name": "AirDash",
           "cat": "Giám sát môi trường",
           "lede": "AirDash là hệ thống giám sát chất lượng không khí và bụi 24/7 của Thái Lan — xếp hạng tỉnh, dự báo CAMS trừ mưa 3 ngày, top 5 tỉnh AT-risk và PM2.5, logic washout, donut mẫu quốc gia trên một mặt.",

@@ -311,3 +311,18 @@ test('every reading-room system has a measured route in the spatial baseline', a
   const missing = Array.from(systems, s => '/' + s.id).filter(r => !baseline.routes[r]);
   assert.deepEqual(missing, [], `sweep these routes and record them: ${missing.join(', ')}`);
 });
+
+// ---------------------------------------------------------------------------
+// Version hygiene: if a system exposes a version in its architecture block,
+// it must carry a checked_at timestamp so the rendered text can say
+// "v4.194.1 · checked 25 Nov" instead of a bare stale number.
+// The refresh script (scripts/catalogue/refresh-versions.mjs) writes both.
+// ---------------------------------------------------------------------------
+test('every system version has a checked_at timestamp', async () => {
+  const catalogue = JSON.parse(await readFile(new URL('../data/catalogue/systems.json', import.meta.url), 'utf8'));
+  for (const system of catalogue.systems) {
+    if (system.arch?.ver && !system.arch?.checked_at) {
+      assert.fail(`${system.id} has arch.ver "${system.arch.ver}" but no arch.checked_at`);
+    }
+  }
+});
