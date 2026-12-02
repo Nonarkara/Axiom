@@ -7297,64 +7297,6 @@ function initFlooddashCarousel() {
   animate();
 })();
 
-// ── Rotating Hero Text (restored from ee756b7) ────────────────
-// Cycles the second line of the hero title every 3.5s. Uses the
-// active locale's `hero.rotatingPhrases` (added to uiCopy for all
-// 7 locales) so non-EN visitors see the tagline in their script.
-(function initRotatingText() {
-  const el = document.getElementById('heroRotatingText');
-  if (!el) return;
-
-  function phrasesFor(locale) {
-    const copy = uiCopy[locale] || uiCopy.en;
-    const fromLocale = copy?.hero?.rotatingPhrases;
-    if (Array.isArray(fromLocale) && fromLocale.length) return fromLocale;
-    return uiCopy.en.hero.rotatingPhrases;
-  }
-
-  let phrases = phrasesFor(activeLocale);
-  let index = 0;
-
-  // Fit the longest phrase once per locale/width, not on every carousel tick.
-  const title = el.closest('.hero-title');
-  const measure = document.createElement('canvas').getContext('2d');
-  function fitPhrases() {
-    if (!title || !measure || !title.clientWidth) return;
-    const style = getComputedStyle(title);
-    const size = Number.parseFloat(style.fontSize);
-    measure.font = `${style.fontWeight} ${size}px ${style.fontFamily}`;
-    const widest = Math.max(...phrases.map((phrase) => measure.measureText(phrase).width));
-    const fitted = Math.min(size, size * title.clientWidth / Math.max(widest, 1) * 0.98);
-    el.style.setProperty('--hero-phrase-size', `${fitted}px`);
-  }
-
-  el.textContent = phrases[0];
-  el.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-  fitPhrases();
-  new ResizeObserver(fitPhrases).observe(title);
-  document.fonts?.ready.then(fitPhrases);
-
-  setInterval(() => {
-    el.style.opacity = 0;
-    el.style.transform = 'translateY(8px)';
-
-    setTimeout(() => {
-      index = (index + 1) % phrases.length;
-      el.textContent = phrases[index];
-      el.style.opacity = 1;
-      el.style.transform = 'translateY(0)';
-    }, 400);
-  }, 3500);
-
-  // Locale switch — swap the phrase list and reset to the first item.
-  window.addEventListener('axiom:localechange', () => {
-    phrases = phrasesFor(activeLocale);
-    index = 0;
-    el.textContent = phrases[0];
-    fitPhrases();
-  });
-})();
-
 /* The field clip starts only when motion is welcome. A reader who has asked
    for reduced motion keeps the poster — the same frame, still the same
    figure — so nothing autoplays against a stated preference and the block
