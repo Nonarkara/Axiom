@@ -168,7 +168,7 @@ const ARCHITECTURES = {
     outputs: 'Side-by-side compare,Per-city pulse,Lens toolkit',
     foot: 'name a city → start its brain',
   },
-  'air-dnd': {
+  airdash: {
     name: 'AIRDASH',
     ver: '2.4.140',
     checked_at: '2026-11-25',
