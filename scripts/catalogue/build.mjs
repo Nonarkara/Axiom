@@ -158,7 +158,21 @@ function bookArch(arch) {
   };
 }
 
-/** The main site states only the architecture fields that have a value. */
+/**
+ * The main site states only what it can actually show.
+ *
+ * The reading room carries the whole architecture block — inputs, core,
+ * outputs, foot, stack — in axiomx/catalog.js, and it draws all of it. The
+ * main site draws one thing: the version of a live system, and only when
+ * that version was observed against a health endpoint on a stated day.
+ *
+ * So the main site's copy keeps the two fields only the main site holds
+ * (the architecture's own name and index) and the version observation.
+ * It used to carry a flattened copy of the whole block as well, which meant
+ * arrays arrived as comma-joined strings and the core object arrived as the
+ * literal text "[object Object]" — a corruption nothing read and everything
+ * inherited.
+ */
 function siteArch(system) {
   const arch = system.arch;
   if (!arch) return null;
@@ -166,10 +180,6 @@ function siteArch(system) {
   if (arch.name) out.name = arch.name;
   Object.assign(out, versionObservation(arch));
   if (arch.idx) out.idx = arch.idx;
-  if (arch.inputs) out.inputs = arch.inputs;
-  if (arch.core) out.core = arch.core;
-  if (arch.outputs) out.outputs = arch.outputs;
-  if (arch.foot) out.foot = arch.foot;
   return out;
 }
 

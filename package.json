@@ -25,6 +25,7 @@
     "qa:plates": "node .qa/axiomx-plates.mjs",
     "qa:spatial": "node scripts/spatial/spatial-check.mjs",
     "qa:msh-audit": "node .qa/msh-audit.mjs --local",
+    "qa:runtime": "node .qa/runtime-probe.mjs --local --surface=both",
     "qa:compact": "node .qa/compact-layout.mjs",
     "qa:compact:falsify": "node .qa/compact-layout.mjs --mode falsify",
     "qa:spatial:falsify": "node scripts/spatial/spatial-falsify.mjs",

@@ -226,8 +226,8 @@
           <span class="map-mode-label" id="mapModeLabel">AUTO TOUR</span>
         </div>
         <button class="map-mode-btn" id="mapModeBtn" type="button" title="Toggle auto tour" aria-label="Pause auto tour" aria-pressed="true">
-          <svg class="map-mode-icon-pause" id="mapModePause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-          <svg class="map-mode-icon-play" id="mapModePlay" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><polygon points="5,3 19,12 5,21"/></svg>
+          <svg class="map-mode-icon-pause" id="mapModePause" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          <svg class="map-mode-icon-play" id="mapModePlay" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none"><polygon points="5,3 19,12 5,21"/></svg>
         </button>
       </div>
 
@@ -306,7 +306,7 @@
       </div>
       <div class="hero-proof">
         <div class="map-explore-hint" id="mapExploreHint">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 9l4-4 4 4"/><path d="M9 5v14"/><path d="M15 19l4-4-4-4"/><path d="M19 15H5"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 9l4-4 4 4"/><path d="M9 5v14"/><path d="M15 19l4-4-4-4"/><path d="M19 15H5"/></svg>
           <span data-i18n="hero.exploreHint">Drag map &middot; Tap a theatre</span>
         </div>
 
@@ -2558,7 +2558,7 @@
       <p data-research-empty hidden data-i18n="research.noResults">No papers match these filters.</p>
       </div>
       <dialog class="research-reader" aria-labelledby="research-reader-title" data-research-reader>
-        <div class="research-reader-head"><div><h2 id="research-reader-title" lang="en"></h2><p data-i18n="research.notice">Preprints · Not peer-reviewed</p></div><button type="button" data-reader-close data-reader-label="close" title="Close preview" aria-label="Close preview"><img class="research-icon" src="vendor/lucide/x.svg" width="18" height="18" alt=""></button></div>
+        <div class="research-reader-head"><div><h2 id="research-reader-title" lang="en">Paper preview</h2><p data-i18n="research.notice">Preprints · Not peer-reviewed</p></div><button type="button" data-reader-close data-reader-label="close" title="Close preview" aria-label="Close preview"><img class="research-icon" src="vendor/lucide/x.svg" width="18" height="18" alt=""></button></div>
         <div class="research-reader-toolbar"><div class="research-reader-pages"><button type="button" data-reader-previous disabled data-reader-label="previousPage" title="Previous page" aria-label="Previous page"><img class="research-icon" src="vendor/lucide/chevron-left.svg" width="18" height="18" alt=""></button><label><span data-i18n="research.page">Page</span> <input data-reader-page type="number" min="1" value="1" inputmode="numeric"></label><span data-reader-total></span><button type="button" data-reader-next disabled data-reader-label="nextPage" title="Next page" aria-label="Next page"><img class="research-icon" src="vendor/lucide/chevron-right.svg" width="18" height="18" alt=""></button></div><div class="research-reader-zoom"><button type="button" data-reader-zoom-out disabled data-reader-label="zoomPageOut" title="Zoom out" aria-label="Zoom out"><img class="research-icon" src="vendor/lucide/zoom-out.svg" width="18" height="18" alt=""></button><button type="button" data-reader-fit disabled data-reader-label="fitWidth" title="Fit width" aria-label="Fit width"><img class="research-icon" src="vendor/lucide/scan.svg" width="18" height="18" alt=""></button><output data-reader-scale></output><button type="button" data-reader-zoom-in disabled data-reader-label="zoomPageIn" title="Zoom in" aria-label="Zoom in"><img class="research-icon" src="vendor/lucide/zoom-in.svg" width="18" height="18" alt=""></button></div><a data-reader-open target="_blank" rel="noopener"><span data-i18n="research.openPDF">Open PDF</span></a></div>
         <div class="research-reader-viewport" data-reader-viewport tabindex="0" role="document"><p data-reader-status role="status" aria-live="polite"></p><div class="research-reader-sheet" data-reader-sheet></div></div>
       </dialog>

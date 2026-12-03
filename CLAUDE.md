@@ -27,18 +27,18 @@ Axiom is Dr Non's "Innovation as a Service" consultancy landing page. Positioned
 
 See `/Users/nonarkara/Projects/CLAUDE.md` §11 for the full laws. On 2026-04-22, an AI assistant (Codex) silently rewrote `public/index.html` from 1338 → 345 lines, destroying the list below and replacing it with a generic rounded-card Tailwind template. **Never repeat this.**
 
-These items are the personality of Axiom. Do not remove, replace, or "simplify" any of them without Dr Non's explicit in-chat approval for the specific file:
+These items are the personality of Axiom. Do not remove, replace, or "simplify" any of them without Dr Non's explicit in-chat approval for the specific file. The names below are the ones that ship today — check the file before you defend something that is no longer there.
 
-- **Leaflet map + AUTO TOUR loop** in the hero. The map is the product. Do not swap for a static image or a generic hero banner.
-- **Satellite HUD** — coordinate readouts, mono labels, urban-intelligence overlays. Do not remove.
-- **Canvas 2D background animation.** Do not disable.
-- **Rotating hero text / headline carousel.** Do not replace with a static headline.
-- **City-node strip** — Bangkok / Phuket / Middle East / SE Asia dots. Do not remove.
-- **`[EVENT_ID]` protocol sections** — Alpha (`SCSE_2026_TPE`). Do not rename, do not re-theme.
-- **HTML patterns that carry the aesthetic:** `intelligence-log`, `log-entry`, `field-transmission`, `protocol-header`. Preserve the class names — the CSS hangs off them.
-- **`theme-masterpiece.css`** and the `data-theme="masterpiece"` attribute on `<html>`. The theme enforces `border-radius: 0 !important`. Do not remove either.
-- **Mono-amber palette** — amber accent on black/obsidian. ZERO pastels. ZERO gradients. ZERO soft shadows.
+- **Leaflet map + AUTO TOUR loop** in the hero (`#heroMap`, `#mapModeBtn`, `.map-mode`). The map is the product. Do not swap for a static image or a generic hero banner.
+- **Satellite HUD** (`.sat-hud`, `.sat-hud-row`, `.sat-hud-theatre`) — coordinate readouts, mono labels, urban-intelligence overlays. Do not remove.
+- **Canvas 2D background animation** (`#heroCanvas`). Do not disable.
+- **Rotating hero text / featured carousel** (`hero.rotatingPhrases` in the locale copy, `#heroFeatured*`). Do not replace with a static headline.
+- **City-node strip** (`#heroNodeRail`, `.hero-node-strip`, `.hero-node-strip-scroller`) — Bangkok / Phuket / Middle East / SE Asia dots. Do not remove.
+- **HTML patterns that carry the aesthetic:** `sys-cell`, `cx-bar`, `sat-hud`, `hero-console`, `t-label`, `dot`, `tri`. Preserve the class names — the CSS hangs off them. *(The older names `intelligence-log`, `log-entry`, `field-transmission` and `protocol-header`, and the `[EVENT_ID]` Alpha block `SCSE_2026_TPE`, were retired with the 2026 redesign and are no longer in the page.)*
+- **`theme-masterpiece.css`** and the `data-theme="masterpiece"` attribute on `<html>` — **retired, do not re-impose.** The masterpiece theme was removed from `<html>` on 2026-07-05 (commit `686130d`, "remove legacy dark map theme and UI elements"); the file stays on disk for reference and is not linked. The current theme is Thailand-flag / paper (see `STYLE.md`). Radius zero now comes from the current stylesheets themselves, not from that theme. Restoring it needs Dr Non's explicit in-chat approval.
+- **Mono-amber palette** — amber accent on black/obsidian. ZERO pastels. ZERO gradients. ZERO soft shadows. *(Historical: the palette is now paper `#faf9f7` with Lyons blue `#1c4286` actions and ocher `#e2b540` emphasis, per `STYLE.md`. The rule that survives is the one under it: no pastels, no gradients, no soft shadows.)*
 - **EN / TH / ZH / KO / JA / VI / TS locale switch (7 locales)** wired through `public/app.js`. All locales stay in sync. Thai first-person is strictly "ผม".
+- **One source per artefact.** The catalogue lives in `data/catalogue/systems.json` and the research index in `data/research.json`; `scripts/catalogue/build.mjs` and `scripts/research/build.mjs` write every rendering of both. Hand-editing a generated file is not a fix — the next build takes it away, which is how a whole feature disappeared once.
 
 ## Forbidden on this project
 

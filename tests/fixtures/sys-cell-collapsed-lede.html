@@ -1,0 +1,34 @@
+<!--
+  FALSIFIER FIXTURE — the real markup the catalogue used to emit.
+
+  Provenance: public/index.html at commit 359cb6f ("catalogue collapse"), taken
+  verbatim from that commit's first collapsed card. It is not a hand-written
+  approximation: this is exactly what shipped once, and it is exactly what a
+  rebuild wiped out (commit f79a394 regenerated the catalogue from
+  data/catalogue/systems.json and the hand-edited markup was lost).
+
+  Why it is a defect: <summary> is interactive content, and the HTML spec puts
+  interactive content inside <a> off limits. The card is a link to the live
+  system, so a summary inside it means the lede area behaves differently from
+  every other part of the card: the tap expands a paragraph instead of opening
+  the system, and the browser is the only thing deciding which behaviour wins.
+  The generator never emitted this shape, so the CSS that styled it
+  (.sys-cell__lede-wrap / .sys-cell__lede-summary) was dead weight and the
+  44px rule written for it fixed a selector that appeared on no page.
+
+  tests/link-content.test.mjs reads this file and requires the scanner to
+  flag it. If the scanner ever stops flagging it, the guard is dead and the
+  test fails.
+-->
+<a class="sys-cell" data-arch="flood-ami" href="https://flood.nonarkara.org/" target="_blank" rel="noopener">
+            <div class="sys-cell__head"><span class="sys-cell__idx">23</span><span class="sys-cell__status"><span class="dot"></span><span data-i18n="sysStatus.live">Live</span></span></div>
+            <picture><source srcset="screenshots/flood-ami.webp" type="image/webp"><img class="sys-cell__shot" src="screenshots/flood-ami.png" loading="lazy" alt="FLOODDASH — Thailand Flood Watch"></picture>
+            <div class="sys-cell__body">
+              <div class="sys-cell__name" data-i18n="panels.p48.name">FLOODDASH (Thailand Flood Watch)</div>
+              <div class="sys-cell__cat" data-i18n="cats.c03">National Programme</div>
+              <details class="sys-cell__lede-wrap">
+                <summary class="sys-cell__lede-summary" data-i18n="panels.p48.lede">A real-time, openly-sourced flood watch built so every Thai province can read the same situation picture from official public data. Streams 9 public sources every 3–60 minutes.</summary>
+              </details>
+              <span class="sys-cell__link"><span data-i18n="panels.p48.cta">Open live system</span> <span class="tri">▸</span></span>
+            </div>
+          </a>

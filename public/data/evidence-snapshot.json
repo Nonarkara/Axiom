@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-28T15:24:05.104Z",
+  "generatedAt": "2026-12-03T00:51:33.628Z",
   "source": "static-snapshot",
   "analytics": {
     "totalPageviews": 131,
@@ -10,7 +10,7 @@
     "caseStudyCount": 3,
     "contentHistoryCount": 12,
     "staticMode": true,
-    "snapshotGeneratedAt": "2026-06-28T15:24:05.104Z"
+    "snapshotGeneratedAt": "2026-12-03T00:51:33.628Z"
   },
   "caseStudies": [
     {
@@ -507,7 +507,7 @@
       "category": "Regional",
       "eventPeriod": "2025 Q3",
       "location": "ASEAN",
-      "url": "https://nonarkara.github.io/ascn-smart-cities-network/",
+      "url": "https://ascn.nonarkara.org/",
       "historyOrder": 6,
       "metadata": {},
       "status": "published",

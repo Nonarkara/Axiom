@@ -1,982 +1,142 @@
 {
   "verdict": "PASS",
-  "checkedAt": "2026-12-02T19:03:16.469Z",
+  "checkedAt": "2026-12-03T00:57:48.619Z",
   "fails": [],
   "notes": [
     {
       "surface": "axiom",
       "width": "390x844",
-      "detail": "document 34757px = 41.2× viewport height"
+      "detail": "document 34761px = 41.2× viewport height"
     },
     {
       "surface": "axiom",
       "width": "390x844",
-      "detail": "map covers 64.6% of first screen"
+      "detail": "no clear hierarchy step (24px vs 19px)"
     },
     {
       "surface": "axiom",
       "width": "390x844",
-      "detail": "prose credit link A.brand 58×28px (font 13px) — not a tap target"
+      "detail": "map covers 60% of first screen"
     },
     {
       "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.active 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON 32×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON 28×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.locale-btn--ts 34×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 44×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.hero-node 61×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.hero-node 51×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.hero-node 76×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link BUTTON.hero-node 93×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 140×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 74×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 99×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 358×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 358×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 61×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 51×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 51×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 71×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 265×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 215×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 171×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 249×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 227×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 77×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 116×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 221×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 107×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 62×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 55×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 80×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 99×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 73×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 83×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 112×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "390x844",
-      "detail": "prose credit link A 110×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "document 14799px = 16.4× viewport height"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "map covers 67.3% of first screen"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.brand 170×28px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.active 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON 32×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON 28×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn--ts 34×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 44×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 140×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 99×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 99×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 342×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 342×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 61×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 51×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 51×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 71×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 265×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 215×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 171×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 249×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 227×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 77×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 116×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 221×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1024x900",
-      "detail": "prose credit link A 107×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
+      "detail": "document 14589px = 16.2× viewport height"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 62×36px (font 10px) — not a tap target"
+      "detail": "map covers 63% of first screen"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 189×24px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 55×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 144×24px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 80×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 265×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 99×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 215×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 171×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 249×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 73×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 227×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 83×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 77×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 112×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 116×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1024x900",
-      "detail": "prose credit link A 110×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "document 11103px = 12.3× viewport height"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "map covers 67.3% of first screen"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.brand 170×28px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.active 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON 31×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON 32×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON 30×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON 28×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn--ts 34×42px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 44×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 140×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 99×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 99×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 550×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 550×18px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.t-ctrl 116×32px (font 11px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 61×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 51×12px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 51×16px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 68×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 71×34px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A.research-preview 81×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 32×32px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 265×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 215×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 171×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 249×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 227×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 77×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 116×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 221×31px (font 13px) — not a tap target"
-    },
-    {
-      "surface": "axiom",
-      "width": "1440x900",
-      "detail": "prose credit link A 107×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 221×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
+      "detail": "document 10861px = 12.1× viewport height"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 62×36px (font 10px) — not a tap target"
+      "detail": "map covers 63% of first screen"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 189×24px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 55×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 144×24px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 80×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 265×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 99×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 215×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 72×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 171×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 49×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 249×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 73×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 227×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 83×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 77×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 112×36px (font 10px) — not a tap target"
+      "detail": "dense text group A 116×31px below 32px target"
     },
     {
       "surface": "axiom",
       "width": "1440x900",
-      "detail": "prose credit link A 110×36px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "390x844",
-      "detail": "prose credit link A.inline-link 40×13px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1024x900",
-      "detail": "prose credit link A.inline-link 40×13px (font 10px) — not a tap target"
+      "detail": "dense text group A 221×31px below 32px target"
     },
     {
       "surface": "axiomx",
@@ -987,41 +147,6 @@
       "surface": "axiomx",
       "width": "1024x900",
       "detail": "dense text group A.inline-link 173×24px below 32px target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link BUTTON.locale-btn 30×44px (font 10px) — not a tap target"
-    },
-    {
-      "surface": "axiomx",
-      "width": "1440x900",
-      "detail": "prose credit link A.inline-link 40×13px (font 10px) — not a tap target"
     },
     {
       "surface": "axiomx",
@@ -1040,7 +165,7 @@
       "viewport": "390x844",
       "vw": 390,
       "vh": 844,
-      "docH": 34757,
+      "docH": 34761,
       "chromeGeometry": {
         "width": 390,
         "height": 844,
@@ -1048,6 +173,13 @@
           {
             "top": 0,
             "bottom": 112,
+            "left": 0,
+            "right": 390,
+            "visible": true
+          },
+          {
+            "top": 120,
+            "bottom": 626.390625,
             "left": 0,
             "right": 390,
             "visible": true
@@ -1064,10 +196,10 @@
         ]
       },
       "overflowX": 0,
-      "firstAction": 16,
+      "firstAction": 8,
       "h1Visible": true,
       "primaryActionVisible": true,
-      "voiceTop": 34,
+      "voiceTop": 24,
       "voiceSecond": 19,
       "boxFit": [
         {
@@ -1744,9 +876,9 @@
         },
         {
           "sel": ".btn",
-          "w": 200,
-          "needed": 177,
-          "ratio": 1.13,
+          "w": 148,
+          "needed": 169,
+          "ratio": 0.88,
           "text": "Start a Two-Week Pro"
         },
         {
@@ -1785,338 +917,8 @@
           "text": "SLIC Index"
         }
       ],
-      "taps": [
-        {
-          "sel": "A.brand",
-          "w": 58,
-          "h": 28,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.active",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 32,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 28,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn--ts",
-          "w": 34,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 44,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.hero-node",
-          "w": 61,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.hero-node",
-          "w": 51,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.hero-node",
-          "w": 76,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.hero-node",
-          "w": 93,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 140,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 74,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 358,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 358,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A",
-          "w": 61,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 51,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 51,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 71,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 265,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 215,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 171,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 249,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 227,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 77,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 116,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 221,
-          "h": 31,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 107,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 62,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 55,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 80,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 73,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 83,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 112,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 110,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        }
-      ],
-      "mapCoverPct": 64.6,
+      "taps": [],
+      "mapCoverPct": 60,
       "lang": "en",
       "chromeH": 112,
       "chromePct": 13.3,
@@ -2127,7 +929,7 @@
       "viewport": "1024x900",
       "vw": 1024,
       "vh": 900,
-      "docH": 14799,
+      "docH": 14589,
       "chromeGeometry": {
         "width": 1024,
         "height": 900,
@@ -2137,6 +939,20 @@
             "bottom": 58,
             "left": 0,
             "right": 1024,
+            "visible": true
+          },
+          {
+            "top": 66,
+            "bottom": 900,
+            "left": 0,
+            "right": 696.3125,
+            "visible": true
+          },
+          {
+            "top": 66,
+            "bottom": 900,
+            "left": 0,
+            "right": 696.3125,
             "visible": true
           }
         ],
@@ -2151,7 +967,7 @@
         ]
       },
       "overflowX": 0,
-      "firstAction": 16,
+      "firstAction": 8,
       "h1Visible": true,
       "primaryActionVisible": true,
       "voiceTop": 39,
@@ -2159,23 +975,23 @@
       "boxFit": [
         {
           "sel": ".hero-stat",
-          "w": 104,
+          "w": 94,
           "needed": 151,
-          "ratio": 0.69,
+          "ratio": 0.62,
           "text": "86\n            Catal"
         },
         {
           "sel": ".hero-stat",
-          "w": 82,
+          "w": 74,
           "needed": 116,
-          "ratio": 0.71,
+          "ratio": 0.64,
           "text": "74\n            Label"
         },
         {
           "sel": ".hero-stat",
-          "w": 61,
+          "w": 55,
           "needed": 87,
-          "ratio": 0.7,
+          "ratio": 0.64,
           "text": "5\n            Countr"
         },
         {
@@ -2874,130 +1690,18 @@
       ],
       "taps": [
         {
-          "sel": "A.brand",
-          "w": 170,
-          "h": 28,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.active",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 32,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 28,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn--ts",
-          "w": 34,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
           "sel": "A",
-          "w": 44,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 140,
-          "h": 16,
+          "w": 189,
+          "h": 24,
           "isPrimary": false,
           "fontSize": 13
         },
         {
           "sel": "A",
-          "w": 99,
-          "h": 16,
+          "w": 144,
+          "h": 24,
           "isPrimary": false,
           "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 342,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 342,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A",
-          "w": 61,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 51,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
         },
         {
           "sel": "A.leaflet-control-zoom-in",
@@ -3014,50 +1718,15 @@
           "fontSize": 18
         },
         {
-          "sel": "A",
-          "w": 51,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 71,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.research-preview",
-          "w": 81,
+          "sel": "SELECT",
+          "w": 93,
           "h": 32,
           "isPrimary": false,
           "fontSize": 13
         },
         {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
+          "sel": "SELECT",
+          "w": 98,
           "h": 32,
           "isPrimary": false,
           "fontSize": 13
@@ -3084,44 +1753,9 @@
           "fontSize": 13
         },
         {
-          "sel": "A.research-preview",
-          "w": 81,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
+          "sel": "SUMMARY",
           "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.research-preview",
-          "w": 81,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
+          "h": 44,
           "isPrimary": false,
           "fontSize": 13
         },
@@ -3147,6 +1781,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -3168,6 +1809,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -3189,6 +1837,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -3206,6 +1861,97 @@
           "sel": "A",
           "w": 32,
           "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
           "isPrimary": false,
           "fontSize": 13
         },
@@ -3264,100 +2010,9 @@
           "h": 31,
           "isPrimary": false,
           "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 107,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 62,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 55,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 80,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 73,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 83,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 112,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 110,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
         }
       ],
-      "mapCoverPct": 67.3,
+      "mapCoverPct": 63,
       "lang": "en",
       "chromeH": 58,
       "chromePct": 6.4,
@@ -3368,7 +2023,7 @@
       "viewport": "1440x900",
       "vw": 1440,
       "vh": 900,
-      "docH": 11103,
+      "docH": 10861,
       "chromeGeometry": {
         "width": 1440,
         "height": 900,
@@ -3378,6 +2033,20 @@
             "bottom": 58,
             "left": 0,
             "right": 1440,
+            "visible": true
+          },
+          {
+            "top": 66,
+            "bottom": 900,
+            "left": 0,
+            "right": 979.1875,
+            "visible": true
+          },
+          {
+            "top": 66,
+            "bottom": 900,
+            "left": 0,
+            "right": 979.1875,
             "visible": true
           }
         ],
@@ -3392,7 +2061,7 @@
         ]
       },
       "overflowX": 0,
-      "firstAction": 16,
+      "firstAction": 8,
       "h1Visible": true,
       "primaryActionVisible": true,
       "voiceTop": 55,
@@ -3400,23 +2069,23 @@
       "boxFit": [
         {
           "sel": ".hero-stat",
-          "w": 104,
+          "w": 94,
           "needed": 151,
-          "ratio": 0.69,
+          "ratio": 0.62,
           "text": "86\n            Catal"
         },
         {
           "sel": ".hero-stat",
-          "w": 82,
+          "w": 74,
           "needed": 116,
-          "ratio": 0.71,
+          "ratio": 0.64,
           "text": "74\n            Label"
         },
         {
           "sel": ".hero-stat",
-          "w": 61,
+          "w": 55,
           "needed": 87,
-          "ratio": 0.7,
+          "ratio": 0.64,
           "text": "5\n            Countr"
         },
         {
@@ -4115,130 +2784,18 @@
       ],
       "taps": [
         {
-          "sel": "A.brand",
-          "w": 170,
-          "h": 28,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "BUTTON.active",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 31,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 32,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 30,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON",
-          "w": 28,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn--ts",
-          "w": 34,
-          "h": 42,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
           "sel": "A",
-          "w": 44,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 140,
-          "h": 16,
+          "w": 189,
+          "h": 24,
           "isPrimary": false,
           "fontSize": 13
         },
         {
           "sel": "A",
-          "w": 99,
-          "h": 16,
+          "w": 144,
+          "h": 24,
           "isPrimary": false,
           "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 550,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 550,
-          "h": 18,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A.t-ctrl",
-          "w": 116,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 11
-        },
-        {
-          "sel": "A",
-          "w": 61,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 51,
-          "h": 12,
-          "isPrimary": false,
-          "fontSize": 10
         },
         {
           "sel": "A.leaflet-control-zoom-in",
@@ -4255,50 +2812,15 @@
           "fontSize": 18
         },
         {
-          "sel": "A",
-          "w": 51,
-          "h": 16,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 68,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 71,
-          "h": 34,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.research-preview",
-          "w": 81,
+          "sel": "SELECT",
+          "w": 93,
           "h": 32,
           "isPrimary": false,
           "fontSize": 13
         },
         {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
+          "sel": "SELECT",
+          "w": 98,
           "h": 32,
           "isPrimary": false,
           "fontSize": 13
@@ -4325,44 +2847,9 @@
           "fontSize": 13
         },
         {
-          "sel": "A.research-preview",
-          "w": 81,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
+          "sel": "SUMMARY",
           "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A.research-preview",
-          "w": 81,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
-          "isPrimary": false,
-          "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 32,
-          "h": 32,
+          "h": 44,
           "isPrimary": false,
           "fontSize": 13
         },
@@ -4388,6 +2875,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -4409,6 +2903,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -4430,6 +2931,13 @@
           "fontSize": 13
         },
         {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
           "sel": "A.research-preview",
           "w": 81,
           "h": 32,
@@ -4447,6 +2955,97 @@
           "sel": "A",
           "w": 32,
           "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A.research-preview",
+          "w": 81,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "A",
+          "w": 32,
+          "h": 32,
+          "isPrimary": false,
+          "fontSize": 13
+        },
+        {
+          "sel": "SUMMARY",
+          "w": 32,
+          "h": 44,
           "isPrimary": false,
           "fontSize": 13
         },
@@ -4505,100 +3104,9 @@
           "h": 31,
           "isPrimary": false,
           "fontSize": 13
-        },
-        {
-          "sel": "A",
-          "w": 107,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 62,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 55,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 80,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 99,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 72,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 49,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 73,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 83,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 112,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A",
-          "w": 110,
-          "h": 36,
-          "isPrimary": false,
-          "fontSize": 10
         }
       ],
-      "mapCoverPct": 67.3,
+      "mapCoverPct": 63,
       "lang": "en",
       "chromeH": 58,
       "chromePct": 6.4,
@@ -4638,15 +3146,7 @@
       "voiceTop": 28,
       "voiceSecond": 15,
       "boxFit": [],
-      "taps": [
-        {
-          "sel": "A.inline-link",
-          "w": 40,
-          "h": 13,
-          "isPrimary": false,
-          "fontSize": 10
-        }
-      ],
+      "taps": [],
       "mapCoverPct": null,
       "lang": "en",
       "chromeH": 44,
@@ -4666,7 +3166,7 @@
         "headers": [
           {
             "top": 0,
-            "bottom": 44,
+            "bottom": 89,
             "left": 0,
             "right": 326.671875,
             "visible": true
@@ -4689,55 +3189,6 @@
       "boxFit": [],
       "taps": [
         {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A.inline-link",
-          "w": 40,
-          "h": 13,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
           "sel": "A.inline-link",
           "w": 129,
           "h": 24,
@@ -4754,8 +3205,8 @@
       ],
       "mapCoverPct": null,
       "lang": "en",
-      "chromeH": 44,
-      "chromePct": 4.9,
+      "chromeH": 89,
+      "chromePct": 9.9,
       "errors": []
     },
     {
@@ -4771,7 +3222,7 @@
         "headers": [
           {
             "top": 0,
-            "bottom": 44,
+            "bottom": 89,
             "left": 0,
             "right": 419,
             "visible": true
@@ -4794,55 +3245,6 @@
       "boxFit": [],
       "taps": [
         {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "BUTTON.locale-btn",
-          "w": 30,
-          "h": 44,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
-          "sel": "A.inline-link",
-          "w": 40,
-          "h": 13,
-          "isPrimary": false,
-          "fontSize": 10
-        },
-        {
           "sel": "A.inline-link",
           "w": 129,
           "h": 24,
@@ -4859,8 +3261,8 @@
       ],
       "mapCoverPct": null,
       "lang": "en",
-      "chromeH": 44,
-      "chromePct": 4.9,
+      "chromeH": 89,
+      "chromePct": 9.9,
       "errors": []
     }
   ],
@@ -4869,6 +3271,6 @@
     "widths": 3,
     "measurements": 6,
     "fails": 0,
-    "notes": 206
+    "notes": 31
   }
 }

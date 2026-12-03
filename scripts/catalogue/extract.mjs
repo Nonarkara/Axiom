@@ -264,8 +264,15 @@ for (const book of ordered) {
     const siteShape = { ...siteArch };
     delete siteShape.name;
     delete siteShape.idx;
-    if (JSON.stringify(bookShape) !== JSON.stringify(siteShape)) {
-      note('architecture', `${book.id}: the main site and the reading room hold different architecture data — the reading room's is kept`);
+    // The two surfaces deliberately hold different slices of the block — the
+    // reading room draws the architecture, the main site states the version.
+    // So the check is on the fields they both carry: a field only one surface
+    // holds is a choice, not a disagreement, and comparing whole shapes made
+    // this note fire for every system in the catalogue.
+    const shared = Object.keys(bookShape).filter((key) => key in siteShape);
+    const disagree = shared.filter((key) => JSON.stringify(bookShape[key]) !== JSON.stringify(siteShape[key]));
+    if (disagree.length) {
+      note('architecture', `${book.id}: the main site and the reading room disagree about ${disagree.join(', ')} — the reading room's is kept`);
     }
     if (siteArch.name) arch.name = siteArch.name;
     if (siteArch.idx) arch.idx = siteArch.idx;

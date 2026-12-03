@@ -42,23 +42,13 @@ const axiomMedia = (() => {
   return { isTouch: coarse, isReduced: reduced, isMobile: narrow };
 })();
 
-// ── System architecture popovers ────────────────────────────────────────────
-// On hover (or on mobile tap), each .sys-cell[data-arch] gets a small
-// floating diagram showing inputs → core → outputs. Architecture data
-// lives here so the HTML stays clean.
-
-// i18n helper for architecture text — looks up a flat key in the active
-// locale's uiCopy, falling back to English, then to the supplied default.
-function _t(key, fallback) {
-  try {
-    const copy = (typeof uiCopy !== 'undefined' && uiCopy) || {};
-    const locale = (typeof activeLocale !== 'undefined' && activeLocale) || 'en';
-    const cur = copy[locale] || {};
-    if (typeof cur[key] === 'string') return cur[key];
-    if (copy.en && typeof copy.en[key] === 'string') return copy.en[key];
-  } catch (e) { /* ignore */ }
-  return fallback;
-}
+// ── System versions ────────────────────────────────────────────────────────
+// Each catalogue cell can wear the version of its live system, but only when
+// that version was actually observed: a version number, the date it was
+// checked, and the health endpoint it was read from. A version with no
+// provenance is not shown — the catalogue would be making a claim nobody can
+// check. The data lives in ARCHITECTURES, which scripts/catalogue/build.mjs
+// writes from data/catalogue/systems.json.
 
 const ARCHITECTURES = {
   'flood-ami': {
@@ -67,106 +57,54 @@ const ARCHITECTURES = {
     checked_at: '2026-11-25',
     version_source: 'https://flood.nonarkara.org/api/health',
     idx: '23',
-    inputs: 'NASA FIRMS,GISTDA,CEMS,HIMAWARI-9,TMD,Open-Meteo,OpenStreetMap,Tide stations,Rain gauges',
-    core: '[object Object]',
-    outputs: 'National map,Province detail,Watch list,3-day forecast',
-    foot: '9 public sources · 24/7 · Thailand-wide',
   },
   sikhio: {
     name: 'SIKHIO OPS',
     idx: '26',
-    inputs: 'AQI sensors,Weather,Traffic,Live city data',
-    core: '[object Object]',
-    outputs: 'City pulse,Traffic patterns,Environmental reads',
-    foot: 'town-scale command room · Nakhon Ratchasima',
   },
   nst: {
     name: 'NST-01',
     idx: '37',
-    inputs: '3D city mesh,Satellite,Flood / basin feeds,Khao Luang,Pak Phanang,30+ live sources',
-    core: '[object Object]',
-    outputs: 'City command view,Flood watch,Basin situation',
-    foot: 'civic intelligence · southern Thailand coast',
   },
   lcbcity: {
     name: 'LAEM CHABANG',
     idx: '22',
-    inputs: 'Truck GPS,Port traffic,Regulatory data,CCTV (where available)',
-    core: '[object Object]',
-    outputs: 'Truck monitor,Compliance tracker,Congestion alerts',
-    foot: 'Thailand Eastern Seaboard · port logistics',
   },
   phuket: {
     name: 'PHUKET OPS',
     idx: '01',
-    inputs: 'Transit,Public safety,Environmental signals,Tourism feeds',
-    core: '[object Object]',
-    outputs: 'Unified ops room,Incident board,Alert timeline',
-    foot: 'governor-grade · Andaman coast',
   },
   hcmc: {
     name: 'HCMCx',
     idx: '21',
-    inputs: 'Traffic cameras,Flood sensors,Air quality,News / reports',
-    core: '[object Object]',
-    outputs: 'Dynamic routing,Incident board,3D city view',
-    foot: 'Ho Chi Minh City · metropolitan command',
   },
   mtt: {
     name: 'MTT SUPER',
     idx: '33',
-    inputs: 'IMPACT events,Flood gauges,Traffic / CWR,AQI,Parking,CCTV / feeds',
-    core: '[object Object]',
-    outputs: 'Arena ops board,Flood alert,Layer stack,Guest load',
-    foot: 'Muang Thong Thani · IMPACT + Challenger',
   },
   kuching: {
     name: 'KUCHING IOC',
     idx: '05',
-    inputs: 'Foreign exchange,Flights,Satellite imagery,Environmental reads',
-    core: '[object Object]',
-    outputs: 'Cross-domain board,FX monitor,Flight log',
-    foot: 'Greater Kuching · IOC for the operator',
   },
   chula: {
     name: 'CHULA TOWER',
     idx: '13',
-    inputs: 'Traffic,Incidents,Air quality,Satellite,CU Shuttle,News,Emergency',
-    core: '[object Object]',
-    outputs: '3D campus map,Strategic alerts,Civic reports',
-    foot: 'Chulalongkorn University · Siam–Samyan',
   },
   chonburi: {
     name: 'CHONBURI TOWER',
     idx: '16',
-    inputs: 'Weather,Marine state,EEC news,CCTV / AIS / AQ / WX',
-    core: '[object Object]',
-    outputs: '3D province render,Coastal watch,EEC trends',
-    foot: 'Eastern Seaboard · 3D command surface',
   },
   kmitl: {
     name: 'KMITL TOWER',
     idx: '18',
-    inputs: 'Traffic,Incidents,Air quality,Satellite,Shuttles,News,Emergency',
-    core: '[object Object]',
-    outputs: '3D campus map,Operational view,Civic reports',
-    foot: "King Mongkut's IT Ladkrabang",
   },
   yala: {
     name: 'YALA TOWER',
     idx: '19',
-    inputs: '3D city model,Satellite layers,Flood watch,Deep South security,30+ feeds',
-    core: '[object Object]',
-    outputs: '3D city view,Incident board,Initiative tracker',
-    foot: 'Yala Municipality · Deep South',
   },
   'city-hub': {
     name: 'CITY HUB',
     idx: '15',
-    inputs: 'City name,Whatever data exists,Satellite + base layers',
-    core: '[object Object]',
-    outputs: 'Side-by-side compare,Per-city pulse,Lens toolkit',
-    foot: 'name a city → start its brain',
   },
   airdash: {
     name: 'AIRDASH',
@@ -174,360 +112,181 @@ const ARCHITECTURES = {
     checked_at: '2026-11-25',
     version_source: 'https://air.nonarkara.org/api/health',
     idx: '27',
-    inputs: 'PM2.5 ground obs,CAMS satellite,Weather,Rain washout',
-    core: '[object Object]',
-    outputs: 'Watch list,3-day forecast,Top-5 AT-risk,National pattern donut',
-    foot: 'Thailand air quality + dust watch',
   },
   'bkk-atlas': {
     name: 'BKKX 3D ATLAS',
     idx: '36',
-    inputs: 'OSM buildings,Terrain DEM,AQI / rain radar,Treasury land prices,BTS/MRT',
-    core: '[object Object]',
-    outputs: 'Extruded Bangkok,Layer toggles,15 key-area jumps,Live traffic',
-    foot: 'walk Bangkok block by block · my city, not theirs',
   },
   'bkk-culture': {
     name: 'BKKX CULTURE',
     idx: '43',
-    inputs: 'Fine Arts register,9 heritage quarters,7 walks,OSM heritage',
-    core: '[object Object]',
-    outputs: '3D heritage map,Quarter pages,Monument register,Documented walks',
-    foot: "Bangkok's heritage, block by block",
   },
   jakarta: {
     name: 'JAKARTA 3D ATLAS',
     idx: '64',
-    inputs: 'Jakarta Satu,BMKG bulletins,CRM citizen feeds,DSDA / BPBD flood risk',
-    core: '[object Object]',
-    outputs: 'Extruded Jakarta 3D,Pantauan Kota desk,CRM incident reports,Flood risk zones',
-    foot: 'DKI Jakarta operations desk · Pantauan Kota',
   },
   'bangkok-ioc': {
     name: 'BANGKOK IOC',
     idx: '72',
-    inputs: 'Traffy Fondue reports,BMA open data,OpenStreetMap,Asking-rent context,iTIC traffic,Open-Meteo air',
-    core: '[object Object]',
-    outputs: 'Station-area brief,Budget and journey check,Compare up to 3,800 m evidence radius',
-    foot: "Bangkok Governor's IOC · place-fit pilot · desk research",
   },
   cnx: {
     name: 'CHIANG MAI IOC',
     idx: '82',
-    inputs: 'TMD,NASA FIRMS,OpenStreetMap,iTIC traffic,Open-Meteo air',
-    core: '[object Object]',
-    outputs: 'City situation map,Weather overlay,Traffic & fire hotspots',
-    foot: 'Chiang Mai IOC · operations centre · desk research',
   },
   slic: {
     name: 'SLIC',
     idx: '04',
-    inputs: '157 cities,5 livability pillars,User weights',
-    core: '[object Object]',
-    outputs: 'Live ranking,Pillar breakdown,Cross-city compare',
-    foot: 'a ranking that argues back',
   },
   globalmonitor: {
     name: 'GLOBAL MONITOR',
     idx: '24',
-    inputs: 'Middle East,Indo-Pacific,Thailand,Global,ADS-B,AIS,Fires,Conflict',
-    core: '[object Object]',
-    outputs: 'Live traffic map,Multi-front status,GPD Oracle forecast',
-    foot: 'four theaters, one open data lens',
   },
   asiawatch: {
     name: 'ASIA POLITICAL DASHBOARD',
     idx: '44',
-    inputs: 'SE Asia,East Asia,South Asia,Thailand,5 Chokepoints,ADS-B,AIS,GDELT',
-    core: '[object Object]',
-    outputs: 'Regional live map,Frontier markers,Country news + TV',
-    foot: 'Asia through its own lens, not as an annex of the West',
   },
   worldconsole: {
     name: 'WORLD CONSOLE',
     idx: '45',
-    inputs: 'Worldwide ADS-B,Worldwide AIS,ACLED,FIRMS,RSS,Markets',
-    core: '[object Object]',
-    outputs: 'World traffic map,Global macro column,Market strip',
-    foot: 'the whole board, one screen',
   },
   mem: {
     name: 'MEM',
     idx: '06',
-    inputs: 'Multi-source news,OSINT feeds,No editorial layer',
-    core: '[object Object]',
-    outputs: 'Live news surface,Multi-source feed,Geo timeline',
-    foot: "news before the algorithm decides what's war",
   },
   daytraders: {
     name: 'DAY TRADERS',
     idx: '14',
-    inputs: 'SET / MAI,US markets,Graham / Buffett / Munger frameworks',
-    core: '[object Object]',
-    outputs: 'Stability range,Bump radar,News × market map',
-    foot: 'Bloomberg signals · Thai market · your rules',
   },
   day2: {
     name: 'DAY 2',
     idx: '41',
-    inputs: 'Market lake,Stock search,FX / rates,Capitol + odds',
-    core: '[object Object]',
-    outputs: 'World brief,Lens verdict,Map,Plan for this week',
-    foot: 'useful, not impressive · every number carries its age',
   },
   geo: {
     name: 'GEOPOLITICAL WATCH',
     idx: '42',
-    inputs: 'Myanmar frontier,Cambodia frontier,Southern theatre,Open feeds',
-    core: '[object Object]',
-    outputs: 'Border posture,Operations map,News wire,Time machine',
-    foot: 'Thailand · three frontiers · one command surface',
   },
   foresight: {
     name: 'THE ANCHOR CONSOLE',
     idx: '83',
-    inputs: 'Anchor Strategy v1.1,Economic Clusters V2,Selected trajectory,Review-threshold switches',
-    core: '[object Object]',
-    outputs: 'Scenario stress grid,Four-axis cluster scorecard,Regional GDP-share map,Source-tier links',
-    foot: 'Research: Dr Poon · analysis and console: Dr Non · scenarios, not predictions',
   },
   sciti: {
     name: 'SCITI',
     idx: '03',
-    inputs: '174 urban areas,7 Smart City pillars,Milestone events',
-    core: '[object Object]',
-    outputs: 'City index,Bilingual progress,Milestone ledger',
-    foot: 'Smart City Thailand Index · depa',
   },
   'phuket-bus': {
     name: 'PHUKET BUS',
     idx: '07',
-    inputs: 'GPS tracking,Passenger telemetry,Route definitions',
-    core: '[object Object]',
-    outputs: 'Real-time bus position,Next arrival,Route clarity',
-    foot: 'designed for the phone, not the dashboard',
   },
   scth: {
     name: 'SCTH V2',
     idx: '08',
-    inputs: 'Telegram reports,LINE reports,Field photos,SLA data',
-    core: '[object Object]',
-    outputs: 'AI-classified reports,Pattern map,Response tasks',
-    foot: 'reports arrive → AI turns them into action',
   },
   nsp: {
     name: 'NSP',
     idx: '12',
-    inputs: '21 NBTC-licensed channels,EPG feed,Viewership telemetry',
-    core: '[object Object]',
-    outputs: 'Live streaming,EPG guide,CAP v1.2 emergency alerts',
-    foot: 'all 21 Thai digital TV channels · one surface',
   },
   constitution: {
     name: 'CONSTITUTION',
     idx: '65',
-    inputs: '2017 Thai Constitution,279 Sections,Trilingual corpora (TH/EN/ZH),Audio readings',
-    core: '[object Object]',
-    outputs: 'Full text search,Audio narration,Interactive study cards,Civic comprehension',
-    foot: 'Thai Constitution 2017 · read to understand · 3 languages',
   },
   techhunt: {
-    inputs: '125 verified startups,7 smart-city domains,Public mention signals,77 provinces',
-    core: '[object Object]',
-    outputs: 'Signal-ranked startups,Procurement index,Domain heat map',
-    foot: 'Smart City Thailand TechHunt · depa · SLIC · UWN',
+
   },
   'podcast-20min': {
     name: '20 MIN WITH DR NON',
     idx: '38',
-    inputs: 'Field notes,City systems,AI agents,Geopolitics',
-    core: '[object Object]',
-    outputs: 'Episode drops,Signal briefs,Open questions',
-    foot: 'twenty minutes · ideas that create the next move',
   },
   'ai-council': {
     name: 'AI COUNCIL',
     idx: '09',
-    inputs: 'Decision question,Personal journals,Decision history',
-    core: '[object Object]',
-    outputs: 'Deliberation transcript,Mode moves,Defensible position',
-    foot: 'eleven voices · one decision',
   },
   tkcx: {
     name: 'TKCX',
     idx: '10',
-    inputs: 'Employees,Projects,Skill profiles,Moneyball budget',
-    core: '[object Object]',
-    outputs: 'Optimal formation,Skill gap map,Allocation discipline',
-    foot: 'treat talent like a portfolio, not a headcount',
   },
   'second-brain': {
     name: 'SECOND BRAIN OS',
     idx: '11',
-    inputs: 'Obsidian vault,MCP server configs,Voice + decisions',
-    core: '[object Object]',
-    outputs: 'Agents that write in your voice,Decision memory,Tool routing',
-    foot: 'brain-anatomy folder structure · make your vault operational',
   },
   horizon45: {
     name: 'HORIZON 45',
     idx: '20',
-    inputs: 'Real AI tasks,User attempts,Capability scoring',
-    core: '[object Object]',
-    outputs: 'Capability portrait,Learning roadmap,Honest score',
-    foot: 'a test of actual AI judgment · not a survey',
   },
   ascn: {
     name: "ASCN DIRECTOR'S CUT",
     idx: '46',
-    inputs: '134 ASCN projects,38 cities,4 M&E cycles',
-    core: '[object Object]',
-    outputs: 'Network insights,Momentum panels,Cross-cycle compare',
-    foot: 'the 134-project ASCN portfolio · read by a director',
   },
   dao: {
     name: 'DAO × PALETTE',
     idx: '25',
-    inputs: '81 chapters,EN / TH / ZH text,Character study,Palette combinations',
-    core: '[object Object]',
-    outputs: 'TH / EN / ZH reading,Character study,Illustrated notes',
-    foot: 'updated edition · original reading room linked below',
   },
   ikigai: {
     name: 'IKIGAI ENGINE',
     idx: '26',
-    inputs: 'SME balance sheet,Income statement,Cash flow',
-    core: '[object Object]',
-    outputs: 'Balance sheet signal,Cash runway,Bank scorecard',
-    foot: 'finance as signal · ABC Company is fictitious mock data',
   },
   'flood-blueprint': {
     name: 'FLOODDASH BLUEPRINT',
     idx: '28',
-    inputs: 'Sensor network specs,Drainage logic,AI flood prediction,Response playbooks',
-    core: '[object Object]',
-    outputs: 'Sensors,Drainage,AI predict,Decision pipeline',
-    foot: 'the open companion to FloodDash · fork and adapt',
   },
   ladder: {
     name: 'LADDER · IKIGAI',
     idx: '66',
-    inputs: 'Pitch decks,Financial statements,Cap table data,Venture checklists',
-    core: '[object Object]',
-    outputs: 'Scorecard engine,Checklist tracking,Thesis match,Risk evaluation',
-    foot: 'Ikigai venture diligence & scorecard workspace',
   },
   omniarcade: {
     name: 'OMNIARCADE',
     idx: '39',
-    inputs: 'Research trainers,Classic carts,Brain briefings,Local scores',
-    core: '[object Object]',
-    outputs: 'Skill drills,Leaderboards,Transfer caveat',
-    foot: 'kill time · keep the mind · games.nonarkara.org',
   },
   ekkasarn: {
     name: 'EKKASARN AI',
     idx: '17',
-    inputs: 'Thai tax invoices,Receipts,Withholding certificates',
-    core: '[object Object]',
-    outputs: 'Extracted fields,Document type,Structured JSON',
-    foot: 'Thai document intelligence · no login',
   },
   nonwriter: {
     name: 'NON-WRITER',
     idx: '29',
-    inputs: 'Your draft,Source language,Target language',
-    core: '[object Object]',
-    outputs: "Cleaner text,Dr Non's voice,Any language",
-    foot: 'paste → pick the line → ship · up to 3,000 words',
   },
   'drnon-digests': {
     name: "DR NON'S DIGESTS",
     idx: '30',
-    inputs: 'News feeds,Substack radar,AI frontier sources,Manual picks',
-    core: '[object Object]',
-    outputs: "Today's lead,AI frontier briefs,Sector watch,Archive",
-    foot: 'the desk, by the numbers',
   },
   nonscrape: {
     name: 'NON-SCRAPE',
     idx: '31',
-    inputs: 'URLs,Your question,Source language',
-    core: '[object Object]',
-    outputs: 'Answer in any language,Source citations,Structured JSON',
-    foot: 'scraping as a service · no code',
   },
   'time-pop': {
     name: 'TIME POP',
     idx: '34',
-    inputs: 'Reference tables,Auction comps,Provenance records,On-screen stills',
-    core: '[object Object]',
-    outputs: 'Cited price comparisons,Sourced provenance,Inventory summary',
-    foot: 'a living archive of watches · 261 references',
   },
   'luma-house': {
     name: 'LUMA/HOUSE',
     idx: '35',
-    inputs: 'Floor plan / underlay,Site latitude,Season + time,Living program',
-    core: '[object Object]',
-    outputs: 'Sunlit floor area,Solar heat gain,Living checks,Cost picture',
-    foot: 'design by deciding · draw → sun → living → cost → picture',
   },
   'openclaw-setup': {
     name: 'OPENCLAW SET-UP',
     idx: '40',
-    inputs: 'Machine survey,Local RAM budget,Channel targets,Security posture',
-    core: '[object Object]',
-    outputs: 'Hardened gateway,Local LLM picks,Risk-tiered tools,AGENTS.md runbook',
-    foot: 'hand the URL to Claude · docs only · no private data',
   },
   'shophouse-metropolis': {
     name: 'SHOPHOUSE METROPOLIS',
     idx: '47',
-    inputs: '2,311-building survey,Treasury land value,Setback rules,OSM footprints',
-    core: '[object Object]',
-    outputs: 'Pressure map,Four-colour answer,Reuse-first argument',
-    foot: "Bangkok's 400,000 shophouses, finally inventoried",
   },
   'locating-shanghai': {
     name: 'LOCATING SHANGHAI',
     idx: '48',
-    inputs: '20 years fieldwork,134 photographs,5h audio,475 citations',
-    core: '[object Object]',
-    outputs: '15 chapters,Read · Listen · Look,Static HTML',
-    foot: 'the city read slowly, across two decades',
   },
   rag: {
     name: 'RAG.NONARKARA',
     idx: '49',
-    inputs: 'PDFs,links,Telegram,LINE',
-    core: '[object Object]',
-    outputs: 'Cited answers,Telegram + LINE,100 MB free',
-    foot: 'the bot stays silent when the documents are silent',
   },
   colors: {
     name: 'PALETTE',
     idx: '59',
-    inputs: '348 combinations,Colour relationships,Sanzo Wada',
-    core: '[object Object]',
-    outputs: 'Searchable index,Grayscale study,CSS values',
-    foot: 'colours in relation · colors.nonarkara.org',
   },
   'axiom-dc': {
     name: 'AXIOM DESIGN CORE',
     idx: '50',
-    inputs: '5-line DNA,AGENTS.md,tokens.css,components.html',
-    core: '[object Object]',
-    outputs: 'Agent-readable,7 install paths,22-section DNA',
-    foot: 'function first, then subtract — clone, fork, ship',
   },
   'rams-dc': {
     name: 'RAMS × NYCTA DESIGN CORE',
     idx: '02',
-    inputs: 'Two layers,AGENTS.md,Decision tree,NOTICE.md',
-    core: '[object Object]',
-    outputs: 'Agent-readable,8 install paths,Cockpit + wayfinding',
-    foot: 'less, but better — closed colour, hairline grid',
   },
   };
 
@@ -546,10 +305,6 @@ function injectSystemVersions() {
     ver.title = `Version checked ${arch.checked_at} UTC: ${arch.version_source}`;
     body.append(ver);
   }
-}
-
-function injectSystemArchitectures() {
-  return; // Disabled: black architecture boxes removed per design review
 }
 
 function escapeHtml(s) {
@@ -6428,7 +6183,6 @@ document.addEventListener('DOMContentLoaded', () => {
   bindLocaleSwitch();
   initFlooddashCarousel();
   injectSystemVersions();
-  injectSystemArchitectures();
   initEvidenceStrip();
 });
 

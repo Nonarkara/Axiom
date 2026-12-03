@@ -218,6 +218,18 @@
   min-width: 0;
 }
 
+/* The source link under a claim is a reference the reader can check, so it
+   is a target, not a word inside a sentence. It was an 18px strip — under
+   the 24px floor even on a mouse, and nowhere near the phone floor. The
+   link also hugs its text now: as a stretched flex item its underline ran
+   across the whole column, under empty space. */
+.cx-bar__what > a {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 24px;
+}
+
 .cx-bar__venue {
   font-size: var(--t-label);
   font-weight: 600;
@@ -363,6 +375,9 @@
   }
 
   .cx-bar__date { grid-area: date; align-self: start; padding-top: 2px; }
+  /* On a phone the source link is a tap target: 44px tall, hugging its
+     words. */
+  .cx-bar__what > a { min-height: 44px; }
   .cx-bar__where { grid-area: where; }
   .cx-bar__shot {
     grid-area: shot;

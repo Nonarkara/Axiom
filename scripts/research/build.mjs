@@ -134,7 +134,7 @@ ${rows || '        ' + text('empty', 'p')}
       <p data-research-empty hidden data-i18n="research.noResults">${escape(researchCopy.en.noResults)}</p>
       </div>
       <dialog class="research-reader" aria-labelledby="research-reader-title" data-research-reader>
-        <div class="research-reader-head"><div><h2 id="research-reader-title" lang="en"></h2><p data-i18n="research.notice">${escape(researchCopy.en.notice)}</p></div>${tool('close', 'x', 'data-reader-close')}</div>
+        <div class="research-reader-head"><div><h2 id="research-reader-title" lang="en">Paper preview</h2><p data-i18n="research.notice">${escape(researchCopy.en.notice)}</p></div>${tool('close', 'x', 'data-reader-close')}</div>
         <div class="research-reader-toolbar"><div class="research-reader-pages">${tool('previousPage', 'chevron-left', 'data-reader-previous disabled')}<label>${text('page')} <input data-reader-page type="number" min="1" value="1" inputmode="numeric"></label><span data-reader-total></span>${tool('nextPage', 'chevron-right', 'data-reader-next disabled')}</div><div class="research-reader-zoom">${tool('zoomPageOut', 'zoom-out', 'data-reader-zoom-out disabled')}${tool('fitWidth', 'scan', 'data-reader-fit disabled')}<output data-reader-scale></output>${tool('zoomPageIn', 'zoom-in', 'data-reader-zoom-in disabled')}</div><a data-reader-open target="_blank" rel="noopener">${text('openPDF')}</a></div>
         <div class="research-reader-viewport" data-reader-viewport tabindex="0" role="document"><p data-reader-status role="status" aria-live="polite"></p><div class="research-reader-sheet" data-reader-sheet></div></div>
       </dialog>

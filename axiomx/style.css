@@ -142,8 +142,35 @@ button {
   height: 44px;
 }
 
+/* The six language codes are controls, and a control is 44×44 on a phone.
+   Six 44px codes are 264px wide. The index column is 300–420px wide, so the
+   codes cannot share that row with the mark and the Dark toggle: with them
+   the row needs 394px, which is wider than a phone and wider than the
+   column. The old answer squeezed the codes to 28px wide and called them
+   tappable; 28×44 is a target the law does not allow.
+
+   So the codes take a row of their own inside the index column. Every code
+   is 44×44, all six stay visible without a swipe, and the column spends
+   44px more on a table of contents — not on a map, not on a hero. */
+.index > .bar {
+  height: auto;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  row-gap: 0;
+}
+.index > .bar .locale {
+  order: 2;
+  flex: 1 0 100%;
+  margin-left: 0;
+  justify-content: flex-start;
+}
+/* With the codes on their own row, the Dark toggle keeps the right edge of
+   the column to itself instead of sitting beside the mark. */
+.index > .bar > .text-btn { margin-left: auto; }
+
 .locale-btn {
-  min-width: 30px;
+  min-width: 44px;
   min-height: 44px;
   padding: 0 6px;
   display: inline-flex;
@@ -1016,9 +1043,9 @@ h1.name {
   .shell.is-open .theme-mobile { display: inline-flex; }
 
   .poster { font-size: 68px; margin-top: 12px; }
-  /* the bar carries the mark, six locale codes and Dark; at 390px the codes
-     stay tappable. Height stays 44px. */
-  .locale-btn { min-width: 28px; padding: 0 3px; }
+  /* The bar carries the mark, the six locale codes and Dark. On a phone the
+     codes move to a row of their own — see .locale above — so they stay
+     44×44 instead of being squeezed to 28px wide. */
   .clip video { height: 360px; }
   .clip figcaption { font-size: 10px; }
   .fig, .fig--pair, .def, .layer, .arch[data-cols] {
