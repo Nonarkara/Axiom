@@ -3,14 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13.0" },
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "devDependencies": {
     "playwright": "^1.63.0"
   },
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
-    "check": "node scripts/check.mjs",
+    "check": "node scripts/check.mjs && npm run check:slop",
     "test": "node --test tests/*.test.mjs",
     "security:headers": "node scripts/security-headers.mjs",
     "export:evidence": "node scripts/export-evidence-snapshot.mjs",
@@ -34,6 +36,7 @@
     "catalogue:check": "node scripts/catalogue/check.mjs",
     "research:build": "node scripts/research/build.mjs",
     "research:check": "node scripts/research/build.mjs --check",
-    "qa:research": "node .qa/research.mjs"
+    "qa:research": "node .qa/research.mjs",
+    "check:slop": "node .non-slop/bin/non-slop.mjs scan . --baseline non-slop-baseline.json --fail-on=P1"
   }
 }

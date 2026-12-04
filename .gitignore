@@ -30,3 +30,6 @@ nw-shot.mjs
 # scratch probes from interactive sessions
 .shots/
 .shots-*.mjs
+
+# non-slop render screenshots
+non-slop-shots/
