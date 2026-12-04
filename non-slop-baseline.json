@@ -4,718 +4,837 @@
   "tool": "non-slop",
   "entries": [
     {
-      "key": "cream-terracotta@axiomx/404.html",
+      "key": "cream-terracotta",
       "rule": "cream-terracotta",
       "file": "axiomx/404.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "default-font@public/admin/index.html",
       "rule": "default-font",
       "file": "public/admin/index.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "default-purple@public/theme-masterpiece.css",
       "rule": "default-purple",
       "file": "public/theme-masterpiece.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@axiomx/style.css",
       "rule": "eyebrow-caps",
       "file": "axiomx/style.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@public/co/co.css",
       "rule": "eyebrow-caps",
       "file": "public/co/co.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@public/hero.css",
       "rule": "eyebrow-caps",
       "file": "public/hero.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@public/theme-masterpiece.css",
       "rule": "eyebrow-caps",
       "file": "public/theme-masterpiece.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "eyebrow-caps@public/vr/vr.css",
       "rule": "eyebrow-caps",
       "file": "public/vr/vr.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "glass@public/admin/style.css",
       "rule": "glass",
       "file": "public/admin/style.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "glass@public/theme-masterpiece.css",
       "rule": "glass",
       "file": "public/theme-masterpiece.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "glass@public/tweaks-panel.jsx",
       "rule": "glass",
       "file": "public/tweaks-panel.jsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "gradient-text@public/theme-masterpiece.css",
       "rule": "gradient-text",
       "file": "public/theme-masterpiece.css",
-      "severity": "P0"
+      "severity": "P0",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/100.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/100.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/air-dnd.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/air-dnd.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/airdash.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/airdash.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/asiawatch.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/asiawatch.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/chonburi.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/chonburi.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/chula.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/chula.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/daytraders.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/daytraders.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/each.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/each.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/entity.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/entity.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/hcmc.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/hcmc.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/iaas.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/iaas.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/ledger.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/ledger.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/mean.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/mean.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/non.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/non.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/nonscrape.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/nonscrape.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/o3.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/o3.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@axiomx/art/superleague.webp",
       "rule": "heavy-image",
       "file": "axiomx/art/superleague.webp",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/audits/2026-11-03/axiomx-live-1440.png",
       "rule": "heavy-image",
       "file": "docs/audits/2026-11-03/axiomx-live-1440.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/audits/2026-11-04-msh/axiom-1024.png",
       "rule": "heavy-image",
       "file": "docs/design/audits/2026-11-04-msh/axiom-1024.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/audits/2026-11-04-msh/axiom-1440.png",
       "rule": "heavy-image",
       "file": "docs/design/audits/2026-11-04-msh/axiom-1440.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/audits/2026-11-04-msh/axiom-390.png",
       "rule": "heavy-image",
       "file": "docs/design/audits/2026-11-04-msh/axiom-390.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/2026-10-30-local/axiomx-1024x900.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/2026-10-30-local/axiomx-1024x900.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/2026-10-30-local/axiomx-1440x900.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/2026-10-30-local/axiomx-1440x900.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/axiomx-1024x900.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/axiomx-1024x900.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/axiomx-1440x900.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/axiomx-1440x900.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/compact-release-20261027/field-1024.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/compact-release-20261027/field-1024.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/compact-release-20261027/field-1280.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/compact-release-20261027/field-1280.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/compact-release-20261027/field-1440.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/compact-release-20261027/field-1440.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/research-compact-book-1152-20261105.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/research-compact-book-1152-20261105.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/research-compact-main-1152-20261105.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/research-compact-main-1152-20261105.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/design/evidence/review-20261110/axiomx-plate-1440.png",
       "rule": "heavy-image",
       "file": "docs/design/evidence/review-20261110/axiomx-plate-1440.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero-banner.png",
       "rule": "heavy-image",
       "file": "docs/hero-banner.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (1).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (1).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (2).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (2).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (3).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (3).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (4).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (4).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (5).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (5).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (6).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (6).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (7).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (7).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (8).png",
       "rule": "heavy-image",
       "file": "public/axiom design core/ChatGPT Image Jun 27, 2026, 03_01_11 AM (8).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-01-cover.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-01-cover.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-02-logo.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-02-logo.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-03-colors.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-03-colors.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-04-typography.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-04-typography.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-05-layout.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-05-layout.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-06-applications.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-06-applications.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-07-photography.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-07-photography.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate identity/axiom-brand-08-voice.png",
       "rule": "heavy-image",
       "file": "public/corporate identity/axiom-brand-08-voice.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate-identity/axiom-brand-02-logo.png",
       "rule": "heavy-image",
       "file": "public/corporate-identity/axiom-brand-02-logo.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate-identity/axiom-brand-05-layout.png",
       "rule": "heavy-image",
       "file": "public/corporate-identity/axiom-brand-05-layout.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate-identity/axiom-brand-06-applications.png",
       "rule": "heavy-image",
       "file": "public/corporate-identity/axiom-brand-06-applications.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate-identity/axiom-brand-07-photography.png",
       "rule": "heavy-image",
       "file": "public/corporate-identity/axiom-brand-07-photography.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/corporate-identity/axiom-brand-08-voice.png",
       "rule": "heavy-image",
       "file": "public/corporate-identity/axiom-brand-08-voice.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/flooddash-blueprint.png",
       "rule": "heavy-image",
       "file": "public/images/flooddash-blueprint.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/kyoto-aisc-2026.jpg",
       "rule": "heavy-image",
       "file": "public/images/kyoto-aisc-2026.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/taipei-slic-live.png",
       "rule": "heavy-image",
       "file": "public/images/taipei-slic-live.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/taoyuan-ncu-2026.jpg",
       "rule": "heavy-image",
       "file": "public/images/taoyuan-ncu-2026.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/photos/products/SCTH-V2.png",
       "rule": "heavy-image",
       "file": "public/photos/products/SCTH-V2.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/photos/products/SLIC Index.png",
       "rule": "heavy-image",
       "file": "public/photos/products/SLIC Index.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (1).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (1).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (2).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (2).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (3).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (3).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (4).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (4).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (5).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (5).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (6).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (6).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (7).png",
       "rule": "heavy-image",
       "file": "public/rams NYCTA design core/ChatGPT Image Jun 27, 2026, 03_16_30 AM (7).png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/bkk-culture.png",
       "rule": "heavy-image",
       "file": "public/screenshots/bkk-culture.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/champion.png",
       "rule": "heavy-image",
       "file": "public/screenshots/champion.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/chonburi-control-tower.png",
       "rule": "heavy-image",
       "file": "public/screenshots/chonburi-control-tower.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/co.png",
       "rule": "heavy-image",
       "file": "public/screenshots/co.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/dog.png",
       "rule": "heavy-image",
       "file": "public/screenshots/dog.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/horizon45-new.png",
       "rule": "heavy-image",
       "file": "public/screenshots/horizon45-new.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/kl.png",
       "rule": "heavy-image",
       "file": "public/screenshots/kl.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/kuching.png",
       "rule": "heavy-image",
       "file": "public/screenshots/kuching.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/lcb-new.png",
       "rule": "heavy-image",
       "file": "public/screenshots/lcb-new.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/life.png",
       "rule": "heavy-image",
       "file": "public/screenshots/life.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/luma-house.png",
       "rule": "heavy-image",
       "file": "public/screenshots/luma-house.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/miaoshen.png",
       "rule": "heavy-image",
       "file": "public/screenshots/miaoshen.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/sciti.png",
       "rule": "heavy-image",
       "file": "public/screenshots/sciti.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/scth-v2.png",
       "rule": "heavy-image",
       "file": "public/screenshots/scth-v2.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/shophouse-metropolis.png",
       "rule": "heavy-image",
       "file": "public/screenshots/shophouse-metropolis.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/simcity.png",
       "rule": "heavy-image",
       "file": "public/screenshots/simcity.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/tdv.png",
       "rule": "heavy-image",
       "file": "public/screenshots/tdv.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/screenshots/tsunami.png",
       "rule": "heavy-image",
       "file": "public/screenshots/tsunami.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/axiom-design-core.png",
       "rule": "heavy-image",
       "file": "public/showcase/axiom-design-core.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/bkk-atlas.png",
       "rule": "heavy-image",
       "file": "public/showcase/bkk-atlas.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/locating-shanghai-new.png",
       "rule": "heavy-image",
       "file": "public/showcase/locating-shanghai-new.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/locating-shanghai.png",
       "rule": "heavy-image",
       "file": "public/showcase/locating-shanghai.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/rams-nycta-design-core.png",
       "rule": "heavy-image",
       "file": "public/showcase/rams-nycta-design-core.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/showcase/scth-v2.png",
       "rule": "heavy-image",
       "file": "public/showcase/scth-v2.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "hype-copy@public/app.js",
       "rule": "hype-copy",
       "file": "public/app.js",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "img-alt@.qa/catalogue-thumbs.mjs",
       "rule": "img-alt",
       "file": ".qa/catalogue-thumbs.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "img-alt@audit-thumbs.mjs",
       "rule": "img-alt",
       "file": "audit-thumbs.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "img-alt@scripts/catalogue/build.mjs",
       "rule": "img-alt",
       "file": "scripts/catalogue/build.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "img-alt@scripts/catalogue/compare.mjs",
       "rule": "img-alt",
       "file": "scripts/catalogue/compare.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "img-alt@scripts/catalogue/lib.mjs",
       "rule": "img-alt",
       "file": "scripts/catalogue/lib.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "img-alt@verify-after-resize.mjs",
       "rule": "img-alt",
       "file": "verify-after-resize.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "lang-th@public/admin/index.html",
       "rule": "lang-th",
       "file": "public/admin/index.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@public/co/index.html",
       "rule": "lang-th",
       "file": "public/co/index.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "purple-gradient@public/theme-masterpiece.css",
       "rule": "purple-gradient",
       "file": "public/theme-masterpiece.css",
-      "severity": "P0"
+      "severity": "P0",
+      "scope": "file"
     },
     {
       "key": "radius-soup@public/admin/style.css",
       "rule": "radius-soup",
       "file": "public/admin/style.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "shadow-everything@public/hero.css",
       "rule": "shadow-everything",
       "file": "public/hero.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "shadow-everything@public/theme-masterpiece.css",
       "rule": "shadow-everything",
       "file": "public/theme-masterpiece.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "tasteful-font@public/admin/index.html",
       "rule": "tasteful-font",
       "file": "public/admin/index.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "type-scale@axiomx/style.css",
       "rule": "type-scale",
       "file": "axiomx/style.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "type-scale@public/hero.css",
       "rule": "type-scale",
       "file": "public/hero.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "type-scale@public/theme-masterpiece.css",
       "rule": "type-scale",
       "file": "public/theme-masterpiece.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     }
   ]
 }
