@@ -1099,8 +1099,8 @@
         "src": "screenshots/kuching.png",
         "webp": "screenshots/kuching.webp",
         "alt": "Greater Kuching IOC",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": {
@@ -1304,8 +1304,8 @@
         "src": "screenshots/chula-new.jpg",
         "webp": "screenshots/chula-new.webp",
         "alt": "Chula Control Tower",
-        "width": 1024,
-        "height": 587,
+        "width": 640,
+        "height": 367,
         "crop": null
       },
       "arch": {
@@ -1451,8 +1451,8 @@
         "src": "screenshots/chonburi-new.jpg",
         "webp": "screenshots/chonburi-new.webp",
         "alt": "Chonburi Control Tower",
-        "width": 1024,
-        "height": 640,
+        "width": 640,
+        "height": 400,
         "crop": null
       },
       "arch": {
@@ -1779,8 +1779,8 @@
         "src": "screenshots/cityhub.jpg",
         "webp": "screenshots/cityhub.webp",
         "alt": "City Hub",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": {
@@ -2304,8 +2304,8 @@
         "src": "screenshots/simcity.jpg",
         "webp": "screenshots/simcity.webp",
         "alt": "simsmartcity — a district of Bangkok on OpenStreetMap, a road grid drawn and 12 jobs on the site",
-        "width": 1280,
-        "height": 800,
+        "width": 640,
+        "height": 400,
         "crop": null
       },
       "arch": null,
@@ -2370,8 +2370,8 @@
         "src": "screenshots/tdv.jpg",
         "webp": "screenshots/tdv.webp",
         "alt": "Thailand Digital Valley — the campus as a 3D digital twin, a cluster of buildings on a surveyed base with roads and green",
-        "width": 1400,
-        "height": 1000,
+        "width": 640,
+        "height": 457,
         "crop": "middle"
       },
       "arch": null,
@@ -2436,8 +2436,8 @@
         "src": "screenshots/bangkok-ioc.jpg",
         "webp": "screenshots/bangkok-ioc.webp",
         "alt": "Bangkok IOC, Places — a Leaflet map of Bangkok with numbered BTS station areas beside a brief for Ari: your limits, the tradeoff, shortlist this area",
-        "width": 1024,
-        "height": 558,
+        "width": 640,
+        "height": 349,
         "crop": null
       },
       "arch": {
@@ -2534,8 +2534,8 @@
         "src": "screenshots/dhaka.jpg",
         "webp": "screenshots/dhaka.webp",
         "alt": "DHKx 3D Atlas — Dhaka block by block 3D spatial intelligence",
-        "width": 1024,
-        "height": 586,
+        "width": 640,
+        "height": 366,
         "crop": null
       },
       "arch": null,
@@ -2600,8 +2600,8 @@
         "src": "screenshots/cityhub-cnx.jpg",
         "webp": "screenshots/cityhub-cnx.webp",
         "alt": "Chiang Mai IOC — operational dashboard for Chiang Mai with Leaflet map of the city and 850 hPa forecast",
-        "width": 1024,
-        "height": 640,
+        "width": 640,
+        "height": 400,
         "crop": null
       },
       "arch": {
@@ -2759,8 +2759,8 @@
       "variant": "link",
       "edition": null,
       "image": {
-        "src": "photos/products/SLIC Index.png",
-        "webp": null,
+        "src": "photos/products/SLIC-Index.png",
+        "webp": "photos/products/SLIC-Index.webp",
         "alt": "SLIC Index",
         "width": null,
         "height": null,
@@ -3556,8 +3556,8 @@
         "src": "screenshots/formhypes.jpg",
         "webp": "screenshots/formhypes.webp",
         "alt": "FormHypes · SHDT — a tall tower on a 3D Bangkok block, compared against an alternative form on gross area and rentable area",
-        "width": 1440,
-        "height": 900,
+        "width": 640,
+        "height": 400,
         "crop": null
       },
       "arch": null,
@@ -3717,8 +3717,8 @@
         "src": "screenshots/foresight.jpg",
         "webp": "screenshots/foresight.webp",
         "alt": "The Anchor Console — four-futures stress grid with Archipelago Order selected",
-        "width": 1600,
-        "height": 1000,
+        "width": 640,
+        "height": 400,
         "crop": null
       },
       "arch": {
@@ -3900,8 +3900,8 @@
       "variant": "link",
       "edition": null,
       "image": {
-        "src": "photos/products/Phuket Smart Bus.png",
-        "webp": null,
+        "src": "photos/products/Phuket-Smart-Bus.png",
+        "webp": "photos/products/Phuket-Smart-Bus.webp",
         "alt": "Phuket Smart Bus",
         "width": null,
         "height": null,
@@ -4337,8 +4337,8 @@
         "src": "screenshots/carbon.png",
         "webp": "screenshots/carbon.webp",
         "alt": "Forest Carbon Thailand — satellite-based carbon stock, forest removals, fire and fossil CO₂, plus T-VER project assessment workbench",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": null,
@@ -4403,8 +4403,8 @@
         "src": "screenshots/constitution-reader.jpg",
         "webp": "screenshots/constitution-reader.webp",
         "alt": "รัฐธรรมนูญ — the Thai Constitution reader: read the 2017 constitution section by section, slowly, with a crayon illustration of a woman reading at a desk",
-        "width": 1200,
-        "height": 678,
+        "width": 640,
+        "height": 362,
         "crop": null
       },
       "arch": {
@@ -4499,8 +4499,8 @@
         "src": "screenshots/techhunt.jpg",
         "webp": "screenshots/techhunt.webp",
         "alt": "Smart City Thailand TechHunt — The verified technology stockmarket for Thai cities",
-        "width": 1024,
-        "height": 577,
+        "width": 640,
+        "height": 361,
         "crop": null
       },
       "arch": {
@@ -4592,8 +4592,8 @@
         "src": "screenshots/burma.jpg",
         "webp": "screenshots/burma.webp",
         "alt": "Pirchchat — A-Lin-Ein · Burmese-language community platform with persistent public rooms and daily digest",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": null,
@@ -4658,8 +4658,8 @@
         "src": "screenshots/tsunami.jpg",
         "webp": "screenshots/tsunami.webp",
         "alt": "Soonami — Coastal Tsunami Defense Platform",
-        "width": 1024,
-        "height": 573,
+        "width": 640,
+        "height": 358,
         "crop": null
       },
       "arch": null,
@@ -5368,8 +5368,8 @@
         "src": "screenshots/horizon45-new.png",
         "webp": "screenshots/horizon45-new.webp",
         "alt": "Horizon 45",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": {
@@ -5457,8 +5457,8 @@
         "src": "screenshots/ascn.png",
         "webp": "screenshots/ascn.webp",
         "alt": "ASCN Smart Cities Network - Director's Cut",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": {
@@ -5740,11 +5740,11 @@
       "variant": "link",
       "edition": null,
       "image": {
-        "src": "images/flooddash-blueprint.png",
+        "src": "images/flooddash-blueprint.jpg",
         "webp": "images/flooddash-blueprint.webp",
         "alt": "FloodDash Blueprint — data-driven AI dashboard and analytics for effective flood prevention",
-        "width": null,
-        "height": null,
+        "width": 640,
+        "height": 358,
         "crop": null
       },
       "arch": {
@@ -5834,8 +5834,8 @@
         "src": "screenshots/ladder-funds.jpg",
         "webp": "screenshots/ladder-funds.webp",
         "alt": "Ladder VC Console — venture diligence and scorecard companion to Ikigai",
-        "width": 1024,
-        "height": 661,
+        "width": 640,
+        "height": 413,
         "crop": null
       },
       "arch": {
@@ -5938,8 +5938,8 @@
         "src": "screenshots/life.jpg",
         "webp": "screenshots/life.webp",
         "alt": "Life — an isometric Thai town at age 15, with a choice after school: make time for a new friend, or go home and finish your project",
-        "width": 1024,
-        "height": 583,
+        "width": 640,
+        "height": 364,
         "crop": null
       },
       "arch": null,
@@ -6011,8 +6011,8 @@
         "src": "screenshots/universe-69.jpg",
         "webp": "screenshots/universe-69.webp",
         "alt": "Universe 69: Beta — Two sealed procedural worlds observed continuously",
-        "width": 1024,
-        "height": 587,
+        "width": 640,
+        "height": 367,
         "crop": null
       },
       "arch": null,
@@ -6077,8 +6077,8 @@
         "src": "screenshots/pavilion.jpg",
         "webp": "screenshots/pavilion.webp",
         "alt": "The Pavilion · Spatial World — browser-native spatial metaverse built from scratch with modern architecture materials",
-        "width": 1024,
-        "height": 638,
+        "width": 640,
+        "height": 399,
         "crop": null
       },
       "arch": null,
@@ -7020,8 +7020,8 @@
         "src": "showcase/locating-shanghai-new.png",
         "webp": "showcase/locating-shanghai-new.webp",
         "alt": "Locating Shanghai — 20 years of fieldwork on globalization, heritage industry, and the economy of urban space",
-        "width": 1024,
-        "height": 655,
+        "width": 640,
+        "height": 409,
         "crop": null
       },
       "arch": {
@@ -7340,8 +7340,8 @@
         "src": "screenshots/vision-new.png",
         "webp": "screenshots/vision-new.webp",
         "alt": "Vision — computer-vision classroom with picture, numbers, edges, motion and objects lenses",
-        "width": 1024,
-        "height": 595,
+        "width": 640,
+        "height": 372,
         "crop": null
       },
       "arch": null,
@@ -7406,8 +7406,8 @@
         "src": "screenshots/each.jpg",
         "webp": "screenshots/each.webp",
         "alt": "EACH finance workspace — ABC Company example data, cash runway, expenses and loan installments",
-        "width": 1280,
-        "height": 720,
+        "width": 640,
+        "height": 360,
         "crop": null
       },
       "arch": null,
@@ -8021,8 +8021,8 @@
         "src": "screenshots/miaoshen.png",
         "webp": "screenshots/miaoshen.webp",
         "alt": "淼燊的上海 · Shanghai, Still Water Running — an old woman selling peas in a lane while a girl greets her",
-        "width": 480,
-        "height": 333,
+        "width": 640,
+        "height": 414,
         "crop": "lower"
       },
       "arch": null,
@@ -8087,8 +8087,8 @@
         "src": "screenshots/llm.jpg",
         "webp": "screenshots/llm.webp",
         "alt": "LLM Lab — a field lab for training small language models on private corporate data",
-        "width": 1024,
-        "height": 724,
+        "width": 640,
+        "height": 453,
         "crop": null
       },
       "arch": null,
@@ -8153,8 +8153,8 @@
         "src": "screenshots/dog.jpg",
         "webp": "screenshots/dog.webp",
         "alt": "CANINE // DOG.NONARKARA.ORG — Thai Bangkaew 3D procedural studio",
-        "width": 1024,
-        "height": 587,
+        "width": 640,
+        "height": 367,
         "crop": null
       },
       "arch": null,
@@ -8219,8 +8219,8 @@
         "src": "screenshots/hikaru-non-go.png",
         "webp": "screenshots/hikaru-non-go.webp",
         "alt": "Hikaru Non Go: a Go board with move comparison, liberties and territory estimates",
-        "width": 1194,
-        "height": 834,
+        "width": 640,
+        "height": 447,
         "crop": "middle"
       },
       "arch": null,

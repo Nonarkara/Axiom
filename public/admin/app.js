@@ -1545,6 +1545,10 @@ function syncLocaleButtons() {
   document.querySelectorAll('[data-locale]').forEach((button) => {
     button.classList.toggle('is-active', button.getAttribute('data-locale') === state.activeLocale);
   });
+  /* The page speaks the selected language, so the document says so too:
+     screen readers, the Thai face and the Thai line-height follow lang. */
+  const langByLocale = { en: 'en', th: 'th', zh: 'zh-Hans', ts: 'en' };
+  document.documentElement.lang = langByLocale[state.activeLocale] || 'en';
 }
 
 function getCopyValue(copy, key) {

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chrome budget fixture</title>
+  <!--
+    CH-01 fixture.
+
+    Appendix B's fixture carries a 90px fixed bar and expects CH-01. §7 sets
+    the chrome budget for a content site at "≤18% viewport height phones, ≤12%
+    desktop (≈150px @844, ≈108px @900)". A 90px bar is inside that budget, so
+    the reference build is right not to fire and Appendix B's line is a slip in
+    a table the guide says was never run. §5 is explicit that CH-01 fires when
+    chrome "exceed[s] budget (§7)", so the budget wins.
+
+    This fixture carries a 130px fixed bar, which exceeds that budget at every
+    viewport the checker tests:
+      320×568  130/568 = 22.9%  > 18%
+      390×844  130/844 = 15.4%  > 12%
+      768×1024 130/1024 = 12.7% > 12%
+      1024×768 130/768 = 16.9%  > 12%
+      1440×900 130/900 = 14.4%  > 12%
+    So the rule is proved live against a bar that really does exceed it.
+  -->
+  <style>
+    body { margin: 0; font-family: Inter, sans-serif; }
+    .bar { position: fixed; top: 0; left: 0; right: 0; height: 130px; background: #fff; z-index: 1000; }
+    .below { padding: 150px 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="bar">chrome 130px</div>
+  <div class="below">The bar above is 130px tall and fixed. It eats more than the §7 budget.</div>
+</body>
+</html>

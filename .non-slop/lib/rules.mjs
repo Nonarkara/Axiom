@@ -257,8 +257,19 @@ export const RULES = [
     file: (ctx) => first(ctx, /<meta[^>]+name=["']generator["'][^>]+content=["'](?:v0|lovable|bolt|gpt engineer)|lovable-tagger|cdn\.gpteng\.co|gptengineer\.js|made with bolt|built with v0|data-lovable/i) },
 
   // ── Accessibility & languages (from the review gate; mechanical part only)
-  { id: "img-alt", sev: "P1", cat: "a11y", kinds: ["markup", "script"], title: "Images without alt (use alt=\"\" for decoration)", fix: "Describe what the image says, in the page's language; alt=\"\" if decorative.", keep: "Never.", noAllow: true,
-    file: (ctx) => { let n = 0, at = -1; for (const m of matches(ctx.text, /<(?:img|Image)\b(?![^>]*\balt\s*=)(?![^>]*\{\s*\.\.\.)[^>]*>/g)) { n++; if (at < 0) at = m.index; } return n ? [{ line: lineAt(ctx.text, at), detail: `${n} image(s)` }] : []; } },
+  // Scope: a rendered document, not a script that talks about images.
+  //
+  // The rule's subject is an image element a reader will see. A build script
+  // that holds the string "<img>" in a regex, a template or a comment holds
+  // no image, and a finding that cannot be acted on teaches the owner to
+  // ignore the rule — which is worse than no rule. Nothing is lost: the page
+  // that ships is scanned in its own right, and the generated index.html is
+  // markup, so every image a reader meets is still judged here.
+  //
+  // The tag must also carry an attribute, so a bare "<img>" written in prose
+  // is not read as an element.
+  { id: "img-alt", sev: "P1", cat: "a11y", kinds: ["markup"], title: "Images without alt (use alt=\"\" for decoration)", fix: "Describe what the image says, in the page's language; alt=\"\" if decorative.", keep: "Never.", noAllow: true,
+    file: (ctx) => { let n = 0, at = -1; for (const m of matches(ctx.text, /<(?:img|Image)\s+(?![^>]*\balt\s*=)(?![^>]*\{\s*\.\.\.)[^>]*>/gi)) { n++; if (at < 0) at = m.index; } return n ? [{ line: lineAt(ctx.text, at), detail: `${n} image(s)` }] : []; } },
   { id: "unnamed-button", sev: "P1", cat: "a11y", kinds: ["markup", "script"], title: "Icon-only button with no accessible name", fix: "Add aria-label (in the page's language) or visible text.", keep: "Never.", noAllow: true,
     file: (ctx) => { for (const m of matches(ctx.text, /<button\b([^>]*)>\s*(<svg[\s\S]*?<\/svg>|<i\b[^>]*><\/i>|<[A-Z]\w*(?:Icon)?\b[^>]*\/>)\s*<\/button>/g)) if (!/aria-label|aria-labelledby|title=/.test(m[1])) return [{ line: lineAt(ctx.text, m.index), detail: m[0].slice(0, 60).replace(/\s+/g, " ") }]; return []; } },
   { id: "focus-removed", sev: "P1", cat: "a11y", kinds: ["css", "markup", "script"], scope: "project", title: "Focus outline removed with no :focus-visible replacement anywhere", fix: "Keep a visible focus style (outline 2px, offset 2px) on every interactive element.", keep: "Never.", noAllow: true,

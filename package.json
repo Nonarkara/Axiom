@@ -37,6 +37,12 @@
     "research:build": "node scripts/research/build.mjs",
     "research:check": "node scripts/research/build.mjs --check",
     "qa:research": "node .qa/research.mjs",
-    "check:slop": "node .non-slop/bin/non-slop.mjs scan . --baseline non-slop-baseline.json --fail-on=P1"
+    "check:slop": "node .non-slop/bin/non-slop.mjs scan . --baseline non-slop-baseline.json --fail-on=P1",
+    "check:slop:selftest": "node tools/slop-selftest.mjs",
+    "check:slop:runtime": "node tools/slop-check.mjs http://127.0.0.1:5312/ --out slop-out",
+    "qa:images": "node .qa/find-orphan-assets.mjs --root public --root axiomx",
+    "qa:image-display": "node .qa/measure-image-display.mjs",
+    "qa:art-display": "node .qa/measure-art-display.mjs",
+    "qa:slop-allow": "node .qa/falsify-slop-allow.mjs"
   }
 }

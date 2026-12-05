@@ -17,6 +17,38 @@
    Variables are inherited from :root in rams.css.
    ============================================================ */
 
+/* ----- Type scale ------------------------------------------------------
+   The house ladder is stated once, in public/rams.css: label 10 ·
+   micro 11 · body 13 · lede 15 · value 20 · title · lead · display.
+   The hero's instruments need sizes that sit between those steps — the
+   HUD's micro labels, the node rail, the featured panel — and the
+   ladder has no step for them. So each size the hero uses is named
+   here and carries the value it renders at today: no size on the page
+   changes, the sizes are just said out loud, once, in one place. */
+:root {
+  --t-7: 7px;
+  --t-8: 8px;
+  --t-8-5: 8.5px;
+  --t-9: 9px;
+  --t-9-5: 9.5px;
+  --t-10: 10px;
+  --t-10-5: 10.5px;
+  --t-11: 11px;
+  --t-12: 12px;
+  --t-13: 13px;
+  --t-14: 14px;
+  --t-15: 15px;
+  --t-16: 16px;
+  --t-17: 17px;
+  --t-18: 18px;
+  --t-22: 22px;
+  --t-24: 24px;
+  --t-28: 28px;
+  --t-36: 36px;
+  --t-48: 48px;
+  --t-60: 60px;
+}
+
 #hero {
   position: relative;
   width: 100%;
@@ -51,7 +83,7 @@
 /* Retain the editorial edition's source credit; keep keyboard map navigation. */
 #heroMap .leaflet-control-attribution {
   display: block !important;
-  font-size: 10px;
+  font-size: var(--t-10);
   background: #171a1e;
   color: var(--paper);
 }
@@ -87,7 +119,6 @@
   margin: 0;
   background: var(--accent);
   border: 1px solid var(--paper);
-  box-shadow: none;
   cursor: pointer;
 }
 
@@ -98,7 +129,6 @@
   padding: 0;
   background: transparent;
   border: 0;
-  box-shadow: none;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -111,7 +141,6 @@
   height: 10px;
   background: var(--ocher);
   border: 1px solid var(--paper);
-  box-shadow: none;
 }
 
 .sat-project-pin { display: flex; justify-content: center; align-items: flex-start; }
@@ -129,7 +158,7 @@
   border: 1px solid rgba(255, 255, 255, 0.28);
   color: var(--paper);
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 9px;
+  font-size: var(--t-9);
   font-weight: 700;
   letter-spacing: 0.14em;
   line-height: 1.2;
@@ -168,7 +197,7 @@
   top: 22px;
   right: 22px;
   font-family: ui-monospace, "JetBrains Mono", "IBM Plex Mono", monospace;
-  font-size: 11px;
+  font-size: var(--t-11);
   font-weight: 600;
   letter-spacing: 0.22em;
   color: var(--paper);
@@ -220,7 +249,7 @@
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.28);
   font-family: var(--mono, ui-monospace, "JetBrains Mono", monospace);
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -237,7 +266,7 @@
   border: 0;
   border-right: 1px solid rgba(255, 255, 255, 0.12);
   font-family: var(--mono, ui-monospace, "JetBrains Mono", monospace);
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0.16em;
   color: var(--paper);
@@ -249,12 +278,10 @@
   width: 6px;
   height: 6px;
   background: var(--paper);
-  box-shadow: none;
 }
 
 .map-mode-dot.exploring {
   background: var(--ocher);
-  box-shadow: none;
 }
 
 .map-mode-label.exploring {
@@ -296,7 +323,7 @@
   background: transparent;
   border: 0;
   font-family: var(--mono, ui-monospace, "JetBrains Mono", monospace);
-  font-size: 9px;
+  font-size: var(--t-9);
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -331,7 +358,7 @@
 .sat-control-label {
   padding: 0 8px;
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0.12em;
   color: var(--paper);
@@ -351,7 +378,7 @@
   border: none;
   border-left: 1px solid rgba(255, 255, 255, 0.1);
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--paper);
@@ -388,7 +415,7 @@
   display: inline-flex;
   align-items: center;
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 10px;
+  font-size: var(--t-10);
   letter-spacing: 0.04em;
   color: var(--paper);
   opacity: 0.55;
@@ -416,7 +443,7 @@
 }
 
 .intel-overlay-header {
-  font-size: 9px;
+  font-size: var(--t-9);
   font-weight: 700;
   letter-spacing: 0.18em;
   color: var(--paper);
@@ -426,7 +453,7 @@
 }
 
 .intel-overlay-value {
-  font-size: 18px;
+  font-size: var(--t-18);
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--accent);
@@ -435,7 +462,7 @@
 }
 
 .intel-overlay-meta {
-  font-size: 9px;
+  font-size: var(--t-9);
   letter-spacing: 0.12em;
   color: var(--paper);
   opacity: 0.7;
@@ -487,7 +514,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: var(--t-10);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   opacity: 0.9;
@@ -504,10 +531,9 @@
   width: 6px;
   height: 6px;
   background: var(--paper);
-  box-shadow: none;
 }
 .sat-hud-theatre {
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   color: var(--paper);
 }
@@ -524,7 +550,7 @@
   opacity: 0.7;
 }
 
-.hero-footprint-note { margin: 0; color: var(--paper); font-size: 11px; line-height: 1.5; }
+.hero-footprint-note { margin: 0; color: var(--paper); font-size: var(--t-11); line-height: 1.5; }
 
 .sat-hud-provider,
 .sat-hud-coord,
@@ -538,7 +564,7 @@
 }
 
 .sat-hud-tile {
-  font-size: 9px;
+  font-size: var(--t-9);
   opacity: 0.55;
   white-space: nowrap;
   overflow: hidden;
@@ -615,7 +641,7 @@
 }
 
 .hero-console__title {
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -643,7 +669,7 @@
   color: var(--paper);
   opacity: 0.65;
   font-family: inherit;
-  font-size: 9.5px;
+  font-size: var(--t-9-5);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -667,7 +693,7 @@
 }
 
 .hero-console__tab-num {
-  font-size: 8.5px;
+  font-size: var(--t-8-5);
   opacity: 0.75;
   white-space: nowrap;
 }
@@ -712,7 +738,7 @@
 }
 
 .hero-console__metric-val {
-  font-size: 18px;
+  font-size: var(--t-18);
   font-weight: 800;
   color: var(--paper);
   font-variant-numeric: tabular-nums;
@@ -720,7 +746,7 @@
 }
 
 .hero-console__metric-lbl {
-  font-size: 8.5px;
+  font-size: var(--t-8-5);
   letter-spacing: 0.04em;
   opacity: 0.65;
   line-height: 1.3;
@@ -750,7 +776,7 @@
 }
 
 .hero-console__item-tag {
-  font-size: 8.5px;
+  font-size: var(--t-8-5);
   font-weight: 700;
   letter-spacing: 0.1em;
   color: var(--ocher);
@@ -758,7 +784,7 @@
 }
 
 .hero-console__item-name {
-  font-size: 11px;
+  font-size: var(--t-11);
   font-weight: 700;
   line-height: 1.35;
   color: var(--paper);
@@ -767,7 +793,7 @@
 
 .hero-console__item-desc {
   margin: 0;
-  font-size: 10px;
+  font-size: var(--t-10);
   line-height: 1.45;
   opacity: 0.75;
 }
@@ -791,21 +817,21 @@
 }
 
 .hero-console__impact-num {
-  font-size: 14px;
+  font-size: var(--t-14);
   font-weight: 800;
   color: var(--ocher);
   letter-spacing: 0.04em;
 }
 
 .hero-console__impact-title {
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   color: var(--paper);
 }
 
 .hero-console__impact-desc {
   margin: 0;
-  font-size: 9px;
+  font-size: var(--t-9);
   line-height: 1.4;
   opacity: 0.7;
 }
@@ -822,7 +848,7 @@
   padding: 3px 6px;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  font-size: 9px;
+  font-size: var(--t-9);
   color: var(--ocher);
   letter-spacing: 0.05em;
 }
@@ -841,13 +867,13 @@
 }
 
 .hero-console__dna-idx {
-  font-size: 11px;
+  font-size: var(--t-11);
   font-weight: 700;
   color: var(--ocher);
 }
 
 .hero-console__dna-title {
-  font-size: 10.5px;
+  font-size: var(--t-10-5);
   font-weight: 700;
   color: var(--paper);
   display: block;
@@ -855,7 +881,7 @@
 
 .hero-console__dna-desc {
   margin: 2px 0 0;
-  font-size: 9.5px;
+  font-size: var(--t-9-5);
   line-height: 1.4;
   opacity: 0.75;
 }
@@ -868,7 +894,7 @@
   padding: 6px 10px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   background: rgba(10, 12, 16, 0.9);
-  font-size: 9px;
+  font-size: var(--t-9);
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -909,7 +935,7 @@
   background: var(--accent);
   color: var(--paper);
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 10px;
+  font-size: var(--t-10);
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -953,7 +979,7 @@
 .hero-subtitle {
   max-width: 540px;
   margin: 0;
-  font-size: 17px;
+  font-size: var(--t-17);
   line-height: 1.55;
   font-weight: 500;
   color: var(--paper);
@@ -1000,7 +1026,7 @@
   border: 0;
   color: var(--ink);
   font: inherit;
-  font-size: 14px;
+  font-size: var(--t-14);
   font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--line);
@@ -1025,7 +1051,7 @@
 .hero-node-strip-label {
   margin-bottom: 8px;
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 9px;
+  font-size: var(--t-9);
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1074,14 +1100,14 @@
 }
 
 .hero-node-name {
-  font-size: 13px;
+  font-size: var(--t-13);
   font-weight: 700;
   letter-spacing: 0;
 }
 
 .hero-node-meta {
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 9px;
+  font-size: var(--t-9);
   letter-spacing: 0;
   text-transform: uppercase;
   opacity: 0.7;
@@ -1118,7 +1144,7 @@
 }
 
 .hero-stat-value {
-  font-size: 22px;
+  font-size: var(--t-22);
   font-weight: 800;
   letter-spacing: 0;
   color: var(--paper);
@@ -1128,7 +1154,7 @@
 
 .hero-stat-label {
   font-family: ui-monospace, "JetBrains Mono", monospace;
-  font-size: 9px;
+  font-size: var(--t-9);
   font-weight: 600;
   letter-spacing: 0;
   line-height: 1.5;
@@ -1160,7 +1186,7 @@
     grid-template-areas: 'mode status' 'copy copy' 'nodes nodes' 'brief stats';
   }
   .hero-stats { gap: 18px; }
-  .hero-stat-value { font-size: 18px; }
+  .hero-stat-value { font-size: var(--t-18); }
   /* Controls share the first row; the brief stays in normal grid flow. */
   .map-mode { top: auto; left: auto; }
   .sat-hud {
@@ -1173,7 +1199,7 @@
   }
   /* Mobile fallback: keep the DOM city label visible since the canvas
      tick is hidden under the Leaflet map. Compact for narrow viewport. */
-  .hero-city-label { top: 14px; right: 14px; font-size: 10px; }
+  .hero-city-label { top: 14px; right: 14px; font-size: var(--t-10); }
   .sat-controls { bottom: 12px; right: 12px; flex-wrap: wrap; }
   #intelOverlayDubai,
   #intelOverlayBangkok { display: none; }
@@ -1199,7 +1225,7 @@
   }
   .hero-copy { gap: 8px; }
   .hero-map-space { display: block; grid-area: map; min-height: 180px; pointer-events: none; min-width: 0; }
-  .hero-subtitle { font-size: 15px; line-height: 1.45; }
+  .hero-subtitle { font-size: var(--t-15); line-height: 1.45; }
   /* The place and system count keep their own rows: a tour stop must not
      push the primary action down when its name reaches the wrap boundary. */
   .sat-hud { flex-direction: row; flex-wrap: wrap; gap: 8px; align-items: center; justify-self: end; }
@@ -1224,17 +1250,17 @@
   .hero-actions .btn--ghost {
     min-height: 44px;
     padding: 8px 10px;
-    font-size: 10px;
+    font-size: var(--t-10);
     letter-spacing: 0;
     min-width: 0;
     max-width: fit-content; /* buttons size to their text, never stretch to fill the row */
     text-align: center;
   }
-  .sat-hud { font-size: 10px; padding: 6px 8px; min-width: 0; }
+  .sat-hud { font-size: var(--t-10); padding: 6px 8px; min-width: 0; }
   .sat-hud-row { gap: 8px; flex-wrap: wrap; }
   /* .hero-city-label is canvas-rendered (pretext overlay); the DOM stays
      in the accessibility tree for screen readers, no mobile override. */
-  .sat-btn { font-size: 11px; }
+  .sat-btn { font-size: var(--t-11); }
   .sat-hud-tile { display: none; } /* hide CARTO tile-source debug line on mobile */
   .sat-hud-provider { display: none; } /* hide CARTO source on mobile (debug info) */
   .sat-source-note { display: none; } /* hide CARTO source in bottom-left on mobile */
@@ -1243,7 +1269,7 @@
 }
 
 @media (max-width: 1023px) {
-  .sat-btn { font-size: 11px; } /* bigger touch target for tablet touch */
+  .sat-btn { font-size: var(--t-11); } /* bigger touch target for tablet touch */
   .sat-hud-tile { display: none; } /* hide debug tile line on tablet too */
 }
 
@@ -1320,7 +1346,6 @@
   font-family: var(--mono, 'IBM Plex Mono', monospace);
   text-decoration: none;
   transition: background 150ms ease, border-color 150ms ease;
-  box-shadow: none;
 }
 
 .hero-featured-badge:hover {
@@ -1328,14 +1353,13 @@
   transform: none;
   border-color: rgba(255, 255, 255, 0.32);
   border-top-color: var(--accent);
-  box-shadow: none;
 }
 
 .hero-featured-badge__kicker {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 10px;
+  font-size: var(--t-10);
   letter-spacing: 0.20em;
   text-transform: uppercase;
   color: var(--accent-ink);
@@ -1348,11 +1372,10 @@
   height: 7px;
   background: var(--accent-ink);
   display: inline-block;
-  box-shadow: none;
 }
 
 .hero-featured-badge__event {
-  font-size: 9px;
+  font-size: var(--t-9);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--paper);
@@ -1361,7 +1384,7 @@
 }
 
 .hero-featured-badge__name {
-  font-size: 28px;
+  font-size: var(--t-28);
   font-weight: 700;
   letter-spacing: 0.01em;
   color: var(--paper);
@@ -1370,7 +1393,7 @@
 }
 
 .hero-featured-badge__lede {
-  font-size: 12px;
+  font-size: var(--t-12);
   line-height: 1.5;
   color: var(--paper);
   opacity: 0.85;
@@ -1386,7 +1409,7 @@
   padding-top: 10px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   width: 100%;
-  font-size: 11px;
+  font-size: var(--t-11);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent-ink);
@@ -1396,7 +1419,7 @@
 .hero-featured-badge__cta .tri {
   margin-left: auto;
   transition: transform 200ms ease;
-  font-size: 14px;
+  font-size: var(--t-14);
 }
 
 .hero-featured-badge:hover .hero-featured-badge__cta .tri {
@@ -1439,13 +1462,13 @@
    are placed further below so they can win the cascade against the
    base rule (see "Mobile: top stack" block). */
 @media (max-width: 900px) {
-  .sat-signal-label { font-size: 8px; padding: 2px 4px; }
+  .sat-signal-label { font-size: var(--t-8); padding: 2px 4px; }
 }
 
 /* The brief participates in the grid on touch screens instead of disappearing. */
 @media (max-width: 900px) {
   .hero-featured-badge { padding: 14px 16px; }
-  .hero-featured-badge__name { font-size: 22px; }
+  .hero-featured-badge__name { font-size: var(--t-22); }
 }
 
 @media (max-width: 600px) {
@@ -1456,14 +1479,14 @@
     padding: 10px;
     width: 100%;
   }
-  .hero-featured-badge__event { margin-top: 0; font-size: 8px !important; }
+  .hero-featured-badge__event { margin-top: 0; font-size: var(--t-8) !important; }
   .hero-featured-badge__name,
   .hero-featured-badge__lede,
   .hero-featured-badge__cta { grid-column: 1 / -1; margin-top: 0; }
-  .hero-featured-badge__lede { font-size: 13px; }
+  .hero-featured-badge__lede { font-size: var(--t-13); }
   .hero-featured-badge__cta { margin-top: 4px; padding-top: 8px; }
   .hero-stats { gap: 16px; }
-  .hero-stat-value { font-size: 22px; }
+  .hero-stat-value { font-size: var(--t-22); }
   .hero-city-label { display: none; }
 }
 
@@ -1529,26 +1552,26 @@
   }
   #hero .hero-copy { gap: 2px; }
   #hero .hero-title {
-    font-size: clamp(28px, 3vw, 48px);
+    font-size: clamp(var(--t-28), 3vw, var(--t-48));
     line-height: 1.1;
   }
-  #hero .hero-subtitle { font-size: 12px; line-height: 1.3; }
+  #hero .hero-subtitle { font-size: var(--t-12); line-height: 1.3; }
   #hero .hero-badge { display: none; }
   #hero .hero-line-accent { min-height: 1em; }
   #hero .hero-actions { gap: 2px; margin-top: 2px; }
-  #hero .hero-actions .btn { padding: 4px 8px; font-size: 11px; }
+  #hero .hero-actions .btn { padding: 4px 8px; font-size: var(--t-11); }
   #hero .hero-node-strip { margin-top: -4px; }
   #hero .hero-node-strip-scroller {
     grid-template-columns: repeat(4, minmax(0, max-content));
     gap: 4px;
   }
   #hero .hero-node { padding: 2px 6px; min-height: 36px; }
-  #hero .hero-node-name { font-size: 10px; }
+  #hero .hero-node-name { font-size: var(--t-10); }
   #hero .hero-stats { gap: 6px; margin-top: -4px; }
-  #hero .hero-stat-value { font-size: 18px; }
-  #hero .hero-stat-label { font-size: 8px; }
+  #hero .hero-stat-value { font-size: var(--t-18); }
+  #hero .hero-stat-label { font-size: var(--t-8); }
   #hero .sat-hud { margin: 4px 12px 0; }
-  #hero .sat-hud-row { font-size: 8px; gap: 1px 6px; }
+  #hero .sat-hud-row { font-size: var(--t-8); gap: 1px 6px; }
   #hero .hero-proof { gap: 2px; margin: 0 12px 2px; }
   #hero .hero-console { max-height: 200px; }
   #hero .hero-console__panel { max-height: 160px; }
@@ -1621,7 +1644,7 @@
   max-width: none;
   color: var(--ink);
 }
-#hero .sat-hud-row { flex-wrap: wrap; gap: 2px 8px; font-size: 10px; }
+#hero .sat-hud-row { flex-wrap: wrap; gap: 2px 8px; font-size: var(--t-10); }
 #hero .sat-hud-row span { color: inherit; }
 /* A middot between the scope segments so "THAILAND NATIONAL …" never reads
    as one run-on word. */
@@ -1643,7 +1666,7 @@
 }
 #hero .hero-copy { gap: 8px; flex: 0 0 auto; }
 #hero .hero-title {
-  font-size: clamp(36px, 3.8vw, 60px);
+  font-size: clamp(var(--t-36), 3.8vw, var(--t-60));
   font-weight: 600;
   letter-spacing: var(--tr-display);
   line-height: 1.05;
@@ -1651,11 +1674,11 @@
 }
 #hero .hero-title em { font-style: normal; color: var(--accent); }
 #hero .hero-line-accent { min-height: 1.08em; color: var(--accent); }
-#hero .hero-subtitle { font-size: 14px; line-height: 1.4; color: var(--ink); opacity: 1; }
+#hero .hero-subtitle { font-size: var(--t-14); line-height: 1.4; color: var(--ink); opacity: 1; }
 #hero .hero-badge { padding: 0; background: none; color: var(--accent); }
 #hero .hero-badge-dot { background: var(--accent); }
 #hero .hero-actions { margin: 0; gap: 6px; }
-#hero .hero-actions .btn { padding: 6px 8px; font-size: 12px; }
+#hero .hero-actions .btn { padding: 6px 8px; font-size: var(--t-12); }
 #hero .hero-node-strip { flex: 0 0 auto; }
 /* Two columns of content-sized pills. Long scopes wrap inside a capped
    measure so both columns always fit the narrow instrument panel — no pill
@@ -1670,7 +1693,7 @@
 }
 #hero .hero-node { padding: 4px 6px; min-height: 44px; background: transparent; color: var(--ink); border-color: var(--line); }
 #hero .hero-node.is-active { background: var(--accent); color: var(--paper); }
-#hero .hero-node-name { font-size: 12px; }
+#hero .hero-node-name { font-size: var(--t-12); }
 #hero .hero-node-meta { max-width: 160px; overflow-wrap: anywhere; }
 
 /* A panel too narrow for two pill columns takes one — every theatre stays
@@ -1682,7 +1705,7 @@
   #hero .hero-node-strip-scroller { grid-template-columns: minmax(0, max-content); }
 }
 #hero .hero-stats { flex: 0 0 auto; align-self: start; gap: 12px; }
-#hero .hero-stat-value { font-size: 22px; color: var(--ink); }
+#hero .hero-stat-value { font-size: var(--t-22); color: var(--ink); }
 #hero .hero-stat-label { color: var(--ink); opacity: 1; }
 #hero .hero-proof { grid-area: brief; margin: 0 12px 8px; gap: 4px; min-height: 0; height: 100%; }
 #hero .hero-console { max-height: none; height: 100%; min-height: 0; }
@@ -1690,7 +1713,7 @@
 #hero .hero-console__head, #hero .hero-console__foot { flex: 0 0 auto; }
 #hero .hero-console__list { grid-template-columns: minmax(0, 1fr); }
 #hero .hero-console__foot { grid-template-columns: minmax(0, 1fr); }
-#hero .hero-footprint-note { color: var(--ink); font-size: 10px; line-height: 1.3; }
+#hero .hero-footprint-note { color: var(--ink); font-size: var(--t-10); line-height: 1.3; }
 #hero .hero-city-label { display: none; }
 #hero .hero-console * { letter-spacing: 0; }
 
@@ -1712,23 +1735,23 @@
   #heroMap { position: relative; grid-area: map; inset: auto; width: 100%; height: 100%; }
   #hero .hero-map-space { height: 60svh; }
   #hero .hero-content { overflow: visible; }
-  #hero .hero-title { font-size: 24px; }
+  #hero .hero-title { font-size: var(--t-24); }
   #hero .hero-copy { gap: 2px; }
-  #hero .hero-subtitle { font-size: 10px; line-height: 1.2; }
+  #hero .hero-subtitle { font-size: var(--t-10); line-height: 1.2; }
   /* Compact node pills on phone so primary action stays in first screen.
      Single row of 4 pills (was 2 rows of 2) saves ~48px. */
   #hero .hero-node-strip-scroller { gap: 2px; grid-template-columns: repeat(4, minmax(0, max-content)); }
   #hero .hero-node { min-height: 44px; padding: 3px 6px; }
-  #hero .hero-node-name { font-size: 10px; }
+  #hero .hero-node-name { font-size: var(--t-10); }
   #hero .hero-node-meta { display: none; }
   #hero .hero-stats { gap: 2px; margin-top: -4px; }
-  #hero .hero-stat-value { font-size: 16px; }
-  #hero .hero-stat-label { font-size: 7px; }
+  #hero .hero-stat-value { font-size: var(--t-16); }
+  #hero .hero-stat-label { font-size: var(--t-7); }
   #hero .hero-actions { gap: 0; margin-top: 0; }
-  #hero .hero-actions .btn { padding: 2px 4px; font-size: 9px; }
-  #hero .hero-actions .hero-link { font-size: 10px; padding: 0 1px; }
+  #hero .hero-actions .btn { padding: 2px 4px; font-size: var(--t-9); }
+  #hero .hero-actions .hero-link { font-size: var(--t-10); padding: 0 1px; }
   #hero .sat-hud { justify-self: start; margin: 0 12px 0; }
-  #hero .sat-hud-row { font-size: 7px; gap: 0 3px; }
+  #hero .sat-hud-row { font-size: var(--t-7); gap: 0 3px; }
   #hero .sat-hud-row:has(.sat-hud-signals),
   #hero .sat-hud-signals { display: flex; }
   #hero .sat-hud-row:first-child { display: flex; }

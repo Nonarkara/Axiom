@@ -1,0 +1,1982 @@
+[
+  {
+    "surface": "axiomx",
+    "path": "art/page-hero.webp?v=20261117club1",
+    "maxDisplayW": 1020,
+    "maxDisplayH": 522,
+    "naturalW": 1920,
+    "naturalH": 1210,
+    "seenAt": 1440,
+    "source": "art/page-hero.webp?v=20261117club1"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/ai-council.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 1165,
+    "seenAt": 1440,
+    "source": "images/ai-council.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/ai-council.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 1165,
+    "seenAt": 1440,
+    "source": "images/ai-council.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/bangkok-eec-roundtable.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1920,
+    "naturalH": 1280,
+    "seenAt": 1440,
+    "source": "images/bangkok-eec-roundtable.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/bangkok-eec-roundtable.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1920,
+    "naturalH": 1280,
+    "seenAt": 1440,
+    "source": "images/bangkok-eec-roundtable.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/flooddash-blueprint.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 448,
+    "seenAt": 1440,
+    "source": "images/flooddash-blueprint.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/flooddash-blueprint.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 448,
+    "seenAt": 1440,
+    "source": "images/flooddash-blueprint.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/kyoto-aisc-2026.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 4032,
+    "naturalH": 3024,
+    "seenAt": 1440,
+    "source": "images/kyoto-aisc-2026.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/leap-east-panel-speakers.png",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 864,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "images/leap-east-panel-speakers.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/leap-east-panel-speakers.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 864,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "images/leap-east-panel-speakers.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/osaka-keynote.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/osaka-keynote.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/osaka-keynote.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/osaka-keynote.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/otsu-ascn-2026.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1280,
+    "naturalH": 960,
+    "seenAt": 1440,
+    "source": "images/otsu-ascn-2026.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/phuket-dashboard.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 439,
+    "seenAt": 1440,
+    "source": "images/phuket-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/phuket-dashboard.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 439,
+    "seenAt": 1440,
+    "source": "images/phuket-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/shanghai-stage-screen.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/shanghai-stage-screen.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/shanghai-stage-screen.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/shanghai-stage-screen.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/singapore-workshop.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1200,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "images/singapore-workshop.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/singapore-workshop.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1200,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "images/singapore-workshop.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/songdo-unpog-2026.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 1280,
+    "naturalH": 853,
+    "seenAt": 1440,
+    "source": "images/songdo-unpog-2026.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/taipei-stage.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/taipei-stage.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/taipei-stage.webp",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 760,
+    "naturalH": 506,
+    "seenAt": 1440,
+    "source": "images/taipei-stage.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "images/taoyuan-ncu-2026.jpg",
+    "maxDisplayW": 138,
+    "maxDisplayH": 105,
+    "naturalW": 4000,
+    "naturalH": 3000,
+    "seenAt": 1440,
+    "source": "images/taoyuan-ncu-2026.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "media/showcase/youtube-field.jpg",
+    "maxDisplayW": 478,
+    "maxDisplayH": 268,
+    "naturalW": 480,
+    "naturalH": 360,
+    "seenAt": 1440,
+    "source": "media/showcase/youtube-field.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "media/showcase/youtube-field.webp",
+    "maxDisplayW": 478,
+    "maxDisplayH": 268,
+    "naturalW": 480,
+    "naturalH": 360,
+    "seenAt": 1440,
+    "source": "media/showcase/youtube-field.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/probono/ascn.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1080,
+    "seenAt": 1440,
+    "source": "photos/probono/ascn.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/probono/csco.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1080,
+    "seenAt": 1440,
+    "source": "photos/probono/csco.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/probono/scl.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 789,
+    "seenAt": 1440,
+    "source": "photos/probono/scl.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/probono/solomon.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1400,
+    "naturalH": 1400,
+    "seenAt": 1440,
+    "source": "photos/probono/solomon.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/probono/usdot.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "photos/probono/usdot.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/products/Phuket Smart Bus.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "photos/products/Phuket Smart Bus.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "photos/products/SLIC Index.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "photos/products/SLIC Index.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ascn.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/ascn.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ascn.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/ascn.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/asiawatch.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 625,
+    "seenAt": 1440,
+    "source": "screenshots/asiawatch.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/asiawatch.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 625,
+    "seenAt": 1440,
+    "source": "screenshots/asiawatch.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/bangkok-ioc.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 558,
+    "seenAt": 1440,
+    "source": "screenshots/bangkok-ioc.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/bangkok-ioc.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 558,
+    "seenAt": 1440,
+    "source": "screenshots/bangkok-ioc.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/burma.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/burma.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/burma.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/burma.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/carbon.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/carbon.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/carbon.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/carbon.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/champion.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/champion.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/champion.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/champion.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/chonburi-new.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/chonburi-new.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/chonburi-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/chonburi-new.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/chula-new.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/chula-new.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/chula-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/chula-new.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/cityhub-cnx.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/cityhub-cnx.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/cityhub-cnx.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/cityhub-cnx.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/cityhub.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/cityhub.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/cityhub.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/cityhub.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/club.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 608,
+    "seenAt": 1440,
+    "source": "screenshots/club.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/club.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 608,
+    "seenAt": 1440,
+    "source": "screenshots/club.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/co.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 662,
+    "seenAt": 1440,
+    "source": "screenshots/co.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/co.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 662,
+    "seenAt": 1440,
+    "source": "screenshots/co.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/constitution-reader.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1200,
+    "naturalH": 678,
+    "seenAt": 1440,
+    "source": "screenshots/constitution-reader.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/constitution-reader.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1200,
+    "naturalH": 678,
+    "seenAt": 1440,
+    "source": "screenshots/constitution-reader.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dao-palette.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/dao-palette.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dao-palette.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/dao-palette.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/daytraders-new-v2.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 421,
+    "seenAt": 1440,
+    "source": "screenshots/daytraders-new-v2.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/daytraders-new-v2.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 421,
+    "seenAt": 1440,
+    "source": "screenshots/daytraders-new-v2.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dhaka.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 586,
+    "seenAt": 1440,
+    "source": "screenshots/dhaka.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dhaka.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 586,
+    "seenAt": 1440,
+    "source": "screenshots/dhaka.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dog.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/dog.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/dog.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/dog.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/each.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/each.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/each.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/each.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ekkasarn-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/ekkasarn-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ekkasarn-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/ekkasarn-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/flood-ami.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/flood-ami.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/flood-ami.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/flood-ami.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/flooddash-fb.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1200,
+    "naturalH": 750,
+    "seenAt": 1440,
+    "source": "screenshots/flooddash-fb.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/flooddash-fb.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1200,
+    "naturalH": 750,
+    "seenAt": 1440,
+    "source": "screenshots/flooddash-fb.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/foresight.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/foresight.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/foresight.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/foresight.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/formhypes.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1440,
+    "naturalH": 900,
+    "seenAt": 1440,
+    "source": "screenshots/formhypes.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/formhypes.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1440,
+    "naturalH": 900,
+    "seenAt": 1440,
+    "source": "screenshots/formhypes.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/globalmonitor-classic.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/globalmonitor-classic.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/globalmonitor-classic.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/globalmonitor-classic.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/hcmcx-dashboard.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 452,
+    "seenAt": 1440,
+    "source": "screenshots/hcmcx-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/hcmcx-dashboard.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 452,
+    "seenAt": 1440,
+    "source": "screenshots/hcmcx-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/hikaru-non-go.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1194,
+    "naturalH": 834,
+    "seenAt": 1440,
+    "source": "screenshots/hikaru-non-go.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/hikaru-non-go.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1194,
+    "naturalH": 834,
+    "seenAt": 1440,
+    "source": "screenshots/hikaru-non-go.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/horizon45-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/horizon45-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/horizon45-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/horizon45-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/jakarta-20261024.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/jakarta-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/jakarta-20261024.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "screenshots/jakarta-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kl.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 662,
+    "seenAt": 1440,
+    "source": "screenshots/kl.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kl.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 662,
+    "seenAt": 1440,
+    "source": "screenshots/kl.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kmitl.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 512,
+    "seenAt": 1440,
+    "source": "screenshots/kmitl.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kmitl.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 512,
+    "seenAt": 1440,
+    "source": "screenshots/kmitl.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kuching.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/kuching.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/kuching.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/kuching.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ladder-funds.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/ladder-funds.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/ladder-funds.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 661,
+    "seenAt": 1440,
+    "source": "screenshots/ladder-funds.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/lcb-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 480,
+    "seenAt": 1440,
+    "source": "screenshots/lcb-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/lcb-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 480,
+    "seenAt": 1440,
+    "source": "screenshots/lcb-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/life.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 583,
+    "seenAt": 1440,
+    "source": "screenshots/life.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/life.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 583,
+    "seenAt": 1440,
+    "source": "screenshots/life.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/llm.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 724,
+    "seenAt": 1440,
+    "source": "screenshots/llm.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/llm.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 724,
+    "seenAt": 1440,
+    "source": "screenshots/llm.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/malaysia-20261024.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "screenshots/malaysia-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/malaysia-20261024.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "screenshots/malaysia-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/miaoshen.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 480,
+    "naturalH": 333,
+    "seenAt": 1440,
+    "source": "screenshots/miaoshen.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/miaoshen.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 480,
+    "naturalH": 333,
+    "seenAt": 1440,
+    "source": "screenshots/miaoshen.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/mtt-dashboard.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 509,
+    "seenAt": 1440,
+    "source": "screenshots/mtt-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/mtt-dashboard.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 509,
+    "seenAt": 1440,
+    "source": "screenshots/mtt-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/nsp-v2-prototype.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 479,
+    "seenAt": 1440,
+    "source": "screenshots/nsp-v2-prototype.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/nsp-v2-prototype.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 479,
+    "seenAt": 1440,
+    "source": "screenshots/nsp-v2-prototype.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/palette-126.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "screenshots/palette-126.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/palette-126.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "screenshots/palette-126.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/pavilion.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 638,
+    "seenAt": 1440,
+    "source": "screenshots/pavilion.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/pavilion.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 638,
+    "seenAt": 1440,
+    "source": "screenshots/pavilion.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/sciti-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/sciti-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/sciti-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "screenshots/sciti-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/secondbrain_obsidian.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 446,
+    "seenAt": 1440,
+    "source": "screenshots/secondbrain_obsidian.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/secondbrain_obsidian.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 446,
+    "seenAt": 1440,
+    "source": "screenshots/secondbrain_obsidian.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/sikhio-dashboard.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 516,
+    "seenAt": 1440,
+    "source": "screenshots/sikhio-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/sikhio-dashboard.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 516,
+    "seenAt": 1440,
+    "source": "screenshots/sikhio-dashboard.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/simcity.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "screenshots/simcity.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/simcity.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 800,
+    "seenAt": 1440,
+    "source": "screenshots/simcity.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/soccer.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/soccer.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/soccer.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1280,
+    "naturalH": 720,
+    "seenAt": 1440,
+    "source": "screenshots/soccer.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tdv.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1400,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/tdv.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tdv.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1400,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/tdv.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/techhunt.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 577,
+    "seenAt": 1440,
+    "source": "screenshots/techhunt.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/techhunt.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 577,
+    "seenAt": 1440,
+    "source": "screenshots/techhunt.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tkcx.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 446,
+    "seenAt": 1440,
+    "source": "screenshots/tkcx.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tkcx.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 446,
+    "seenAt": 1440,
+    "source": "screenshots/tkcx.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tsunami.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 573,
+    "seenAt": 1440,
+    "source": "screenshots/tsunami.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/tsunami.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 573,
+    "seenAt": 1440,
+    "source": "screenshots/tsunami.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/universe-69.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/universe-69.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/universe-69.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 587,
+    "seenAt": 1440,
+    "source": "screenshots/universe-69.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/vision-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 595,
+    "seenAt": 1440,
+    "source": "screenshots/vision-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/vision-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 595,
+    "seenAt": 1440,
+    "source": "screenshots/vision-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/world-console.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/world-console.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/world-console.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1600,
+    "naturalH": 1000,
+    "seenAt": 1440,
+    "source": "screenshots/world-console.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/yala-20261024.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "screenshots/yala-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "screenshots/yala-20261024.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 576,
+    "seenAt": 1440,
+    "source": "screenshots/yala-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/20-minutes-with-dr-non.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 480,
+    "seenAt": 1440,
+    "source": "showcase/20-minutes-with-dr-non.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/20-minutes-with-dr-non.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 480,
+    "seenAt": 1440,
+    "source": "showcase/20-minutes-with-dr-non.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/airdash-thailand-20261024.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "showcase/airdash-thailand-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/airdash-thailand-20261024.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 640,
+    "seenAt": 1440,
+    "source": "showcase/airdash-thailand-20261024.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/axiom-design-core.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 566,
+    "seenAt": 1440,
+    "source": "showcase/axiom-design-core.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/axiom-design-core.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 566,
+    "seenAt": 1440,
+    "source": "showcase/axiom-design-core.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/bkk-atlas.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/bkk-atlas.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/bkk-atlas.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/bkk-atlas.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/bkk-culture.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 504,
+    "seenAt": 1440,
+    "source": "showcase/bkk-culture.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/bkk-culture.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 504,
+    "seenAt": 1440,
+    "source": "showcase/bkk-culture.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/day2.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/day2.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/day2.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/day2.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/drnon-digests.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/drnon-digests.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/drnon-digests.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/drnon-digests.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/geo.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 519,
+    "seenAt": 1440,
+    "source": "showcase/geo.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/geo.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 519,
+    "seenAt": 1440,
+    "source": "showcase/geo.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/ikigai-finance-engine.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 477,
+    "seenAt": 1440,
+    "source": "showcase/ikigai-finance-engine.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/ikigai-finance-engine.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 477,
+    "seenAt": 1440,
+    "source": "showcase/ikigai-finance-engine.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/locating-shanghai-new.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 655,
+    "seenAt": 1440,
+    "source": "showcase/locating-shanghai-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/locating-shanghai-new.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1024,
+    "naturalH": 655,
+    "seenAt": 1440,
+    "source": "showcase/locating-shanghai-new.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/lopburi.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1070,
+    "seenAt": 1440,
+    "source": "showcase/lopburi.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/lopburi.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1070,
+    "seenAt": 1440,
+    "source": "showcase/lopburi.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/luggage-tag.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1586,
+    "naturalH": 992,
+    "seenAt": 1440,
+    "source": "showcase/luggage-tag.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/luggage-tag.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1586,
+    "naturalH": 992,
+    "seenAt": 1440,
+    "source": "showcase/luggage-tag.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/luma-house.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 509,
+    "seenAt": 1440,
+    "source": "showcase/luma-house.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/luma-house.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 509,
+    "seenAt": 1440,
+    "source": "showcase/luma-house.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/mem.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/mem.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/mem.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/mem.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/moma-rules.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1580,
+    "naturalH": 988,
+    "seenAt": 1440,
+    "source": "showcase/moma-rules.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/moma-rules.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1580,
+    "naturalH": 988,
+    "seenAt": 1440,
+    "source": "showcase/moma-rules.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/non-gamer.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 517,
+    "seenAt": 1440,
+    "source": "showcase/non-gamer.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/non-gamer.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 517,
+    "seenAt": 1440,
+    "source": "showcase/non-gamer.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nonscrape.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/nonscrape.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nonscrape.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/nonscrape.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nonwriter.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/nonwriter.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nonwriter.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/nonwriter.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nst.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 516,
+    "seenAt": 1440,
+    "source": "showcase/nst.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/nst.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 516,
+    "seenAt": 1440,
+    "source": "showcase/nst.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/openclaw-setup.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 450,
+    "seenAt": 1440,
+    "source": "showcase/openclaw-setup.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/openclaw-setup.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 450,
+    "seenAt": 1440,
+    "source": "showcase/openclaw-setup.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/otop.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1172,
+    "seenAt": 1440,
+    "source": "showcase/otop.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/otop.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1920,
+    "naturalH": 1172,
+    "seenAt": 1440,
+    "source": "showcase/otop.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/rag.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 457,
+    "seenAt": 1440,
+    "source": "showcase/rag.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/rag.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 457,
+    "seenAt": 1440,
+    "source": "showcase/rag.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/rams-nycta-design-core.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 566,
+    "seenAt": 1440,
+    "source": "showcase/rams-nycta-design-core.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/rams-nycta-design-core.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 566,
+    "seenAt": 1440,
+    "source": "showcase/rams-nycta-design-core.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/scth-v2.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 456,
+    "seenAt": 1440,
+    "source": "showcase/scth-v2.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/scth-v2.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 456,
+    "seenAt": 1440,
+    "source": "showcase/scth-v2.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/shophouse-metropolis.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/shophouse-metropolis.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/shophouse-metropolis.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/shophouse-metropolis.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/superleague.jpg",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "seenAt": 1440,
+    "source": "showcase/superleague.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/superleague.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 1672,
+    "naturalH": 941,
+    "seenAt": 1440,
+    "source": "showcase/superleague.jpg"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/timepop.png",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/timepop.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "showcase/timepop.webp",
+    "maxDisplayW": 239,
+    "maxDisplayH": 91,
+    "naturalW": 800,
+    "naturalH": 500,
+    "seenAt": 1440,
+    "source": "showcase/timepop.png"
+  },
+  {
+    "surface": "axiom",
+    "path": "vendor/lucide/book-open.svg",
+    "maxDisplayW": 18,
+    "maxDisplayH": 18,
+    "naturalW": 24,
+    "naturalH": 24,
+    "seenAt": 1440,
+    "source": "vendor/lucide/book-open.svg"
+  },
+  {
+    "surface": "axiom",
+    "path": "vendor/lucide/download.svg",
+    "maxDisplayW": 18,
+    "maxDisplayH": 18,
+    "naturalW": 24,
+    "naturalH": 24,
+    "seenAt": 1440,
+    "source": "vendor/lucide/download.svg"
+  },
+  {
+    "surface": "axiom",
+    "path": "vendor/lucide/external-link.svg",
+    "maxDisplayW": 18,
+    "maxDisplayH": 18,
+    "naturalW": 24,
+    "naturalH": 24,
+    "seenAt": 1440,
+    "source": "vendor/lucide/external-link.svg"
+  },
+  {
+    "surface": "axiom",
+    "path": "vendor/lucide/info.svg",
+    "maxDisplayW": 18,
+    "maxDisplayH": 18,
+    "naturalW": 24,
+    "naturalH": 24,
+    "seenAt": 1440,
+    "source": "vendor/lucide/info.svg"
+  }
+]

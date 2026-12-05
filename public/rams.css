@@ -2400,6 +2400,13 @@ summary:focus-visible {
   display: contents;
 }
 
+/* The brand sheets are delivered the same way: a webp the reader takes, and
+   the png behind it for a browser that has not learned webp yet. The wrapper
+   is a delivery detail, not a layout box, so it must not become one. */
+.brand-preview__item picture {
+  display: contents;
+}
+
 .sys-cell__shot {
   width: 100%;
   /* height:auto is load-bearing, not a default. An <img> carries a height

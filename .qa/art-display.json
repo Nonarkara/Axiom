@@ -1,0 +1,200 @@
+[
+  {
+    "id": "100",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/100.webp?v=20261117club1",
+    "displayW": 819,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1195,
+    "complete": true
+  },
+  {
+    "id": "airdash",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/airdash.webp?v=20261117club1",
+    "displayW": 750,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1305,
+    "complete": true
+  },
+  {
+    "id": "asiawatch",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/asiawatch.webp?v=20261117club1",
+    "displayW": 676,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1449,
+    "complete": true
+  },
+  {
+    "id": "chonburi",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/chonburi.webp?v=20261117club1",
+    "displayW": 743,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1317,
+    "complete": true
+  },
+  {
+    "id": "chula",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/chula.webp?v=20261117club1",
+    "displayW": 788,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1242,
+    "complete": true
+  },
+  {
+    "id": "daytraders",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/daytraders.webp?v=20261117club1",
+    "displayW": 490,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1999,
+    "complete": true
+  },
+  {
+    "id": "dhaka",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/dhaka.webp?v=20261117club1",
+    "displayW": 714,
+    "displayH": 499,
+    "naturalW": 712,
+    "naturalH": 497,
+    "complete": true
+  },
+  {
+    "id": "each",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/each.webp?v=20261117club1",
+    "displayW": 650,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1506,
+    "complete": true
+  },
+  {
+    "id": "entity",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/entity.webp?v=20261117club1",
+    "displayW": 651,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1505,
+    "complete": true
+  },
+  {
+    "id": "hcmc",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/hcmc.webp?v=20261117club1",
+    "displayW": 767,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1276,
+    "complete": true
+  },
+  {
+    "id": "iaas",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/iaas.webp?v=20261117club1",
+    "displayW": 513,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1909,
+    "complete": true
+  },
+  {
+    "id": "ledger",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/ledger.webp?v=20261117club1",
+    "displayW": 477,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 2055,
+    "complete": true
+  },
+  {
+    "id": "mean",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/mean.webp?v=20261117club1",
+    "displayW": 501,
+    "displayH": 612,
+    "naturalW": 1310,
+    "naturalH": 1600,
+    "complete": true
+  },
+  {
+    "id": "non",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/non.webp?v=20261117club1",
+    "displayW": 504,
+    "displayH": 612,
+    "naturalW": 1317,
+    "naturalH": 1600,
+    "complete": true
+  },
+  {
+    "id": "nonscrape",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/nonscrape.webp?v=20261117club1",
+    "displayW": 337,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 2915,
+    "complete": true
+  },
+  {
+    "id": "o3",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/o3.webp?v=20261117club1",
+    "displayW": 464,
+    "displayH": 612,
+    "naturalW": 1212,
+    "naturalH": 1600,
+    "complete": true
+  },
+  {
+    "id": "superleague",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/superleague.webp?v=20261117club1",
+    "displayW": 774,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1264,
+    "complete": true
+  },
+  {
+    "id": "tsunami",
+    "width": 1440,
+    "cls": "plate-img",
+    "src": "art/tsunami.webp?v=20261117club1",
+    "displayW": 956,
+    "displayH": 612,
+    "naturalW": 1600,
+    "naturalH": 1023,
+    "complete": true
+  }
+]

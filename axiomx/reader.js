@@ -11,7 +11,7 @@
   // Cloudflare serves static assets with a four-hour max-age. A plate whose
   // file changed under the same name keeps serving the old bytes for hours,
   // so every plate is addressed by a versioned path. Bump this when art ships.
-  const ART_V = '20261117club1';
+  const ART_V = '20261205a';
   const DIAGRAMS = window.AXIOM_DIAGRAMS || {};
   const I18N = window.AXIOM_I18N || { ui: {}, systems: {}, docs: {} };
   const RESEARCH = window.AXIOM_RESEARCH || { papers: [], copy: {} };
@@ -1121,7 +1121,24 @@
         img.src = media(block.src);
         img.alt = block.alt || '';
         img.addEventListener('error', function () { img.remove(); });
-        plate.appendChild(img);
+        // A webp sibling, when the file has one: the reader takes the small
+        // file, and the png stays behind it for a browser that has not learned
+        // webp yet. The wrapper is a delivery detail and must not become a
+        // layout box, so it is display:contents in the stylesheet.
+        const webp = /\.png$/i.test(block.src)
+          ? media(block.src.replace(/\.png$/i, '.webp'))
+          : null;
+        if (webp) {
+          const pic = el('picture', 'shot-picture');
+          const source = document.createElement('source');
+          source.srcset = webp;
+          source.type = 'image/webp';
+          pic.appendChild(source);
+          pic.appendChild(img);
+          plate.appendChild(pic);
+        } else {
+          plate.appendChild(img);
+        }
       } else if (block.type === 'duo') {
         addDuo(block);
       } else if (block.type === 'defs') {

@@ -5,6 +5,45 @@ main site; an index and reading column in axiomx. The entry is the map or plate;
 its exit carries the message and next action. Research uses a compact publication
 index, not promotional cards: title, authors/version, then the PDF action.
 
+## Allow
+
+Machine-readable list for the design scanner. A choice is protected only when
+it is named here, with an owner, a reason and an expiry. Anything not named is
+still asked about. The anchor for every entry is this section.
+
+Grammar: `- rule <rule-id> in <path-glob>: <reason>`. The `in` and the glob are
+load-bearing — the scanner reads the glob as the third word of the line, so an
+entry written as `rule <id> <glob>` protects the rule in **every** file. Each
+reason below is one line on purpose: the scanner prints the first line of the
+entry as the reason, so a reason that wraps is a reason that is cut in half.
+
+- rule heavy-image in docs/**: audit captures, release evidence and long-form documentation; nothing under `docs/` is deployed, and an audit capture that cannot be re-shot keeps its full size. Owner: Non. Expires: 2027-03-01.
+- rule eyebrow-caps in axiomx/style.css: the tracked-caps mono labels are the reading room's wayfinding vocabulary, not template chrome — they name the section a reader is in. Owner: Non. Expires: 2027-03-01.
+- rule eyebrow-caps in public/co/co.css: same signage vocabulary, community directory. Owner: Non. Expires: 2027-03-01.
+- rule eyebrow-caps in public/hero.css: same signage vocabulary, main site hero. Owner: Non. Expires: 2027-03-01.
+- rule eyebrow-caps in public/vr/vr.css: same signage vocabulary, VR view. Owner: Non. Expires: 2027-03-01.
+- rule default-font in tools/__fixtures__/**: the guide's Appendix B fixture, saved unmodified at the path the guide names, carries Inter on purpose so the reference checker has something to find — test data, not the product's face. Owner: Non. Expires: 2027-03-01.
+- colour #faf9f7: Non's warm paper. The house ground on both surfaces, chosen
+  in 2025 and never a template default. Owner: Non. Expires: never.
+- colour #191712: the house ink on that paper. Owner: Non. Expires: never.
+- colour #1c4286: Lyons blue, the action colour of the main site.
+  Owner: Non. Expires: never.
+- colour #e2b540: ocher, the emphasis colour of the main site.
+  Owner: Non. Expires: never.
+- colour #00247d: the reading room's flag blue. Owner: Non. Expires: never.
+- colour #a51931: the reading room's flag red. Owner: Non. Expires: never.
+
+## Protected Voice
+
+Phrases that are the house's own register. A listed phrase is not flagged as
+filler. The anchor for every entry is this section.
+
+- phrase "all in one": the catalogue ledes are written in the house's code
+  register — a named source list and a count, the way the instrument reads.
+  "42 live sources // coast weather, sea state, market and tourism" is a
+  claim about what is on the wire, not a marketing phrase.
+  Owner: Non. Expires: 2027-03-01.
+
 ## Protected Identity
 
 - Preserve map, canvas, HUD, tour controls, console views, publications and seven
