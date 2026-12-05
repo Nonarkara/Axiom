@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-05T01:56:55.879Z",
+  "base": "6b482b5078654f946b9e18b3184f0d15605cb159",
+  "after": "b652c6b185c8172d855f2610e3d5120e26a3433e",
+  "pages": [
+    {
+      "page": "main-390",
+      "base": "6b482b5078654f946b9e18b3184f0d15605cb159",
+      "after": "b652c6b185c8172d855f2610e3d5120e26a3433e",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 6
+    },
+    {
+      "page": "main-1440",
+      "base": "6b482b5078654f946b9e18b3184f0d15605cb159",
+      "after": "b652c6b185c8172d855f2610e3d5120e26a3433e",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 6
+    },
+    {
+      "page": "book-390",
+      "base": "6b482b5078654f946b9e18b3184f0d15605cb159",
+      "after": "b652c6b185c8172d855f2610e3d5120e26a3433e",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 21
+    },
+    {
+      "page": "book-1440",
+      "base": "6b482b5078654f946b9e18b3184f0d15605cb159",
+      "after": "b652c6b185c8172d855f2610e3d5120e26a3433e",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 21
+    }
+  ]
+}
