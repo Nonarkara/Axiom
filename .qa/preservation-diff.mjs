@@ -277,4 +277,4 @@ if (failed) {
   console.error(`preservation-diff: ${failed} page(s) lost content. MSH-10 — restore it, or say why in writing.`);
   process.exit(1);
 }
-console.log("preservation-diff: nothing was removed. Headings, facts, labels and section order all survive.");
+console.log("preservation-diff: the repair removed nothing — headings, facts, labels and section order all survive.");
