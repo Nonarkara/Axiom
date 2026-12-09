@@ -1599,6 +1599,35 @@ summary:focus-visible {
   }
 }
 
+/* The strip now holds thirteen links, not eleven: Press and Research joined
+   it, and the reading-room and community links after them. Thirteen does not
+   divide into rows of two, three, four or six without stranding a link, but
+   it does into seven and six. So between 881px and 1199px, where one row no
+   longer holds all thirteen in English, the nav is decided rows of seven and
+   six for every locale, and this rule supersedes the six-column one above. */
+@media (min-width: 881px) and (max-width: 1199px) {
+  .foot__row .nav,
+  html[data-locale='vi'] .foot__row .nav,
+  html[data-locale='ts'] .foot__row .nav {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, max-content));
+    justify-content: start;
+    gap: 6px 16px;
+  }
+}
+
+/* The source view's identifiers are the widest labels there are: measured
+   from 881px to 1400px they never fit one row, so for that locale the rows
+   of seven and six hold at every width above the phone grid. */
+@media (min-width: 881px) {
+  html[data-locale='ts'] .foot__row .nav {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, max-content));
+    justify-content: start;
+    gap: 6px 16px;
+  }
+}
+
 .foot__note {
   font-size: var(--t-label);
   font-weight: 500;
