@@ -1485,13 +1485,13 @@
   --hero-display: 32px;
   --hero-map-width: 68%;
   /* Height constrained to compact budget at each breakpoint.
-     The map fills the viewport visually via fixed positioning (see #heroMap). */
+     The map fills the hero (see #heroMap). */
   max-height: calc(100svh - var(--masthead-offset, 58px));
   min-height: 540px;
   padding: 0;
   grid-template-columns: minmax(0, 68fr) minmax(0, 32fr);
   /* Three rows: tools (auto), content (max-content), brief (max-content).
-     The map fills the viewport visually via fixed positioning (see #heroMap). */
+     The map fills the hero (see #heroMap). */
   grid-template-rows: auto max-content max-content;
   grid-template-areas: 'map tools' 'map content' 'map brief';
   gap: 0;
@@ -1499,22 +1499,14 @@
   overflow: hidden;
 }
 
-/* Compact budget max-heights per breakpoint. */
+/* Above phone width the hero is as tall as its column. A fixed max-height
+   with overflow:hidden cut the stats off at 1024 and 1440. */
 @media (max-width: 700px) {
   /* Phone: use viewport height minus masthead for map coverage (MSH B9). */
   #hero { max-height: calc(100svh - var(--masthead-offset, 58px)); }
 }
-@media (min-width: 701px) and (max-width: 1279px) {
-  /* 1024px viewport (900px height): hero ≤ 640px */
-  #hero { max-height: 640px; }
-}
-@media (min-width: 1280px) and (max-width: 1439px) {
-  /* 1280px viewport (900px height): hero ≤ 610px */
-  #hero { max-height: 610px; }
-}
-@media (min-width: 1440px) {
-  /* 1440px viewport (900px height): hero ≤ 620px */
-  #hero { max-height: 620px; }
+@media (min-width: 701px) {
+  #hero { position: relative; max-height: none; }
 }
 
 /* Desktop compact overrides — reduce hero height to meet compact budget.
@@ -1556,22 +1548,24 @@
   #hero .hero-console__foot { padding: 2px 12px; }
 }
 #hero .hero-stage { display: contents; }
+/* The map belongs to the hero. It was position:fixed, which kept it painted
+   over the left 68% of every section below for the whole scroll. */
 #heroMap {
-  position: fixed;
-  top: var(--masthead-offset, 58px);
+  position: absolute;
+  top: 0;
   left: 0;
   width: var(--hero-map-width);
-  height: calc(100vh - var(--masthead-offset, 58px));
+  height: 100%;
   min-height: 0;
   filter: none;
   z-index: 1;
 }
 #heroCanvas {
-  position: fixed;
-  top: var(--masthead-offset, 58px);
+  position: absolute;
+  top: 0;
   left: 0;
   width: var(--hero-map-width);
-  height: calc(100vh - var(--masthead-offset, 58px));
+  height: 100%;
   max-width: var(--hero-map-width);
   z-index: 2;
   pointer-events: none;
