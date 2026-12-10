@@ -591,7 +591,10 @@ summary:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
   grid-template-areas: 'intro intro' 'media points';
-  align-items: start;
+  /* Both columns run the height of the row, so the shorter one can end where
+     the taller one ends instead of leaving a hole beside it. The row's height
+     is set by the video; the points distribute into it. */
+  align-items: stretch;
   gap: 16px 24px;
   margin: 0 0 20px;
   padding: 16px 0;
@@ -686,6 +689,10 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 3px;
+  /* When the points run longer than the video, the caption closes the column
+     instead of leaving a hole under the poster. When the video is the taller
+     one this does nothing. */
+  margin-top: auto;
   font-family: var(--mono, ui-monospace, "JetBrains Mono", monospace);
 }
 
@@ -716,6 +723,10 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  /* The three claims and the two ways out fill the row the video sets, so the
+     column ends with the video instead of 177px above it. Uniform gaps, no
+     hole: the space between items is a rhythm, not a leftover. */
+  justify-content: space-between;
   margin: 0;
 }
 

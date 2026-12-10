@@ -6033,7 +6033,10 @@ function clipFace(text, maxWords) {
     if (chosen.length && count + n > maxWords) {
       if (count < 8) {
         const room = Math.max(1, maxWords - count);
-        chosen.push(wordList(part).slice(0, room).join(' ').replace(/[,:;–—-]+$/, '') + '.');
+        // A cut that lands on a dash must take the dash AND the space before it
+        // with it, or the sentence ends "simultaneously ." — a full stop with a
+        // hole in front of it, which reads as a typo in the source.
+        chosen.push(wordList(part).slice(0, room).join(' ').replace(/\s*[,:;–—-]+\s*$/, '') + '.');
       }
       break;
     }
@@ -6043,7 +6046,7 @@ function clipFace(text, maxWords) {
   let result = (chosen.length ? chosen : [clean]).join(' ');
   const resultWords = wordList(result);
   if (resultWords.length > maxWords) {
-    result = resultWords.slice(0, maxWords).join(' ').replace(/[,:;–—-]+$/, '');
+    result = resultWords.slice(0, maxWords).join(' ').replace(/\s*[,:;–—-]+\s*$/, '');
     if (!/[.!?…。！？]$/.test(result)) result += '.';
   }
   return result;
