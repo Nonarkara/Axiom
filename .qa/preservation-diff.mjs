@@ -29,8 +29,15 @@
 //   slop-out/<date>-<host>/inventory-before.json
 //   slop-out/<date>-<host>/inventory-after.json
 //   slop-out/<date>-<host>/preservation-diff.json
-//   slop-out/<date>-<host>/before-390.png  before-1440.png
-//   slop-out/<date>-<host>/after-390.png   after-1440.png
+//   slop-out/<date>-<host>/before-<surface>-390.jpg  before-<surface>-1440.jpg
+//   slop-out/<date>-<host>/after-<surface>-390.jpg   after-<surface>-1440.jpg
+//
+// WHY THE SHOTS ARE JPEG
+// A full-viewport PNG of this page is 800–900 KB, which trips the project's own
+// `heavy-image` rule — the evidence packet would fail the gate it is evidence
+// for, and every future run would have to be post-processed by hand. JPEG at a
+// fixed quality keeps a 1440×900 frame well inside the budget with no manual
+// step. The shots are evidence of layout and copy, not of colour accuracy.
 //
 // Usage:
 //   node .qa/preservation-diff.mjs --base <git-ref> [--out <dir>] [--keep]
@@ -57,6 +64,12 @@ const BASE = arg("--base", "main");
 const HOST = arg("--host", "axiom");
 const STAMP = new Date().toISOString().slice(0, 10);
 const OUT = path.resolve(ROOT, arg("--out", path.join("slop-out", `${STAMP}-${HOST}`)));
+// The packet is written into a staging directory and moved into place only
+// when the run completes. Without this, a crash halfway leaves a directory
+// whose screenshots come from one run and whose inventories come from another —
+// evidence that looks whole and is not. A partial packet must never be
+// mistakable for a finished one.
+const STAGE = `${OUT}.partial`;
 
 const VIEWPORTS = [{ name: "390", w: 390, h: 844 }, { name: "1440", w: 1440, h: 900 }];
 const SURFACES = [
@@ -129,7 +142,23 @@ const EXTRACT = () => {
 };
 
 async function capture(page, url, readySelector) {
-  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+  // A busy machine must not be able to destroy a three-minute run. Navigation
+  // is retried: the first timeout here was load, not a broken page, and the
+  // difference between those two is the difference between a rerun and a
+  // false report.
+  let lastErr;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 90000 });
+      lastErr = null;
+      break;
+    } catch (e) {
+      lastErr = e;
+      console.error(`  capture: ${url} attempt ${attempt} failed (${e.message.split("\n")[0]})`);
+      await page.waitForTimeout(2000);
+    }
+  }
+  if (lastErr) throw lastErr;
   await page.waitForSelector(readySelector, { timeout: 30000 }).catch(() => {});
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
   await page.waitForTimeout(2500); // the tour, the canvas and the tiles settle
@@ -137,18 +166,49 @@ async function capture(page, url, readySelector) {
 }
 
 // ── diff ────────────────────────────────────────────────────────────────────
+// A repair may fix the spacing around punctuation without touching a single
+// word — "simultaneously ." → "simultaneously." That is not a removal, and an
+// instrument that calls it one teaches its reader to ignore it: the next real
+// removal arrives in a report that has already cried wolf. An item whose text
+// is identical once the space before closing punctuation is dropped is
+// therefore reported as REFORMATTED — printed and kept in the packet, but not
+// counted as lost. Nothing else is normalised: a dropped word, a dropped
+// figure or a dropped label still fails.
+const canon = (s) => s.replace(/\s+([.,;:!?])/g, "$1");
+
+function classify(bMap, aMap) {
+  const removed = [];
+  const reformatted = [];
+  const aCanon = new Map();
+  for (const [t, v] of aMap) if (!aCanon.has(canon(t))) aCanon.set(canon(t), { text: t, at: v.at });
+  for (const [t, b] of bMap) {
+    if (aMap.has(t)) continue;
+    const m = aCanon.get(canon(t));
+    if (m) reformatted.push({ from: t, to: m.text, fromAt: b.at, toAt: m.at });
+    else removed.push(t);
+  }
+  return { removed, reformatted };
+}
+
 function diffInventory(before, after) {
   const bHead = new Map(before.headings.map((h) => [h.text, h]));
   const aHead = new Map(after.headings.map((h) => [h.text, h]));
-  const removedHeadings = [...bHead.keys()].filter((t) => !aHead.has(t));
-
   const bFact = new Map(before.facts.map((f) => [f.text, f]));
   const aFact = new Map(after.facts.map((f) => [f.text, f]));
-  const removedFacts = [...bFact.keys()].filter((t) => !aFact.has(t));
-
   const bLab = new Map(before.labels.map((l) => [l.text, l]));
   const aLab = new Map(after.labels.map((l) => [l.text, l]));
-  const removedLabels = [...bLab.keys()].filter((t) => !aLab.has(t));
+
+  const head = classify(bHead, aHead);
+  const fact = classify(bFact, aFact);
+  const lab = classify(bLab, aLab);
+  const removedHeadings = head.removed;
+  const removedFacts = fact.removed;
+  const removedLabels = lab.removed;
+  const reformatted = [
+    ...head.reformatted.map((r) => ({ kind: "heading", ...r })),
+    ...fact.reformatted.map((r) => ({ kind: "fact", ...r })),
+    ...lab.reformatted.map((r) => ({ kind: "label", ...r })),
+  ];
 
   // Order: the headings that exist in both must keep their relative order.
   const common = before.sectionOrder.filter((t) => after.sectionOrder.includes(t));
@@ -161,7 +221,7 @@ function diffInventory(before, after) {
   for (const [text, b] of bFact) { const a = aFact.get(text); if (a && a.at !== b.at) moved.push({ kind: "fact", text, from: b.at, to: a.at }); }
   for (const [text, b] of bLab) { const a = aLab.get(text); if (a && a.at !== b.at) moved.push({ kind: "label", text, from: b.at, to: a.at }); }
 
-  return { removedHeadings, removedFacts, removedLabels, orderPreserved, moved, commonHeadings: common.length };
+  return { removedHeadings, removedFacts, removedLabels, reformatted, orderPreserved, moved, commonHeadings: common.length };
 }
 
 // ── servers ─────────────────────────────────────────────────────────────────
@@ -184,7 +244,8 @@ const baseRef = sh("git", ["rev-parse", BASE]).trim();
 const afterRef = sh("git", ["rev-parse", "HEAD"]).trim();
 const worktree = fs.mkdtempSync(path.join(os.tmpdir(), "preservation-"));
 
-fs.mkdirSync(OUT, { recursive: true });
+fs.rmSync(STAGE, { recursive: true, force: true });
+fs.mkdirSync(STAGE, { recursive: true });
 const servers = [];
 let browser;
 const inventories = { before: {}, after: {} };
@@ -215,7 +276,10 @@ try {
       const invB1 = await capture(pageB, s.url(`http://127.0.0.1:${ports.base + i}`), s.ready);
       await pageB.waitForTimeout(1200);
       const invB2 = await capture(pageB, s.url(`http://127.0.0.1:${ports.base + i}`), s.ready);
-      await pageB.screenshot({ path: path.join(OUT, `before-${vp.name}.png`), fullPage: false });
+      // The surface name belongs in the filename: without it the reading room's
+      // shot overwrites the main site's, and the packet ends up carrying four
+      // screenshots of one surface while claiming to cover two.
+      await pageB.screenshot({ path: path.join(STAGE, `before-${s.name}-${vp.name}.jpg`), type: "jpeg", quality: 82 });
       await ctxB.close();
 
       const ctxA = await browser.newContext(ctxOpts);
@@ -223,7 +287,7 @@ try {
       const invA1 = await capture(pageA, s.url(`http://127.0.0.1:${ports.after + i}`), s.ready);
       await pageA.waitForTimeout(1200);
       const invA2 = await capture(pageA, s.url(`http://127.0.0.1:${ports.after + i}`), s.ready);
-      await pageA.screenshot({ path: path.join(OUT, `after-${vp.name}.png`), fullPage: false });
+      await pageA.screenshot({ path: path.join(STAGE, `after-${s.name}-${vp.name}.jpg`), type: "jpeg", quality: 82 });
       await ctxA.close();
 
       // Fragments that changed between two loads of the SAME tree are live, not
@@ -251,6 +315,12 @@ try {
       diffs.push({ page: key, base: baseRef, after: afterRef, liveFragmentsExcluded: B.live + A.live, ...d });
     }
   }
+} catch (e) {
+  // A half-written packet is worse than none: it looks like evidence. Remove
+  // the staging directory so the only thing on disk is the last complete run.
+  try { fs.rmSync(STAGE, { recursive: true, force: true }); } catch { /* already gone */ }
+  console.error(`preservation-diff: run failed, packet NOT written — ${e.message.split("\n")[0]}`);
+  throw e;
 } finally {
   if (browser) await browser.close();
   for (const p of servers) { try { p.kill(); } catch { /* already gone */ } }
@@ -258,19 +328,24 @@ try {
   if (!has("--keep")) { try { fs.rmSync(worktree, { recursive: true, force: true }); } catch { /* gone */ } }
 }
 
-fs.writeFileSync(path.join(OUT, "inventory-before.json"), JSON.stringify(inventories.before, null, 2));
-fs.writeFileSync(path.join(OUT, "inventory-after.json"), JSON.stringify(inventories.after, null, 2));
-fs.writeFileSync(path.join(OUT, "preservation-diff.json"), JSON.stringify({ generatedAt: new Date().toISOString(), base: baseRef, after: afterRef, pages: diffs }, null, 2));
+fs.writeFileSync(path.join(STAGE, "inventory-before.json"), JSON.stringify(inventories.before, null, 2));
+fs.writeFileSync(path.join(STAGE, "inventory-after.json"), JSON.stringify(inventories.after, null, 2));
+fs.writeFileSync(path.join(STAGE, "preservation-diff.json"), JSON.stringify({ generatedAt: new Date().toISOString(), base: baseRef, after: afterRef, pages: diffs }, null, 2));
+
+// The run completed: only now does the staging directory become the packet.
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.renameSync(STAGE, OUT);
 
 let failed = 0;
 console.log(`preservation-diff  base ${baseRef.slice(0, 8)} → after ${afterRef.slice(0, 8)}  ·  packet ${path.relative(ROOT, OUT)}`);
 for (const d of diffs) {
   const bad = d.removedHeadings.length + d.removedFacts.length + d.removedLabels.length + (d.orderPreserved ? 0 : 1);
   if (bad) failed++;
-  console.log(`  ${bad ? "FAIL" : "ok  "}  ${d.page.padEnd(10)} headings ${d.removedHeadings.length} · facts ${d.removedFacts.length} · labels ${d.removedLabels.length} · order ${d.orderPreserved ? "same" : "CHANGED"} · live fragments skipped ${d.liveFragmentsExcluded}`);
+  console.log(`  ${bad ? "FAIL" : "ok  "}  ${d.page.padEnd(10)} headings ${d.removedHeadings.length} · facts ${d.removedFacts.length} · labels ${d.removedLabels.length} · reformatted ${d.reformatted.length} · order ${d.orderPreserved ? "same" : "CHANGED"} · live fragments skipped ${d.liveFragmentsExcluded}`);
   for (const t of d.removedHeadings.slice(0, 8)) console.log(`         removed heading: ${t}`);
   for (const t of d.removedFacts.slice(0, 8)) console.log(`         removed fact: ${t}`);
   for (const t of d.removedLabels.slice(0, 8)) console.log(`         removed label: ${t}`);
+  for (const r of d.reformatted.slice(0, 8)) console.log(`         reformatted ${r.kind} (same words, punctuation spacing fixed): ${r.from}  →  ${r.to}`);
   if (d.moved.length) console.log(`         ${d.moved.length} item(s) moved (still present)`);
 }
 if (failed) {

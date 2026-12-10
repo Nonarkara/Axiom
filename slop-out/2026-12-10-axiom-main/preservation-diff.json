@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-10T10:08:38.401Z",
+  "base": "e7917c07458461d4b70056aaaeaddc9aabafbd68",
+  "after": "50b6ec5a855ed492fad3b05d7dc9386220fc0db9",
+  "pages": [
+    {
+      "page": "main-390",
+      "base": "e7917c07458461d4b70056aaaeaddc9aabafbd68",
+      "after": "50b6ec5a855ed492fad3b05d7dc9386220fc0db9",
+      "liveFragmentsExcluded": 4,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "reformatted": [
+        {
+          "kind": "fact",
+          "from": "112,000+ daily citizens, governors, and emergency responders read the exact same unified situation picture simultaneously .",
+          "to": "112,000+ daily citizens, governors, and emergency responders read the exact same unified situation picture simultaneously.",
+          "fromAt": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(3) > div > p",
+          "toAt": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(3) > div > p"
+        },
+        {
+          "kind": "label",
+          "from": "44Live AsiaWatch · Pan-Asian Sentinel Strategic Intelligence Five Asian theaters and five strategic chokepoints . Open live system ▸",
+          "to": "44Live AsiaWatch · Pan-Asian Sentinel Strategic Intelligence Five Asian theaters and five strategic chokepoints. Open live system ▸",
+          "fromAt": "section#systems > div > div:nth-of-type(7) > a:nth-of-type(3)",
+          "toAt": "section#systems > div > div:nth-of-type(7) > a:nth-of-type(3)"
+        }
+      ],
+      "orderPreserved": true,
+      "moved": [
+        {
+          "kind": "fact",
+          "text": "Daily Briefings (112K Followers)",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(2) > span:nth-of-type(1)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "kind": "label",
+          "text": "See FloodDash live ▸",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(1)"
+        },
+        {
+          "kind": "label",
+          "text": "Daily Briefings (112K Followers) ▸",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(2)"
+        }
+      ],
+      "commonHeadings": 6
+    },
+    {
+      "page": "main-1440",
+      "base": "e7917c07458461d4b70056aaaeaddc9aabafbd68",
+      "after": "50b6ec5a855ed492fad3b05d7dc9386220fc0db9",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "reformatted": [
+        {
+          "kind": "fact",
+          "from": "112,000+ daily citizens, governors, and emergency responders read the exact same unified situation picture simultaneously .",
+          "to": "112,000+ daily citizens, governors, and emergency responders read the exact same unified situation picture simultaneously.",
+          "fromAt": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(3) > div > p",
+          "toAt": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(3) > div > p"
+        },
+        {
+          "kind": "label",
+          "from": "44Live AsiaWatch · Pan-Asian Sentinel Strategic Intelligence Five Asian theaters and five strategic chokepoints . Open live system ▸",
+          "to": "44Live AsiaWatch · Pan-Asian Sentinel Strategic Intelligence Five Asian theaters and five strategic chokepoints. Open live system ▸",
+          "fromAt": "section#systems > div > div:nth-of-type(7) > a:nth-of-type(3)",
+          "toAt": "section#systems > div > div:nth-of-type(7) > a:nth-of-type(3)"
+        }
+      ],
+      "orderPreserved": true,
+      "moved": [
+        {
+          "kind": "fact",
+          "text": "Daily Briefings (112K Followers)",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(2) > span:nth-of-type(1)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "kind": "label",
+          "text": "See FloodDash live ▸",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(1)"
+        },
+        {
+          "kind": "label",
+          "text": "Daily Briefings (112K Followers) ▸",
+          "from": "section#groundTruth > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "to": "section#groundTruth > div:nth-of-type(3) > div:nth-of-type(4) > a:nth-of-type(2)"
+        }
+      ],
+      "commonHeadings": 6
+    },
+    {
+      "page": "book-390",
+      "base": "e7917c07458461d4b70056aaaeaddc9aabafbd68",
+      "after": "50b6ec5a855ed492fad3b05d7dc9386220fc0db9",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "reformatted": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 21
+    },
+    {
+      "page": "book-1440",
+      "base": "e7917c07458461d4b70056aaaeaddc9aabafbd68",
+      "after": "50b6ec5a855ed492fad3b05d7dc9386220fc0db9",
+      "liveFragmentsExcluded": 0,
+      "removedHeadings": [],
+      "removedFacts": [],
+      "removedLabels": [],
+      "reformatted": [],
+      "orderPreserved": true,
+      "moved": [],
+      "commonHeadings": 21
+    }
+  ]
+}
