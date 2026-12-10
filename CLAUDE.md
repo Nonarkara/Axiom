@@ -19,7 +19,7 @@ Axiom is Dr Non's "Innovation as a Service" consultancy landing page. Positioned
 ## Deployment
 
 - Deployment: GitHub Actions -> Cloudflare Pages (project: axiom)
-- Live URL: https://axiom.pages.dev (and axiom.nonarkara.org via Cloudflare custom domain)
+- Live URL: https://axiom.nonarkara.org (Cloudflare custom domain). The Pages project's own `*.pages.dev` host is **`axiom-9ye.pages.dev`**. **`axiom.pages.dev` is not ours** — it serves an unrelated Next.js app, "Axiom • Decentralized File-sharing Service". Never verify a deploy against it; see AGENTS.md.
 - The workflow has NO pre-checks. Do not add `node --check` or similar validation steps that reference files by name — the Codex Incident originated exactly there.
 - **CDPT is automatic.** After any change to `public/`, commit → push → confirm Cloudflare deploy → verify on the live URL. Do not ask. Do not stop at a local preview.
 

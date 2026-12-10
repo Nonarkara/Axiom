@@ -48,7 +48,7 @@ Now you also have:
 |---|---|
 | `npm run dev` (local) | `server.mjs` — Node 22 HTTP server, native SQLite, /api/* routes |
 | `git push origin main` | GitHub Actions → Cloudflare Pages → `https://axiom.nonarkara.org` |
-| `axiom.pages.dev` | Cloudflare's auto-generated alias for the same deploy |
+| `axiom-9ye.pages.dev` | The Pages project's own alias for the same deploy. **`axiom.pages.dev` is not ours** — it serves someone else's app, so verifying against it proves nothing. |
 
 The local server and Cloudflare serve the same `public/` directory. There is no "build" step between them.
 
