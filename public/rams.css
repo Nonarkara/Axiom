@@ -535,6 +535,14 @@ summary:focus-visible {
   outline-offset: 1px;
 }
 
+/* Seven buttons at 44px run 6px past a 320px screen. A dense text group may
+   be narrower: 40px wide, still 44px tall. */
+@media (max-width: 359px) {
+  .locale-switch button {
+    min-width: 40px;
+  }
+}
+
 /* ============================================================
    §4.1 SECTION HEADER — 600/0.16em over a 1px ink rule
    ============================================================ */
@@ -1586,6 +1594,14 @@ summary:focus-visible {
   }
 }
 
+/* Thirteen links leave one alone under both four and three columns, so the
+   last two start their own row. Re-count if a link is added or removed. */
+@media (max-width: 880px) {
+  .foot__row .nav a:nth-last-child(2) {
+    grid-column-start: 1;
+  }
+}
+
 /* The one row above holds eleven links only while one row still holds all
    eleven, and a row's width is the sum of its labels. The labels are
    translated, so the band is not one band: measured across the seven
@@ -1605,6 +1621,35 @@ summary:focus-visible {
   html[data-locale='ts'] .foot__row .nav {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, max-content));
+    justify-content: start;
+    gap: 6px 16px;
+  }
+}
+
+/* The strip now holds thirteen links, not eleven: Press and Research joined
+   it, and the reading-room and community links after them. Thirteen does not
+   divide into rows of two, three, four or six without stranding a link, but
+   it does into seven and six. So between 881px and 1199px, where one row no
+   longer holds all thirteen in English, the nav is decided rows of seven and
+   six for every locale, and this rule supersedes the six-column one above. */
+@media (min-width: 881px) and (max-width: 1199px) {
+  .foot__row .nav,
+  html[data-locale='vi'] .foot__row .nav,
+  html[data-locale='ts'] .foot__row .nav {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, max-content));
+    justify-content: start;
+    gap: 6px 16px;
+  }
+}
+
+/* The source view's identifiers are the widest labels there are: measured
+   from 881px to 1400px they never fit one row, so for that locale the rows
+   of seven and six hold at every width above the phone grid. */
+@media (min-width: 881px) {
+  html[data-locale='ts'] .foot__row .nav {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, max-content));
     justify-content: start;
     gap: 6px 16px;
   }
@@ -2088,10 +2133,9 @@ summary:focus-visible {
    own width and the row packs left. Equal 1fr tracks would stretch short
    tags to fill the row, so columns size to content instead. */
 .tags {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(0, max-content));
-  justify-content: start;
-  gap: 1px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
   background: transparent;
 }
 
@@ -2108,27 +2152,14 @@ summary:focus-visible {
 }
 
 /* creds chips, built-with stack */
-/* Four credentials. Four, two or one to a row — never three and an orphan.
-   Tracks are content-width, so a chip is never stretched to fill a cell.
-   justify-items: start keeps each chip its own width when several share a
-   track (2- and 1-column layouts): "MSc · MIT" was stretched to the width of
-   "Visiting Lecturer · MIT", a box 2.1x its own label. */
+/* Credentials wrap at their own widths, without stretching short labels. */
 .chips {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, max-content));
-  justify-content: start;
-  justify-items: start;
+  display: flex;
+  flex-wrap: wrap;
   align-items: start;
   gap: 6px;
   margin-top: 10px;
 }
-@media (max-width: 900px) {
-  .chips { grid-template-columns: repeat(2, minmax(0, max-content)); }
-}
-@media (max-width: 460px) {
-  .chips { grid-template-columns: minmax(0, max-content); }
-}
-
 .chip {
   font-size: var(--t-label);
   font-weight: 600;
@@ -2618,8 +2649,23 @@ summary:focus-visible {
   :root { scroll-padding-top: var(--masthead-offset, 120px); }
   .masthead__inner>.btn--primary,
   .masthead-cta {
-    display: none;
+    display: none !important;
   }
+}
+
+@media (max-width: 560px) {
+  .masthead__inner { flex-wrap: nowrap; gap: 4px; }
+  .locale-switch button { min-width: 29px; padding-inline: 3px; }
+  .field-band__actions, .contact .btn-row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 4px; }
+  .field-band__actions .btn, .contact .btn-row .btn {
+    min-width: 0;
+    padding: 8px 4px;
+    font-size: 11px;
+    letter-spacing: 0;
+    white-space: normal;
+    text-align: left;
+  }
+  .field-band__actions .btn { flex: 1 1 0; }
 }
 
 @media (min-width: 760px) {
