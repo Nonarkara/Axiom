@@ -44,6 +44,7 @@
     "qa:image-display": "node .qa/measure-image-display.mjs",
     "qa:art-display": "node .qa/measure-art-display.mjs",
     "qa:slop-allow": "node .qa/falsify-slop-allow.mjs",
-    "qa:preservation": "node .qa/preservation-diff.mjs --base 6b482b5"
+    "qa:preservation": "node .qa/preservation-diff.mjs --base 6b482b5",
+    "qa:locale-type": "node .qa/locale-type-probe.mjs"
   }
 }

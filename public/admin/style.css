@@ -904,3 +904,26 @@ body.is-read-only .workspace-panel {
   outline: none;
   border-color: var(--ink-secondary, #6b7280);
 }
+
+/* ── Thai and CJK are not Latin ────────────────────────────────────────────
+   Same law as public/rams.css, repeated here because this page does not load
+   that file. A rule that is correct and unreachable is not a fix: this console
+   has its own stylesheet, and before this block it set its Thai as Latin —
+   11 of 94 Thai nodes tracked, 10 uppercased, 12 below a 1.5 line-height, and
+   the h1 at 1.30 (0.96 in Chinese).
+
+   Checked by .qa/locale-type-probe.mjs, which walks every page with a locale
+   switch and forces each script. */
+:lang(th), :lang(th) * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.5 !important;
+}
+
+:lang(zh), :lang(zh) *,
+:lang(ja), :lang(ja) *,
+:lang(ko), :lang(ko) * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.6 !important;
+}

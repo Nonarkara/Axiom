@@ -1388,3 +1388,25 @@ picture.shot-picture {
   .duo { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .duo .plate-img { max-height: 46vh; }
 }
+
+/* ── Thai and CJK are not Latin ────────────────────────────────────────────
+   Same law as public/rams.css, repeated here because the reading room does not
+   load that file. Before this block it set its Thai as Latin — 17 of 54 Thai
+   nodes tracked, 16 uppercased, and 53 of 54 below a 1.5 line-height. The
+   reading room was audited in English only, so this was invisible until
+   .qa/locale-type-probe.mjs forced the script.
+
+   `!important` so it holds against research.css, which loads after this file. */
+:lang(th), :lang(th) * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.5 !important;
+}
+
+:lang(zh), :lang(zh) *,
+:lang(ja), :lang(ja) *,
+:lang(ko), :lang(ko) * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.6 !important;
+}
