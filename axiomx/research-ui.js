@@ -29,7 +29,7 @@
     const systemSelect = root.querySelector('[data-research-filter]');
     const mapNode = root.querySelector('[data-research-map]');
     const fallback = root.querySelector('[data-research-fallback]');
-    fallback.dataset.i18n = 'research.mapUnavailable';
+    if (fallback) fallback.dataset.i18n = 'research.mapUnavailable';
     const rows = Array.from(root.querySelectorAll('[data-paper]'));
     let locale = initialLocale || 'en';
     let map = null;
@@ -113,7 +113,7 @@
       });
       fitFilterValue();
       if (!map) {
-        if (!data.papers.some(p => p.study.region)) fallback.textContent = data.papers.length ? copy().unspecified : copy().empty;
+        if (fallback && !data.papers.some(p => p.study.region)) fallback.textContent = data.papers.length ? copy().unspecified : copy().empty;
         return;
       }
       const regions = new Set(visible.map(p => p.study.region).filter(Boolean));
@@ -149,7 +149,7 @@
         const key = node.dataset.i18n.slice('research.'.length);
         if (typeof copy()[key] === 'string') node.textContent = copy()[key];
       });
-      mapNode.setAttribute('aria-label', copy().mapTitle);
+      if (mapNode) mapNode.setAttribute('aria-label', copy().mapTitle);
       root.querySelectorAll('[data-reader-label]').forEach(node => {
         node.title = copy()[node.dataset.readerLabel];
         if (node.tagName === 'BUTTON') node.setAttribute('aria-label', node.title);
@@ -174,7 +174,7 @@
     root.dataset.mapState = 'unavailable';
     setLocale(locale);
     try {
-      if (window.L && geography && data.papers.some(p => p.study.region)) {
+      if (mapNode && window.L && geography && data.papers.some(p => p.study.region)) {
         const L = window.L;
         mapNode.hidden = false;
         mapNode.setAttribute('aria-label', copy().mapTitle);
@@ -220,7 +220,7 @@
         observer.observe(mapNode);
         setLocale(locale);
         update(true);
-      } else if (!data.papers.some(p => p.study.region)) {
+      } else if (mapNode && fallback && !data.papers.some(p => p.study.region)) {
         mapNode.hidden = true;
         fallback.hidden = false;
         fallback.textContent = data.papers.length ? copy().unspecified : copy().empty;
@@ -230,9 +230,11 @@
       if (observer) observer.disconnect();
       if (map) map.remove();
       map = null;
-      mapNode.hidden = true;
-      fallback.hidden = false;
-      fallback.textContent = copy().mapUnavailable;
+      if (mapNode) mapNode.hidden = true;
+      if (fallback) {
+        fallback.hidden = false;
+        fallback.textContent = copy().mapUnavailable;
+      }
       root.dataset.mapState = 'unavailable';
       root.dataset.mapError = error.message;
     }
@@ -242,7 +244,7 @@
       reader?.destroy();
       regionSelect.removeEventListener('change', onRegion);
       systemSelect.removeEventListener('change', onSystem);
-      mapNode.removeEventListener('mousedown', focusMap, true);
+      if (mapNode) mapNode.removeEventListener('mousedown', focusMap, true);
       filterObserver.disconnect();
       if (observer) observer.disconnect();
       if (map) map.remove();

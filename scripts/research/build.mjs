@@ -111,7 +111,7 @@ export function renderLibrary(papers, { book = false } = {}) {
         </article>`).join('\n');
   return `<section class="${book ? 'research-library research-library--book' : 'section research-library'}" id="${book ? 'research-library' : 'research'}" data-research-library aria-labelledby="research-title">
       <div class="research-desk">
-      <figure class="research-atlas">
+${book ? `      <figure class="research-atlas">
         <div class="research-map" data-research-map role="region" hidden></div>
         <p class="research-map-fallback" data-research-fallback data-i18n="research.mapStatic">${escape(researchCopy.en.mapStatic)}</p>
         <figcaption>${text('mapNote')}
@@ -119,7 +119,7 @@ export function renderLibrary(papers, { book = false } = {}) {
         <li><a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener">Natural Earth · 1:110m · Public domain</a></li>
         ${regions.map(region => `<li><a href="${escape(region.source)}" target="_blank" rel="noopener">${escape(researchCopy.en[region.nameKey])}</a> · <span data-i18n="research.${region.geometryKey}">${escape(researchCopy.en[region.geometryKey])}</span></li>`).join('')}
       </ul></details></div></figcaption>
-      </figure>
+      </figure>` : ''}
       <div class="research-index">
       <div class="research-heading"><${book ? 'h1' : 'h2'} id="research-title" data-i18n="research.title">Research</${book ? 'h1' : 'h2'}>${text('notice', 'p')}</div>
       <div class="research-controls" data-research-controls hidden>
