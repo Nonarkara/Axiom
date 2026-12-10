@@ -105,7 +105,7 @@ for (let i = 0; i < routes.length; i += CHUNK) {
   while (attempts < 2) {
     attempts++;
     try {
-      execFileSync('node', args, { stdio: ['ignore', 'ignore', 'ignore'] });
+      execFileSync('node', args, { stdio: ['ignore', 'ignore', 'inherit'] });
     } catch (e) {
       // The gate exits non-zero when a decision has no reason yet. That is
       // the review working, not a failed chunk: the baseline is still written.
@@ -117,7 +117,12 @@ for (let i = 0; i < routes.length; i += CHUNK) {
     }
     break;
   }
-  if (!existsSync(part)) { console.error(`  chunk ${i / CHUNK + 1}: no baseline written`); continue; }
+  if (!existsSync(part)) {
+    // The old routes stay in the baseline, so say so and fail the run.
+    console.error(`  chunk ${i / CHUNK + 1}: NOT re-recorded — ${slice.join(', ')}`);
+    process.exitCode = 1;
+    continue;
+  }
   const b = JSON.parse(readFileSync(part, 'utf8'));
   Object.assign(routesOut, b.routes || {});
   console.error(`  chunk ${i / CHUNK + 1}: ${slice.length} routes`);

@@ -535,6 +535,14 @@ summary:focus-visible {
   outline-offset: 1px;
 }
 
+/* Seven buttons at 44px run 6px past a 320px screen. A dense text group may
+   be narrower: 40px wide, still 44px tall. */
+@media (max-width: 359px) {
+  .locale-switch button {
+    min-width: 40px;
+  }
+}
+
 /* ============================================================
    §4.1 SECTION HEADER — 600/0.16em over a 1px ink rule
    ============================================================ */
@@ -1572,6 +1580,14 @@ summary:focus-visible {
 @media (max-width: 480px) {
   .foot__row .nav {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Thirteen links leave one alone under both four and three columns, so the
+   last two start their own row. Re-count if a link is added or removed. */
+@media (max-width: 880px) {
+  .foot__row .nav a:nth-last-child(2) {
+    grid-column-start: 1;
   }
 }
 
