@@ -1680,6 +1680,7 @@
 #hero .hero-stat-label { color: var(--ink); opacity: 1; }
 #hero .hero-proof { grid-area: brief; margin: 0 12px 8px; gap: 4px; min-height: 0; height: 100%; }
 #hero .hero-console { max-height: none; height: 100%; min-height: 0; }
+#hero .hero-console[hidden] { display: none; }
 #hero .hero-console__panel { max-height: none; min-height: 0; flex: 1 1 auto; overflow: auto; overscroll-behavior: contain; }
 #hero .hero-console__head, #hero .hero-console__foot { flex: 0 0 auto; }
 #hero .hero-console__list { grid-template-columns: minmax(0, 1fr); }
@@ -1699,8 +1700,8 @@
     grid-template-rows: 60svh max-content max-content max-content;
     grid-template-areas: 'map' 'tools' 'content' 'brief';
     min-height: 0;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    max-height: none;
+    overflow: visible;
   }
   #heroCanvas { height: 60svh; max-height: 60svh; }
   #heroMap { position: relative; grid-area: map; inset: auto; width: 100%; height: 100%; }
@@ -1711,7 +1712,7 @@
   #hero .hero-subtitle { font-size: 10px; line-height: 1.2; }
   /* Compact node pills on phone so primary action stays in first screen.
      Single row of 4 pills (was 2 rows of 2) saves ~48px. */
-  #hero .hero-node-strip-scroller { gap: 2px; grid-template-columns: repeat(4, minmax(0, max-content)); }
+  #hero .hero-node-strip-scroller { display: flex; flex-wrap: wrap; gap: 4px; }
   #hero .hero-node { min-height: 44px; padding: 3px 6px; }
   #hero .hero-node-name { font-size: 10px; }
   #hero .hero-node-meta { display: none; }

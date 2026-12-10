@@ -103,7 +103,7 @@ html[data-theme="dark"] .research-icon { filter: invert(1); }
   .research-atlas .leaflet-control-zoom a { width: 44px !important; height: 44px !important; line-height: 44px !important; }
 }
 @media (max-width: 650px) {
-  .research-atlas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; align-items: start; }
+  .research-atlas { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .research-atlas figcaption { margin-top: 0; }
   .research-reader { width: 100vw; height: 100dvh; margin: 0; border: 0; }
   .research-reader-head { padding: 8px; }
