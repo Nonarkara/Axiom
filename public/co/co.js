@@ -218,7 +218,12 @@
     marker.place = place;
     markers[place.id] = marker;
 
-    marker.on('click', () => {
+    marker.on('click', (e) => {
+      // Leaflet fires the marker's click and then the map's, and the map
+      // handler closes the panel the marker has just opened — so a pin could
+      // never open anything. Stopping propagation here is what makes the pin
+      // work; the guard in the map handler below is the belt to this brace.
+      L.DomEvent.stopPropagation(e);
       openPlace(place);
       map.flyTo([place.lat, place.lng], 16, { duration: 1 });
     });
@@ -228,24 +233,53 @@
   const panel = document.getElementById('coPanel');
   const panelInner = document.getElementById('coPanelInner');
   const closeBtn = document.querySelector('.co-panel__close');
-  const stage = document.getElementById('coStage');
 
   function openPlace(place) {
     panelInner.innerHTML = placeMarkup(place);
     panel.classList.add('co-panel--open');
-    stage.classList.add('co-stage--panel');
+    // The panel appearing takes 340px off the map. Leaflet caches its size and
+    // only listens to window resizes, so without this the freed strip stays
+    // grey until the reader happens to resize the window.
+    map.invalidateSize();
   }
 
   function closePlace() {
     panel.classList.remove('co-panel--open');
-    stage.classList.remove('co-stage--panel');
     panelInner.innerHTML = '';
+    map.invalidateSize();
   }
 
   closeBtn.addEventListener('click', closePlace);
 
+  /* ── Saved places ── */
+  // The Save button shipped on every place card and did nothing. It now keeps
+  // a set in localStorage and says which state it is in. Storage can throw
+  // (private mode, blocked cookies) — then Save is simply not offered rather
+  // than pretending.
+  const SAVED_KEY = 'co:saved';
+  let saved = new Set();
+  let canSave = true;
+  try {
+    saved = new Set(JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'));
+  } catch { canSave = false; }
+
+  function toggleSaved(id) {
+    if (!canSave) return;
+    if (saved.has(id)) saved.delete(id); else saved.add(id);
+    try { localStorage.setItem(SAVED_KEY, JSON.stringify([...saved])); } catch { canSave = false; }
+  }
+
+  panelInner.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-action="save"]');
+    if (!btn) return;
+    toggleSaved(btn.dataset.place);
+    const place = places.find((p) => p.id === btn.dataset.place);
+    if (place) panelInner.innerHTML = placeMarkup(place);
+  });
+
   /* ── Markup ── */
   function placeMarkup(p) {
+    const isSaved = saved.has(p.id);
     const fieldsHtml = p.fields
       .map(
         (f) => `
@@ -285,8 +319,8 @@
         <span class="co-place__field-value">${p.address}</span>
       </div>
       <div class="co-place__actions">
-        <button class="co-place__btn co-place__btn--ghost" type="button">Save</button>
-        <button class="co-place__btn" type="button">Directions</button>
+        ${canSave ? `<button class="co-place__btn co-place__btn--ghost" type="button" data-action="save" data-place="${p.id}" aria-pressed="${isSaved}">${isSaved ? 'Saved' : 'Save'}</button>` : ''}
+        <a class="co-place__btn" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}" target="_blank" rel="noopener">Directions</a>
       </div>
     `;
   }
@@ -326,7 +360,17 @@
     if (match) {
       openPlace(match);
       map.flyTo([match.lat, match.lng], 16, { duration: 1 });
+      return;
     }
+    // A search that finds nothing used to do nothing at all, which reads as a
+    // broken box. Say so. The text goes in as a text node, never as markup —
+    // the query is whatever the reader typed.
+    panelInner.textContent = '';
+    const empty = document.createElement('div');
+    empty.className = 'co-place__empty';
+    empty.textContent = `No place matches “${searchInput.value.trim()}”.`;
+    panelInner.appendChild(empty);
+    panel.classList.add('co-panel--open');
   }
 
   searchBtn.addEventListener('click', doSearch);
@@ -336,8 +380,27 @@
 
   /* ── Click map background closes panel ── */
   map.on('click', (e) => {
+    // Only a click on the map itself closes the panel. A click that started on
+    // a pin has already been handled above and must not undo it.
+    if (e.originalEvent && e.originalEvent.target && e.originalEvent.target.closest('.leaflet-interactive')) return;
     if (e.target === map) closePlace();
   });
+
+  /* ── Stage height ── */
+  // The stage assumed a 46px masthead; the real one is 58px, so the stage ran
+  // 12px past the fold and pushed the category chips off the first screen
+  // entirely. Measure the chrome instead of guessing it.
+  const setChromeHeight = () => {
+    const mast = document.querySelector('.masthead');
+    const filters = document.querySelector('.co-filters');
+    const mh = mast ? mast.getBoundingClientRect().height : 58;
+    const h = mh + (filters ? filters.getBoundingClientRect().height : 49);
+    document.documentElement.style.setProperty('--co-masthead-h', `${Math.round(mh)}px`);
+    document.documentElement.style.setProperty('--co-chrome-h', `${Math.round(h)}px`);
+    map.invalidateSize();
+  };
+  setChromeHeight();
+  window.addEventListener('resize', setChromeHeight);
 
   /* ── ESC closes panel ── */
   document.addEventListener('keydown', (e) => {

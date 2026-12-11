@@ -25,7 +25,7 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="#places">Places</a>
-        <a href="#map">Map</a>
+        <a href="#coMap">Map</a>
         <a href="#about">About</a>
       </nav>
       <div class="co-search">
@@ -42,7 +42,7 @@
     <div id="coMap"></div>
     <aside class="co-panel" id="coPanel" aria-label="Place details">
       <button class="co-panel__close" type="button" aria-label="Close place details">
-        <span class="tri">▸</span>
+        <span aria-hidden="true">&times;</span>
       </button>
       <div class="co-panel__inner" id="coPanelInner">
         <!-- Place details injected here -->
@@ -51,7 +51,7 @@
   </div>
 
   <!-- ============== FILTERS — category chips ============== -->
-  <div class="co-filters" aria-label="Place categories">
+  <div class="co-filters" id="places" aria-label="Place categories">
     <button class="co-chip co-chip--active" data-cat="all">All</button>
     <button class="co-chip" data-cat="cafe">Café</button>
     <button class="co-chip" data-cat="cowork">Co-work</button>
@@ -60,7 +60,7 @@
   </div>
 
   <!-- ============== FOOTER ============== -->
-  <footer class="foot">
+  <footer class="foot" id="about">
     <div class="wrap">
       <div class="foot__row">
         <span class="brand__name">co.nonarkara.org</span>

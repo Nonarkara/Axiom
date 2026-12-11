@@ -18,97 +18,11 @@
   --co-panel-width: 340px;
 }
 
-/* Hide rams.css masthead overrides that don't apply to co */
-.co-masthead-override { display: none; }
-
-/* ── Masthead ── */
-.co-masthead {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: var(--paper);
-  border-bottom: 1px solid var(--line-2);
-}
-
-.co-masthead .flag-stripe {
-  display: flex;
-  height: 3px;
-  width: 100%;
-}
-
-.co-masthead .flag-stripe span {
-  flex: 1;
-  background: #a51931;
-}
-
-.co-masthead .flag-stripe span:nth-child(2),
-.co-masthead .flag-stripe span:nth-child(4) {
-  background: #f8f7f5;
-}
-
-.co-masthead .flag-stripe span:nth-child(3) {
-  flex: 2;
-  background: #00247d;
-}
-
-.co-masthead__inner {
-  width: min(1200px, calc(100% - 32px));
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 46px;
-  padding: 5px 0;
-  flex-wrap: wrap;
-}
-
-.co-brand {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 28px;
-  text-decoration: none;
-}
-
-.co-brand__name {
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-  color: #191712;
-}
-
-.co-brand__ver {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  color: #736f66;
-}
-
-.co-nav {
-  display: flex;
-  gap: 2px;
-  flex: 1;
-  flex-wrap: nowrap;
-  justify-content: flex-end;
-}
-
-.co-nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 8px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-  color: #5c5a54;
-}
-
-.co-nav a:hover {
-  color: #00247d;
-}
-
+/* The masthead is rams.css's, not this file's: the markup uses .masthead,
+   .brand__name and .nav. This file used to carry a whole parallel masthead
+   (.co-masthead, .co-brand, .co-nav) and a .co-marker set for pins that are
+   Leaflet circleMarkers — about a hundred lines no selector could reach.
+   Removed; the page renders identically. */
 /* ── Search ── */
 .co-search {
   display: flex;
@@ -164,7 +78,12 @@
 /* ── Stage — map + panel ── */
 .co-stage {
   display: flex;
-  height: calc(100vh - 46px);
+  /* The chrome above and below the stage is measured, not guessed: the old
+     calc(100vh - 46px) assumed a 46px masthead, the real one is 58px, so the
+     stage ran 12px past the fold and pushed the category chips off the first
+     screen. co.js sets --co-chrome-h from the rendered heights. */
+  height: calc(100vh - var(--co-chrome-h, 107px));
+  height: calc(100dvh - var(--co-chrome-h, 107px));
   overflow: hidden;
 }
 
@@ -173,13 +92,29 @@
   background: #0a0a0a;
 }
 
+/* The panel is a detail view, not furniture. It used to sit permanently in
+   the row at 340px wide with nothing in it — 23.6% of a 1440 screen reserved
+   for an empty box — because co.js toggled two classes that were not in this
+   file. It is hidden until a place is opened. */
 .co-panel {
   width: var(--co-panel-width);
   border-left: 1px solid var(--co-border);
   background: var(--co-card-bg);
-  display: flex;
+  display: none;
   flex-direction: column;
   overflow: hidden;
+}
+
+.co-panel--open {
+  display: flex;
+}
+
+/* The masthead is sticky, so an anchor landing at the top of the viewport is
+   hidden behind it. */
+#places,
+#coMap,
+#about {
+  scroll-margin-top: var(--co-masthead-h, 58px);
 }
 
 .co-panel__close {
@@ -348,6 +283,18 @@
   cursor: pointer;
   border-radius: 0;
   text-align: center;
+  /* Directions is a link that dresses as a button; it has to sit and read the
+     same as the Save button beside it. */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.co-place__empty {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #5c5a54;
 }
 
 .co-place__btn:hover {
@@ -363,27 +310,6 @@
 .co-place__btn--ghost:hover {
   border-color: #00247d;
   color: #00247d;
-}
-
-/* ── Map markers ── */
-.co-marker {
-  width: 10px;
-  height: 10px;
-  background: #00247d;
-  border: 1.5px solid #faf9f7;
-  border-radius: 50%;
-  cursor: pointer;
-  box-sizing: border-box;
-}
-
-.co-marker--cafe { background: #a51931; }
-.co-marker--cowork { background: #8f8b80; }
-.co-marker--library { background: #00247d; }
-.co-marker--food { background: #d8d4ca; }
-
-.co-marker:hover {
-  transform: scale(1.5);
-  z-index: 100;
 }
 
 /* ── Footer ── */
@@ -443,8 +369,12 @@
     height: auto;
   }
 
+  /* 320px of map was 35.6% of the first screen. The map is the product here:
+     it takes 62% and leaves the rest for the place panel, so tapping a pin
+     shows its details without a scroll. */
   #coMap {
-    height: 320px;
+    height: 62vh;
+    min-height: 320px;
     width: 100%;
     flex: none;
   }
