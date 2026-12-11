@@ -55,12 +55,17 @@ const DETAILS = () => {
   const inner = document.getElementById('coPanelInner');
   const panel = document.getElementById('coPanel');
   if (inner && panel.classList.contains('co-panel--open')) {
-    const cs = getComputedStyle(inner);
+    // The facts block is the scroller at ≥901px and the actions sit below it as
+    // a sibling. Measuring the panel inner alone would report "no scroller" for
+    // a panel that does scroll, so measure whatever actually scrolls.
+    const scroller = inner.querySelector('.co-place__facts') || inner;
+    const cs = getComputedStyle(scroller);
     out.panel = {
+      scroller: scroller === inner ? 'div#coPanelInner' : 'div.co-place__facts',
       overflowY: cs.overflowY,
-      clientHeight: inner.clientHeight,
-      scrollHeight: inner.scrollHeight,
-      nestedScroller: inner.scrollHeight > inner.clientHeight + 1 && /(auto|scroll)/.test(cs.overflowY),
+      clientHeight: scroller.clientHeight,
+      scrollHeight: scroller.scrollHeight,
+      nestedScroller: scroller.scrollHeight > scroller.clientHeight + 1 && /(auto|scroll)/.test(cs.overflowY),
     };
   }
   const save = document.querySelector('[data-action="save"]') || document.querySelector('.co-place__btn');
@@ -117,7 +122,7 @@ for (const w of WIDTHS) {
         if (t.ratio < t.floor) faults.push({ w, what: `TH-02: Thai line-height ${t.ratio} under ${t.floor} — ${t.selector}` });
       }
       if (d.panel) {
-        console.log(`@${w}  panel inner: ${d.panel.clientHeight}px visible of ${d.panel.scrollHeight}px, overflow-y ${d.panel.overflowY}, nested scroller: ${d.panel.nestedScroller}`);
+        console.log(`@${w}  ${d.panel.scroller}: ${d.panel.clientHeight}px visible of ${d.panel.scrollHeight}px, overflow-y ${d.panel.overflowY}, nested scroller: ${d.panel.nestedScroller}`);
         if (d.panel.nestedScroller) faults.push({ w, what: `the panel is still a nested scroller (${d.panel.clientHeight}px of ${d.panel.scrollHeight}px)` });
       } else {
         console.log(`@${w}  panel: not open`);

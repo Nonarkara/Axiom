@@ -113,13 +113,25 @@
   border-radius: 0;
 }
 
-/* The attribution link is deliberately left at its natural height. An earlier
-   version gave it 44px to clear the tap floor, and the cost was the map: the
-   attribution grew 67→94px at 320/390 and took 128–160 of the 1024 sample
-   points with it, dropping the strict §18.5 share from 52.5% to 48.8% at 390.
-   AX-02 exempts inline text links (WCAG 2.5.8) and this credit sits inside a
-   sentence, so the floor was never required here. The zoom buttons above are
-   primary controls and keep their 44px. */
+/* The attribution link keeps its natural height but not Leaflet's colour. An
+   earlier version gave it 44px to clear the tap floor, and the cost was the
+   map: the attribution grew 67→94px at 320/390 and took 128–160 of the 1024
+   sample points with it. AX-02 exempts inline text links (WCAG 2.5.8) and this
+   credit sits inside a sentence, so the floor was never required — but the
+   colour was. Leaflet's default rgb(0,120,168) at 12px measures 1.61–4.70:1
+   over the map; the house blue measures 4.41–13.36:1. Colour costs the map
+   nothing. */
+#coMap .leaflet-control-attribution a {
+  color: #00247d;
+}
+
+/* Leaflet's zoom container is the only element on this page with a radius —
+   it ships 4px inside a 2px translucent border. The house is flat hairlines,
+   radius zero; the buttons inside were already squared. */
+#coMap .leaflet-control-zoom {
+  border-radius: 0;
+  border: 1px solid var(--co-border);
+}
 
 /* The panel is a detail view, not furniture. It used to sit permanently in
    the row at 340px wide with nothing in it — 23.6% of a 1440 screen reserved
@@ -330,20 +342,31 @@
    click at their centre landed on the chip strip below the panel. Narrowing
    the panel to 260px wrapped the facts onto more lines and the buttons grew
    36→44px, which is what pushed them under. The facts scroll; the two actions
-   do not. Sticky inside the panel's own scroller, so the map share and the
-   chip strip's place on the first screen are both untouched.
-   Scoped to ≥901px: below that the panel is not a scroller at all, and sticky
-   would then pin the row to the viewport and float it over the map. */
+   do not.
+   The actions are a sibling *below* the scroller, not a sticky row inside it.
+   A sticky row floats over whatever sits at the bottom of the scrollport: it
+   fixed the actions and hid the contact links behind them (44 of 44px at
+   1024×640). Nothing is covered this way — the facts end where the actions
+   begin.
+   Scoped to ≥901px: below that the panel is not a scroller at all, and the
+   facts simply flow. */
 @media (min-width: 901px) {
   .co-panel__inner {
+    display: flex;
+    flex-direction: column;
     padding-bottom: 0;
+    overflow: hidden;
+  }
+
+  .co-place__facts {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
   }
 
   .co-place__actions {
-    position: sticky;
-    bottom: 0;
+    flex: 0 0 auto;
     padding-bottom: 16px;
-    background: var(--co-card-bg);
   }
 }
 

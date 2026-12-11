@@ -256,6 +256,15 @@
   const panelInner = document.getElementById('coPanelInner');
   const closeBtn = document.querySelector('.co-panel__close');
 
+  // Opening a place replaces the panel's whole content. Nothing announced it:
+  // focus stayed on the map container and the page had no live region, so a
+  // screen-reader user got no signal that a place had opened. The region sits
+  // outside the panel because a live region inside a hidden panel is silent.
+  const live = document.getElementById('coAnnounce');
+  function announce(text) {
+    if (live) live.textContent = text;
+  }
+
   function openPlace(place) {
     panelInner.innerHTML = placeMarkup(place);
     panel.classList.add('co-panel--open');
@@ -263,12 +272,14 @@
     // only listens to window resizes, so without this the freed strip stays
     // grey until the reader happens to resize the window.
     map.invalidateSize();
+    announce(place.name);
   }
 
   function closePlace() {
     panel.classList.remove('co-panel--open');
     panelInner.innerHTML = '';
     map.invalidateSize();
+    announce('');
   }
 
   closeBtn.addEventListener('click', closePlace);
@@ -319,6 +330,7 @@
     const contactHtml = [facebookHtml, phoneHtml].filter(Boolean).join(' &middot; ');
 
     return `
+      <div class="co-place__facts">
       <div class="co-place__name">${p.name}</div>
       <div class="co-place__thai" lang="th">${p.thai}</div>
       <div class="co-place__meta">
@@ -340,6 +352,11 @@
         <span class="co-place__field-label">Address</span>
         <span class="co-place__field-value"${p.addressLang ? ` lang="${p.addressLang}"` : ''}>${p.address}</span>
       </div>
+      </div>
+      <!-- The facts scroll; the two actions below them do not, and they are a
+           sibling rather than a sticky row inside the scroller. A sticky row
+           floats over whatever is at the bottom of the scrollport, which hid
+           the contact links behind Save and Directions on a short window. -->
       <div class="co-place__actions">
         ${canSave ? `<button class="co-place__btn co-place__btn--ghost" type="button" data-action="save" data-place="${p.id}" aria-pressed="${isSaved}">${isSaved ? 'Saved' : 'Save'}</button>` : ''}
         <a class="co-place__btn" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}" target="_blank" rel="noopener">Directions</a>
@@ -393,6 +410,11 @@
     empty.textContent = `No place matches “${searchInput.value.trim()}”.`;
     panelInner.appendChild(empty);
     panel.classList.add('co-panel--open');
+    // The panel opening takes width off the map here too. Without this the
+    // map kept its old size and rendered mis-framed — tiles past the panel's
+    // new edge, attribution band cut short — until the reader resized.
+    map.invalidateSize();
+    announce(empty.textContent);
   }
 
   searchBtn.addEventListener('click', doSearch);

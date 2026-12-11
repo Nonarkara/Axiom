@@ -19,8 +19,14 @@
 // Usage:
 //   node .qa/co-probe.mjs [--base http://127.0.0.1:5312/co/] [--widths 390,768,1440]
 //
-// Exit 0 = pins open a panel, nav targets exist, no empty reserved panel, map
-// share at least 60%. Exit 1 = something is still dead or reserved.
+// Exit 0 = pins open a panel, nav targets exist, no empty reserved panel.
+// Exit 1 = something is still dead or reserved.
+//
+// The map's share of the first screen is reported here as an AREA ratio, for
+// context only. MP-01's share is a point-sampling rule (guide §18.5 with O19's
+// refinement) and it is measured by .qa/co-mapshare.mjs. This probe used to
+// gate on its own area ratio as though it were that rule, which meant one
+// instrument passed a page the other failed. It no longer gates on it.
 
 import { chromium } from "playwright";
 
@@ -51,7 +57,7 @@ const MEASURE = () => {
     panelShown: panel ? getComputedStyle(panel).display !== "none" : false,
     panelChars: panelInner ? panelInner.textContent.trim().length : -1,
     panelChildren: panelInner ? panelInner.children.length : -1,
-    // Map share of the first screen, measured on rendered pixels.
+    // Map area as a share of the first screen — context, not the MP-01 rule.
     mapShare: map ? +((map.w * map.h) / (vp.w * vp.h) * 100).toFixed(1) : 0,
     navTargets: [...document.querySelectorAll("nav a[href^='#']")].map((a) => ({
       href: a.getAttribute("href"),
@@ -90,20 +96,18 @@ for (const w of WIDTHS) {
     const deadPins = clicked && after.panelChars === 0;
     const deadNav = before.navTargets.filter((t) => !t.exists).map((t) => t.href);
     const emptyPanel = before.panelShown && before.panelChars === 0 && before.panelChildren === 0;
-    const lowShare = before.mapShare < 60;
 
     if (deadPins) bad++;
     if (deadNav.length) bad++;
     if (emptyPanel) bad++;
-    if (lowShare) bad++;
 
     rows.push(
-      `${String(w).padStart(4)}px  map ${before.map.w}×${before.map.h} = ${before.mapShare}% of first screen` +
+      `${String(w).padStart(4)}px  map ${before.map.w}×${before.map.h}` +
       `  · panel ${before.panelShown ? `${before.panel.w}×${before.panel.h}, ${before.panelChildren} child(ren)` : "hidden"}` +
       `  · after pin click: ${after.panelChars} chars${deadPins ? "  PINS DEAD" : ""}` +
       `  · nav targets missing: ${deadNav.length ? deadNav.join(" ") : "none"}` +
       `  · empty reserved panel: ${emptyPanel ? "YES" : "no"}` +
-      `  · map share under 60%: ${lowShare ? "YES" : "no"}`,
+      `  · map area ${before.mapShare}% of first screen (MP-01 is measured by co-mapshare.mjs)`,
     );
   } catch (e) {
     rows.push(`${w}px  ${String(e.message).split("\n")[0]}`);
