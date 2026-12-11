@@ -35,10 +35,20 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    /* The message used to sit at the top of the screen with 36 to 44 percent
+       of it empty underneath and nothing to explain the gap — a void with no
+       job. Centred, the same space frames the message instead of trailing it:
+       this is the whole page, and it is meant to be short. Nothing added. */
+    body {
+      display: flex;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
     .notfound {
       max-width: 640px;
-      margin: 0 auto;
-      padding: 96px 24px 120px;
+      margin: auto;
+      padding: 64px 24px;
     }
 
     .notfound__flag {
@@ -102,7 +112,7 @@
 
     @media (max-width: 560px) {
       .notfound {
-        padding: 64px 18px 96px;
+        padding: 48px 18px;
       }
 
       .notfound__title {

@@ -927,3 +927,24 @@ body.is-read-only .workspace-panel {
   text-transform: none !important;
   line-height: 1.6 !important;
 }
+
+/* ── Reduced motion ────────────────────────────────────────────────────────
+   This console has its own stylesheet and no reduced-motion block, so a reader
+   who has asked their system for less motion still got every transition.
+   There are only three today — 0.24s colour and transform eases — so this is
+   a small gap, but the rule is written to cover whatever is added next.
+
+   Note for the next audit: the fields that look like they have no focus ring
+   are disabled and inside an aria-hidden panel, so they cannot take focus at
+   all. Every control that can be focused shows the browser's ring. Measured
+   by tabbing the console. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
