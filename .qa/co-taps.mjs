@@ -54,6 +54,13 @@ const MEASURE = () => {
     const results = probes.map(([x, y]) => (x < 0 || y < 0 || x > innerWidth || y > innerHeight ? 'edge' : hit(el, x, y) ? 'hit' : 'miss'));
     const hit44 = results.every((r) => r === 'hit');
     const label = (el.getAttribute('aria-label') || el.textContent || el.getAttribute('placeholder') || '').trim().replace(/\s+/g, ' ').slice(0, 26);
+    // AX-02 exempts inline text links from the tap floor (WCAG 2.5.8, guide
+    // §15). An <a> that lays out inline and shares its parent with text nodes
+    // is a link inside a sentence — the Leaflet attribution credit is one. It
+    // is reported, never silently dropped, and it never decides the verdict.
+    const cs = getComputedStyle(el);
+    const hasTextSibling = [...el.parentElement.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
+    const inlineTextLink = el.tagName === 'A' && cs.display === 'inline' && hasTextSibling;
     out.push({
       selector: sel(el),
       label,
@@ -61,6 +68,7 @@ const MEASURE = () => {
       h: Math.round(b.height),
       hit44,
       results: results.join(','),
+      inlineTextLink,
       // a control below 24px fails outright; between 24 and 44 it needs the hit area
       hard: b.width < 24 || b.height < 24,
     });
@@ -88,9 +96,11 @@ for (const w of WIDTHS) {
   const rows = await page.evaluate(MEASURE);
   console.log(`\n@${w}px — ${rows.length} control(s), panel ${pin ? 'open' : 'CLOSED (no pin found)'}`);
   for (const r of rows) {
-    const verdict = r.hit44 ? 'ok' : r.hard ? 'FAIL <24px' : 'FAIL <44px hit';
-    console.log(`  ${verdict.padEnd(12)} ${String(r.w + '×' + r.h).padEnd(9)} ${r.selector.slice(0, 46).padEnd(48)} ${r.label.padEnd(28)} ${r.results}`);
-    if (!r.hit44) faults.push({ w, ...r });
+    const verdict = r.inlineTextLink
+      ? 'exempt'
+      : r.hit44 ? 'ok' : r.hard ? 'FAIL <24px' : 'FAIL <44px hit';
+    console.log(`  ${verdict.padEnd(12)} ${String(r.w + '×' + r.h).padEnd(9)} ${r.selector.slice(0, 46).padEnd(48)} ${r.label.padEnd(28)} ${r.results}${r.inlineTextLink ? '  (inline text link, AX-02 / WCAG 2.5.8)' : ''}`);
+    if (!r.hit44 && !r.inlineTextLink) faults.push({ w, ...r });
   }
   await page.close();
 }

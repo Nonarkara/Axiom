@@ -113,17 +113,13 @@
   border-radius: 0;
 }
 
-/* The attribution is a source credit, and a source credit is a link the reader
-   can tap — it was 15px tall, which is under the 24px automatic floor. Same
-   treatment the research map already carries. It costs the map a few points;
-   MP-03 requires it to stay visible either way. */
-#coMap .leaflet-control-attribution a {
-  color: #00247d;
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  padding: 8px 4px;
-}
+/* The attribution link is deliberately left at its natural height. An earlier
+   version gave it 44px to clear the tap floor, and the cost was the map: the
+   attribution grew 67→94px at 320/390 and took 128–160 of the 1024 sample
+   points with it, dropping the strict §18.5 share from 52.5% to 48.8% at 390.
+   AX-02 exempts inline text links (WCAG 2.5.8) and this credit sits inside a
+   sentence, so the floor was never required here. The zoom buttons above are
+   primary controls and keep their 44px. */
 
 /* The panel is a detail view, not furniture. It used to sit permanently in
    the row at 340px wide with nothing in it — 23.6% of a 1440 screen reserved
@@ -327,6 +323,28 @@
   margin-top: 14px;
   border-top: 1px solid #e7e5dd;
   padding-top: 12px;
+}
+
+/* F1 — the docked panel is pinned to the viewport, so on a short landscape
+   window its own fold used to hide all but 16px of Save and Directions, and a
+   click at their centre landed on the chip strip below the panel. Narrowing
+   the panel to 260px wrapped the facts onto more lines and the buttons grew
+   36→44px, which is what pushed them under. The facts scroll; the two actions
+   do not. Sticky inside the panel's own scroller, so the map share and the
+   chip strip's place on the first screen are both untouched.
+   Scoped to ≥901px: below that the panel is not a scroller at all, and sticky
+   would then pin the row to the viewport and float it over the map. */
+@media (min-width: 901px) {
+  .co-panel__inner {
+    padding-bottom: 0;
+  }
+
+  .co-place__actions {
+    position: sticky;
+    bottom: 0;
+    padding-bottom: 16px;
+    background: var(--co-card-bg);
+  }
 }
 
 .co-place__btn {
