@@ -65,6 +65,15 @@
     return entry.title;
   }
 
+  // A catalogue name can be written in a language the page is not in — the
+  // Chinese title that stays Chinese in every locale. The catalogue says which
+  // with nameLang; the node carries it so a screen reader reads it in the right
+  // voice instead of spelling it out in the page's language.
+  function withNameLang(node, system) {
+    if (system && system.nameLang) node.setAttribute('lang', system.nameLang);
+    return node;
+  }
+
   const shell = document.getElementById('shell');
   const nav = document.getElementById('nav');
   const plate = document.getElementById('plate');
@@ -997,7 +1006,7 @@
         btn.type = 'button';
         btn.dataset.id = entry.id;
         btn.appendChild(el('span', 'num', entry.num || ''));
-        btn.appendChild(el('span', 'lb', localizedTitle(entry)));
+        btn.appendChild(withNameLang(el('span', 'lb', localizedTitle(entry)), entry.system));
         if (entry.id === current) btn.setAttribute('aria-current', 'true');
         box.appendChild(btn);
       });
@@ -1226,7 +1235,7 @@
     const sysLede = locSys.lede || system.lede;
     const sysCta = locSys.cta || system.cta || 'Open';
 
-    const h = el('h1', 'name', sysName);
+    const h = withNameLang(el('h1', 'name', sysName), system);
     plate.appendChild(h);
     if (sysLede) {
       plate.appendChild(el('p', 'lede inset', sysLede));
@@ -1339,9 +1348,17 @@
     const near = neighbors(entry);
     const pager = el('nav', 'pager');
     pager.setAttribute('aria-label', 'Adjacent entries');
-    if (near.prev) pager.appendChild(link('#' + near.prev.id, '← ' + localizedTitle(near.prev)));
-    else pager.appendChild(el('span', '', ''));
-    if (near.next) pager.appendChild(link('#' + near.next.id, localizedTitle(near.next) + ' →'));
+    if (near.prev) {
+      const prev = link('#' + near.prev.id, '← ');
+      prev.appendChild(withNameLang(el('span', '', localizedTitle(near.prev)), near.prev.system));
+      pager.appendChild(prev);
+    } else pager.appendChild(el('span', '', ''));
+    if (near.next) {
+      const next = link('#' + near.next.id, '');
+      next.appendChild(withNameLang(el('span', '', localizedTitle(near.next)), near.next.system));
+      next.append(' →');
+      pager.appendChild(next);
+    }
     plate.appendChild(pager);
 
     const docTitle = localizedTitle(entry);

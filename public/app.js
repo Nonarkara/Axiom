@@ -2121,7 +2121,7 @@ const i18nExt = {
       nameEn:'Axiom X Co., Ltd.',
       regNoLbl:'Registration no.',
       regDateLbl:'Registered',
-      regDate:'28 May 2026 (28 พ.ค. 2569)',
+      regDate:'28 May 2026 (<span lang="th">28 พ.ค. 2569</span>)',
       jurisdictionLbl:'Jurisdiction',
       jurisdiction:'Kingdom of Thailand',
       addressLbl:'Registered address',
@@ -2825,7 +2825,7 @@ const i18nExt = {
       nameEn:'Axiom X Co., Ltd.',
       regNoLbl:'เลขทะเบียนนิติบุคคล',
       regDateLbl:'วันจดทะเบียน',
-      regDate:'28 พฤษภาคม 2569 (28 May 2026)',
+      regDate:'28 พฤษภาคม 2569 (<span lang="en">28 May 2026</span>)',
       jurisdictionLbl:'เขตอำนาจ',
       jurisdiction:'ราชอาณาจักรไทย',
       addressLbl:'ที่ตั้งสำนักงานแห่งใหญ่',
@@ -3520,7 +3520,7 @@ const i18nExt = {
       nameEn:'Axiom X Co., Ltd.',
       regNoLbl:'注册编号',
       regDateLbl:'注册日期',
-      regDate:'2026年5月28日（28 พ.ค. 2569）',
+      regDate:'2026年5月28日（<span lang="th">28 พ.ค. 2569</span>）',
       jurisdictionLbl:'管辖',
       jurisdiction:'泰王国',
       addressLbl:'注册地址',
@@ -4170,7 +4170,7 @@ const i18nExt = {
       nameEn:'Axiom X Co., Ltd.',
       regNoLbl:'regNo',
       regDateLbl:'registeredAt',
-      regDate:'2026-05-28 // 28 พ.ค. 2569',
+      regDate:'2026-05-28 // <span lang="th">28 พ.ค. 2569</span>',
       jurisdictionLbl:'jurisdiction',
       jurisdiction:'KingdomOfThailand',
       addressLbl:'hq.address',
@@ -6126,6 +6126,11 @@ function renderStaticCopy() {
     .replace(/&lt;br&gt;/g, '<br>')
     .replace(/&lt;span class="(hero__punch|hero__punch-afford|hero__punch-wait)"&gt;/g, '<span class="$1">')
     .replace(/&lt;span data-runtime="(cloud|local)"&gt;/g, '<span data-runtime="$1">')
+    // A language run inside a sentence: the Thai date in the registered-date
+    // line, the English date in the Thai one. The tag list is a closed set, so
+    // nothing can be smuggled through it, and the closing tag is already
+    // allowed below.
+    .replace(/&lt;span lang="(th|en|zh-Hans|zh-Hant|ja|ko|vi)"&gt;/g, '<span lang="$1">')
     .replace(/&lt;\/span&gt;/g, '</span>');
 
   document.querySelectorAll('[data-i18n]').forEach((node) => {

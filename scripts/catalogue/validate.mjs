@@ -1,5 +1,16 @@
 import { SITE_LOCALES, STATUS } from './lib.mjs';
 
+/**
+ * The languages a catalogue name may be written in, each with the script that
+ * proves it. A name is not always in the language the page is in — a Chinese
+ * title that stays Chinese in every locale is the case this site has — and a
+ * screen reader can only read it in the right voice if the element says so.
+ */
+const NAME_LANGS = {
+  'zh-Hans': /[\u3400-\u4dbf\u4e00-\u9fff]/,
+  th: /[\u0e00-\u0e7f]/,
+};
+
 function fail(system, field, reason) {
   throw new Error(`catalogue ${system.id || '(unnamed)'}.${field}: ${reason}`);
 }
@@ -52,6 +63,20 @@ export function validateCatalogue(catalogue) {
       fail(system, 'variant', 'expected link, soon or editions');
     }
     if (!Object.hasOwn(STATUS, system.status)) fail(system, 'status', 'unknown status');
+    // `nameLang` is only honest while the name really is in that script in
+    // every locale. The moment one locale translates the name, the attribute
+    // would lie, so the build refuses rather than emitting it.
+    if (system.nameLang != null) {
+      if (!Object.hasOwn(NAME_LANGS, system.nameLang)) {
+        fail(system, 'nameLang', `expected one of ${Object.keys(NAME_LANGS).join(', ')}`);
+      }
+      for (const locale of SITE_LOCALES) {
+        const name = system.copy?.[locale]?.name;
+        if (typeof name !== 'string' || !NAME_LANGS[system.nameLang].test(name)) {
+          fail(system, `copy.${locale}.name`, `must be written in ${system.nameLang} while nameLang is set`);
+        }
+      }
+    }
     if (system.variant === 'soon') {
       if (system.href != null && system.href !== '') {
         fail(system, 'href', 'soon entries cannot have a destination');

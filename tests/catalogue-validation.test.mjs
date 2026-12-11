@@ -65,6 +65,15 @@ test('the current catalogue passes variant, destination and image validation', (
   assert.doesNotThrow(() => validateCatalogue(loadCatalogue()));
 });
 
+test('a name written in another language carries that language into every rendering', () => {
+  const source = fixture();
+  const entry = source.systems.systems.find((system) => system.nameLang);
+  assert.ok(entry, 'the catalogue carries at least one name in a language the page is not in');
+  const result = generate(source);
+  assert.equal(result.error, undefined);
+  assert.match(result.html, new RegExp(`<div class="sys-cell__name" lang="${entry.nameLang}" data-i18n="panels\\.${entry.panelsKey}\\.name">`));
+});
+
 const invalid = [
   ['misspelled variant', (c) => { soon(c).variant = 'sooon'; }, /variant/],
   ['missing variant', (c) => { delete link(c).variant; }, /variant/],
@@ -102,6 +111,13 @@ const invalid = [
   ['dimension quote injection', (c) => { link(c).image.width = '1" onload="alert(1)'; }, /dimensions/],
   ['unpaired dimensions', (c) => { link(c).image.width = 100; link(c).image.height = null; }, /dimensions/],
   ['crop quote injection', (c) => { link(c).image.crop = 'top" onclick="alert(1)'; }, /image.crop/],
+  ['unknown name language', (c) => { link(c).nameLang = 'klingon'; }, /nameLang/],
+  ['name language injection', (c) => { link(c).nameLang = 'zh-Hans" onclick="alert(1)'; }, /nameLang/],
+  ['name language the name is not written in', (c) => { link(c).nameLang = 'th'; }, /copy\..*\.name/],
+  ['name language with one locale translated', (c) => {
+    const entry = c.systems.systems.find((s) => s.nameLang);
+    entry.copy.vi.name = 'Thượng Hải của Miao Thần';
+  }, /copy\.vi\.name/],
   ...[true, false, 'false', null, 0, 1, {}, []].map((value) => [
     `unsupported full flag ${JSON.stringify(value)}`, (c) => { link(c).full = value; }, /full/,
   ]),

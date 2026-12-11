@@ -129,6 +129,9 @@ function bookCatalogue() {
     };
     if (system.edition) entry.edition = system.edition;
     if (system.arch) entry.arch = bookArch(system.arch);
+    // The reading room renders this name in its own DOM; it needs the same
+    // language the main site's cell carries.
+    if (system.nameLang) entry.nameLang = system.nameLang;
     return entry;
   });
 }
@@ -371,6 +374,11 @@ function cellMarkup(system) {
     ? ` width="${system.image.width}" height="${system.image.height}"` : '';
   const domId = system.domId ? ` id="${system.domId}"` : '';
   const name = system.copy.en.name;
+  // A name can be written in a language the page is not in — the Chinese title
+  // that stays Chinese in every locale. The catalogue says which, so the cell
+  // can carry lang and a screen reader reads it in the right voice. validate.mjs
+  // refuses the field the moment any locale stops writing the name in it.
+  const nameLang = system.nameLang ? ` lang="${htmlEscape(system.nameLang)}"` : '';
 
   const head = `${indent}  <div class="sys-cell__head"><span class="sys-cell__idx">${system.idx}</span>`
     + `<span class="sys-cell__status">${status.dot ? '<span class="dot"></span>' : ''}`
@@ -384,7 +392,7 @@ function cellMarkup(system) {
     : `${indent}  ${img}`;
   const body = [
     `${indent}  <div class="sys-cell__body">`,
-    `${indent}    <div class="sys-cell__name" data-i18n="panels.${system.panelsKey}.name">${htmlEscape(name)}</div>`,
+    `${indent}    <div class="sys-cell__name"${nameLang} data-i18n="panels.${system.panelsKey}.name">${htmlEscape(name)}</div>`,
     `${indent}    <div class="sys-cell__cat" data-i18n="cats.${system.catKey}">${htmlEscape(system.copy.en.cat)}</div>`,
     `${indent}    <div class="sys-cell__lede" data-i18n="panels.${system.panelsKey}.lede">${htmlEscape(system.copy.en.lede)}</div>`,
     // A NO-BREAK space between the label and the arrow, not a plain one: a
