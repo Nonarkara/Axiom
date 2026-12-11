@@ -26,6 +26,7 @@
       ],
       hours: 'Closed now · Mo–Fr 07:30–18:30; Sa 08:30–17:30',
       address: '154 ซุ้มกอพิจิตร สวนหลวงราชินีวัฒนากร',
+      addressLang: 'th',
       facebook: 'https://facebook.com/742506365781243',
       phone: '+66942205366',
     },
@@ -186,6 +187,27 @@
   ];
 
   /* ── Map ── */
+  // MO-07 — the pan to a pin is a second of decorative motion, and a reader who
+  // has asked their system for less motion was getting it at full length. The
+  // query is read at call time, so a reader who changes the setting mid-session
+  // is honoured without a reload.
+  //
+  // setView with animate:false, not flyTo with duration:0 — Leaflet treats a
+  // zero duration as "unset" and falls back to its default, so the first
+  // version of this still flew for a full second. Measured by
+  // .qa/co-details.mjs: 20 distinct zoom transforms under reduce before,
+  // 1 after.
+  const reduceMotion = window.matchMedia
+    ? window.matchMedia('(prefers-reduced-motion: reduce)')
+    : { matches: false };
+  const flyToPlace = (lat, lng) => {
+    if (reduceMotion.matches) {
+      map.setView([lat, lng], 16, { animate: false });
+      return;
+    }
+    map.flyTo([lat, lng], 16, { duration: 1 });
+  };
+
   const map = L.map('coMap', {
     zoomControl: false,
     attributionControl: true,
@@ -225,7 +247,7 @@
       // work; the guard in the map handler below is the belt to this brace.
       L.DomEvent.stopPropagation(e);
       openPlace(place);
-      map.flyTo([place.lat, place.lng], 16, { duration: 1 });
+      flyToPlace(place.lat, place.lng);
     });
   });
 
@@ -298,7 +320,7 @@
 
     return `
       <div class="co-place__name">${p.name}</div>
-      <div class="co-place__thai">${p.thai}</div>
+      <div class="co-place__thai" lang="th">${p.thai}</div>
       <div class="co-place__meta">
         <span class="co-place__rating">${p.rating}</span>
         <span class="co-place__rating-sub">${p.badge}</span>
@@ -316,7 +338,7 @@
       </div>
       <div class="co-place__field">
         <span class="co-place__field-label">Address</span>
-        <span class="co-place__field-value">${p.address}</span>
+        <span class="co-place__field-value"${p.addressLang ? ` lang="${p.addressLang}"` : ''}>${p.address}</span>
       </div>
       <div class="co-place__actions">
         ${canSave ? `<button class="co-place__btn co-place__btn--ghost" type="button" data-action="save" data-place="${p.id}" aria-pressed="${isSaved}">${isSaved ? 'Saved' : 'Save'}</button>` : ''}
@@ -359,7 +381,7 @@
     );
     if (match) {
       openPlace(match);
-      map.flyTo([match.lat, match.lng], 16, { duration: 1 });
+      flyToPlace(match.lat, match.lng);
       return;
     }
     // A search that finds nothing used to do nothing at all, which reads as a

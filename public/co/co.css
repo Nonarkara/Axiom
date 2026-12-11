@@ -15,7 +15,13 @@
   --co-ink: #191712;
   --co-ink-2: #5c5a54;
   --co-chip-bg: #faf9f7;
-  --co-panel-width: 340px;
+  /* The panel is a docked instrument, so it counts against the map (O19). At
+     a fixed 340px it took the map to 54.7% of the first screen at 901×768 and
+     57.4% at 1024×768 with a place open — under MP-01's 60%. Scaling it with
+     the viewport holds the map at 62.9–65.6% across the whole sweep while the
+     panel stays docked, which is the reading a landscape tablet wants.
+     Measured by .qa/co-mapshare.mjs, §18.5 sampling, panel open. */
+  --co-panel-width: clamp(260px, 24vw, 340px);
 }
 
 /* The masthead is rams.css's, not this file's: the markup uses .masthead,
@@ -28,15 +34,20 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  min-height: 28px;
+  min-height: 44px;
 }
 
+/* FM-01 — Safari zooms the whole page when it focuses a field under 16px, and
+   at 11px this box zoomed the reader out of the map they were searching. The
+   floor is unconditional because iOS applies it at every width. The height is
+   the hit area, not decoration: an input cannot grow a ::after, so the box
+   itself has to clear 44px (AX-02, O16). */
 .co-search input {
   appearance: none;
   width: 220px;
-  height: 28px;
+  height: 44px;
   padding: 0 10px;
-  font-size: 11px;
+  font-size: max(1rem, 16px);
   font-weight: 500;
   color: #191712;
   background: #faf9f7;
@@ -56,13 +67,13 @@
 
 .co-search__btn {
   appearance: none;
-  width: 28px;
-  height: 28px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   background: transparent;
   border: 1px solid #e7e5dd;
   color: #5c5a54;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1;
   cursor: pointer;
   display: flex;
@@ -92,6 +103,28 @@
   background: #0a0a0a;
 }
 
+/* AX-02 — Leaflet ships its zoom buttons at 30×30, which is under the 44px bar
+   for a primary touch control. The research map already solves this the same
+   way; the visual box grows because a map button has no label to hug. */
+#coMap .leaflet-control-zoom a {
+  width: 44px !important;
+  height: 44px !important;
+  line-height: 44px !important;
+  border-radius: 0;
+}
+
+/* The attribution is a source credit, and a source credit is a link the reader
+   can tap — it was 15px tall, which is under the 24px automatic floor. Same
+   treatment the research map already carries. It costs the map a few points;
+   MP-03 requires it to stay visible either way. */
+#coMap .leaflet-control-attribution a {
+  color: #00247d;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 4px;
+}
+
 /* The panel is a detail view, not furniture. It used to sit permanently in
    the row at 340px wide with nothing in it — 23.6% of a 1440 screen reserved
    for an empty box — because co.js toggled two classes that were not in this
@@ -119,19 +152,19 @@
 
 .co-panel__close {
   appearance: none;
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   background: transparent;
   border: none;
   color: #5c5a54;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 700;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 10px 10px 0 auto;
+  margin: 6px 6px 0 auto;
 }
 
 .co-panel__close:hover {
@@ -156,6 +189,7 @@
 
 .co-chip {
   appearance: none;
+  position: relative;
   height: 28px;
   padding: 0 12px;
   border: 1px solid #e7e5dd;
@@ -168,6 +202,22 @@
   white-space: nowrap;
   cursor: pointer;
   border-radius: 0;
+}
+
+/* AX-02 / O16 — the chip's visual box stays 28px because a chip that hugs its
+   label is the house instrument; the tap area grows invisibly to 44px instead.
+   It is sized rather than inset because `inset` measures from the padding box
+   and the 1px border would leave the reach at 42px. The strip has 10px of
+   padding above and below, so a 44px reach stays inside it, and the reach is
+   vertical only so neighbouring chips never overlap. */
+.co-chip::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
 }
 
 .co-chip:hover {
@@ -196,6 +246,10 @@
   color: #736f66;
   margin: 0 0 12px 0;
   font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', sans-serif;
+  /* No line-height here on purpose: this element carries lang="th", so the
+     house floor in rams.css (:lang(th) { line-height: 1.5 !important }) sets
+     its leading. It read 1.42 before only because it had no lang attribute
+     for that rule to match. */
 }
 
 .co-place__meta {
@@ -258,6 +312,13 @@
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
+  /* A phone number and a facebook link are the two things a reader taps in this
+     panel, and at 13px tall they were a target no finger finds. 44px, not a
+     grown hit area: the row has room for it and the link should look like what
+     it is. */
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .co-place__actions {
@@ -271,8 +332,8 @@
 .co-place__btn {
   appearance: none;
   flex: 1;
-  height: 36px;
-  padding: 0 12px;
+  height: 44px;
+  padding: 0 8px;
   border: 1px solid #191712;
   background: transparent;
   color: #191712;
@@ -289,6 +350,7 @@
   align-items: center;
   justify-content: center;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .co-place__empty {
@@ -336,7 +398,7 @@
 }
 
 .foot__row .nav a {
-  min-height: 36px;
+  min-height: 44px;
   padding: 6px 8px;
   font-size: 11px;
   letter-spacing: 0.11em;
@@ -386,29 +448,41 @@
     position: static;
   }
 
+  /* N6 — the panel used to be a 340px scroller inside a page that already
+     scrolls, so a reader who tapped a pin needed a page scroll AND an inner
+     scroll before they reached the address, the hours and the two actions.
+     Below 900px there is one scroller: the page. */
   .co-panel__inner {
-    max-height: 340px;
+    max-height: none;
+    overflow-y: visible;
   }
 
   .co-search input {
-    width: 140px;
+    /* 140px cut the bilingual placeholder in half once the field went to 16px.
+       200px holds "Search places · ค้นหา" at that size. */
+    width: 200px;
   }
 }
 
 @media (max-width: 460px) {
-  .co-masthead__inner {
-    gap: 8px;
+  /* Below 460px the masthead is the wordmark, the search and nothing else, so
+     the search takes the room instead of a fixed width: the placeholder stays
+     whole at 320px and the box is as large as the phone allows. */
+  .co-search {
+    flex: 1 1 auto;
+    min-width: 0;
   }
 
   .co-search input {
-    width: 120px;
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
   }
 
-  .co-nav {
-    display: none;
-  }
-
-  .co-brand__ver {
-    display: none;
+  /* Below 460px the wordmark is "co" alone — rams.css hides the version — so the
+     home link is 26px wide with empty masthead beside it. The box grows into
+     that space; the wordmark does not move and nothing is drawn. */
+  .masthead__inner .brand {
+    min-width: 44px;
   }
 }

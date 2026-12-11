@@ -47,6 +47,9 @@
     "qa:preservation": "node .qa/preservation-diff.mjs --base origin/main",
     "qa:locale-type": "node .qa/locale-type-probe.mjs",
     "qa:fm01": "node .qa/fm01-probe.mjs",
+    "qa:co:mapshare": "node .qa/co-mapshare.mjs",
+    "qa:co:taps": "node .qa/co-taps.mjs",
+    "qa:co:details": "node .qa/co-details.mjs",
     "qa:arrow": "node .qa/arrow-orphan-probe.mjs",
     "qa:tri": "node .qa/tri-sweep.mjs"
   }
