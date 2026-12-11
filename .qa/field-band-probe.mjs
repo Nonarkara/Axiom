@@ -2,7 +2,9 @@
 import { chromium } from "playwright";
 
 const URL = process.argv[2] || "http://127.0.0.1:5312/";
-const WIDTHS = [1920, 1440, 1024, 768, 390];
+// The tablet range is where this band changes shape, so it is measured, not
+// assumed: 760 is the breakpoint, 820 and 900 are the widths the audit named.
+const WIDTHS = (process.env.WIDTHS || "1920,1440,1024,768,390").split(",").map(Number);
 
 const MEASURE = () => {
   const r = (el) => { if (!el) return null; const b = el.getBoundingClientRect(); return { x: Math.round(b.x), y: Math.round(b.y), w: Math.round(b.width), h: Math.round(b.height), bottom: Math.round(b.bottom), right: Math.round(b.right) }; };

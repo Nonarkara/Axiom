@@ -618,8 +618,23 @@ summary:focus-visible {
 }
 
 /* The introduction spans the band; the video and its actions stay together,
-   beside the supporting points rather than below a tall prose column. */
-@media (max-width: 900px) {
+   beside the supporting points rather than below a tall prose column.
+
+   Tablet (760–900): the band used to stack here, which left the video alone in
+   a 736px column with 96px of nothing beside it at 768 and 228px at 900 — a
+   hole that grew with the viewport. Two columns with a 380px video keep the
+   argument and its evidence side by side and take the band from 742px to
+   505px at 768. Below 760 the points need the full width, so it stacks. */
+@media (max-width: 900px) and (min-width: 760px) {
+  .field-band--video {
+    grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+    grid-template-areas: 'intro intro' 'media points';
+    gap: 16px 20px;
+  }
+  .field-band--video .field-band__media { max-width: none; }
+}
+
+@media (max-width: 759px) {
   .field-band--video { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'intro' 'media' 'points'; gap: 16px; }
   .field-band--video .field-band__media { max-width: 640px; }
 }
@@ -829,13 +844,15 @@ summary:focus-visible {
 
 @media (max-width: 860px) {
   .field-band { flex-direction: column; gap: 14px; padding-bottom: 18px; }
+  .field-band__clip { height: 260px; max-width: none; }
+  .field-band__line { font-size: 16px; }
+}
+
+@media (max-width: 759px) {
   .field-band--video {
-    grid-template-columns: 1fr;
     gap: 12px;
     padding-bottom: 16px;
   }
-  .field-band__clip { height: 260px; max-width: none; }
-  .field-band__line { font-size: 16px; }
 }
 
 .cluster-head {
