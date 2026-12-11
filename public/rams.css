@@ -2588,6 +2588,17 @@ summary:focus-visible {
   color: var(--accent);
 }
 
+/* The arrow belongs to the words. As a flex sibling it is laid after the
+   label's BOX, so when the label wraps — the Vietnamese Chiang Mai link wraps
+   to three lines at 320px — the arrow is centred against the whole box and
+   strands 237px from the last word. Inline, it follows the text; the no-break
+   space in the markup keeps it there. Measured at 320/390/560/1024 across
+   seven locales: no strand, no orphan. */
+@media (max-width: 560px) {
+  .sys-cell__link { display: block; }
+  .sys-cell__link .tri { margin-left: 6px; }
+}
+
 .sys-cell__primary {
   display: flex;
   flex-direction: column;
@@ -2670,7 +2681,13 @@ summary:focus-visible {
      sibling it is laid after the label BOX, so when the label wraps to two
      lines the arrow strands up to 100px from the last word — "FOLLOWERS)" on
      one line, the ▸ a button-width away on the next. Inline, it follows the
-     text wherever the text ends. */
+     text wherever the text ends.
+     The markup carries a NO-BREAK space between the label and the arrow, so
+     the line cannot break between them: whatever the label's last word is, in
+     any locale, the arrow travels down with it. That is what removed the
+     orphan — padding and font-size tuning only moved it from one locale to
+     another. A plain space would not do it: after a CJK ideograph a break is
+     allowed whether or not a space is there. */
   .field-band__actions .btn { display: block; }
   .field-band__actions .btn .tri { margin-left: 6px; }
 }

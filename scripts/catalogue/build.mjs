@@ -387,7 +387,13 @@ function cellMarkup(system) {
     `${indent}    <div class="sys-cell__name" data-i18n="panels.${system.panelsKey}.name">${htmlEscape(name)}</div>`,
     `${indent}    <div class="sys-cell__cat" data-i18n="cats.${system.catKey}">${htmlEscape(system.copy.en.cat)}</div>`,
     `${indent}    <div class="sys-cell__lede" data-i18n="panels.${system.panelsKey}.lede">${htmlEscape(system.copy.en.lede)}</div>`,
-    `${indent}    <span class="sys-cell__link"><span data-i18n="panels.${system.panelsKey}.cta">${htmlEscape(system.copy.en.cta)}</span> <span class="tri">▸</span></span>`,
+    // A NO-BREAK space between the label and the arrow, not a plain one: a
+    // plain space is a break opportunity, and when the line breaks there the
+    // arrow is left on a line of its own. A non-breaking space forbids a break
+    // on both sides — including after a CJK ideograph, where a break is
+    // otherwise always allowed — and renders at exactly the width the plain
+    // space had, so nothing moves.
+    `${indent}    <span class="sys-cell__link"><span data-i18n="panels.${system.panelsKey}.cta">${htmlEscape(system.copy.en.cta)}</span>&nbsp;<span class="tri">▸</span></span>`,
     `${indent}  </div>`,
   ].join('\n');
 
