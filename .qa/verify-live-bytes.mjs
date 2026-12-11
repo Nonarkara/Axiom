@@ -17,6 +17,11 @@
 //   · Files that the repository itself ignores (never shipped) are listed
 //     separately as "not deployed", so a local build artefact cannot be
 //     mistaken for a missing deploy.
+//   · A path the host never serves — Cloudflare reads _headers and _redirects
+//     at deploy time and dotfiles are not deployed — is listed as
+//     "platform-absent". It is identified by its live body being the host's
+//     own fallback page, not by a hardcoded list of names, so a genuinely
+//     missing asset still fails.
 //
 // Usage:
 //   node .qa/verify-live-bytes.mjs --root public --url https://axiom.nonarkara.org
@@ -90,16 +95,38 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-const mismatched = results.filter((r) => r.live && r.live !== r.local);
-const missing = results.filter((r) => !r.live && shippedIn(r.rel));
-const notShipped = results.filter((r) => !r.live && !shippedIn(r.rel));
-const ok = results.filter((r) => r.live && r.live === r.local);
+// A path the host certainly does not have, fetched once, tells us what the
+// platform answers with when a path is absent. Several distinct local files
+// all hashing to one live value is the signature of that fallback page, not of
+// six files that happen to differ — and treating a fallback body as content
+// made this instrument fail on a deployment that was correct.
+let fallback = null;
+try {
+  const res = await fetch(`${base}/__verify_live_bytes_absent__`, { redirect: "follow", headers: { "user-agent": "axiom-verify-live" } });
+  if (res.status >= 400) fallback = sha(Buffer.from(await res.arrayBuffer()));
+} catch { /* no fallback to learn; absent paths stay mismatched/missing */ }
+
+// Paths the platform consumes rather than serves: Cloudflare reads
+// _headers and _redirects at deploy time and never serves them, and dotfiles
+// are not deployed at all. Their absence is not a failed deploy. Everything
+// else that comes back absent IS one.
+const neverServed = (rel) => rel === "_headers" || rel === "_redirects" || rel.split("/").some((seg) => seg.startsWith("."));
+
+const isAbsent = (r) => !r.live || (r.status >= 400 && fallback && r.live === fallback);
+
+const mismatched = results.filter((r) => r.live && r.live !== r.local && !isAbsent(r));
+const absent = results.filter(isAbsent);
+const platformAbsent = absent.filter((r) => neverServed(r.rel));
+const missing = absent.filter((r) => !neverServed(r.rel) && shippedIn(r.rel));
+const notShipped = absent.filter((r) => !neverServed(r.rel) && !shippedIn(r.rel));
+const ok = results.filter((r) => r.live && r.live === r.local && !isAbsent(r));
 
 for (const r of mismatched) console.log(`  DIFF     ${r.rel}  live ${r.live.slice(0, 12)} ≠ local ${r.local.slice(0, 12)}`);
 for (const r of missing) console.log(`  MISSING  ${r.rel}  ${r.error ? `error: ${r.error}` : `HTTP ${r.status}`}`);
 for (const r of notShipped) console.log(`  unshipped (ignored by the repository, never deployed)  ${r.rel}`);
+for (const r of platformAbsent) console.log(`  platform-absent (consumed or skipped by the host, never served)  ${r.rel}`);
 
-console.log(`  ${ok.length} file(s) byte-identical, ${mismatched.length} different, ${missing.length} missing, ${notShipped.length} never shipped`);
+console.log(`  ${ok.length} file(s) byte-identical, ${mismatched.length} different, ${missing.length} missing, ${notShipped.length} never shipped, ${platformAbsent.length} platform-absent`);
 
 if (mismatched.length || missing.length) {
   console.error(`verify-live-bytes: ${base} does not serve the committed tree.`);
