@@ -68,7 +68,8 @@ async function composition(library) {
       book: el.classList.contains('research-library--book'),
       section: rect(el), desk: rect(el.querySelector('.research-desk') || el),
       atlas: rect(el.querySelector('.research-atlas')), map: rect(el.querySelector('[data-research-map]')),
-      index: rect(el.querySelector('.research-index') || el.querySelector('.research-list')), heading: rect(el.querySelector('.research-heading')),
+      index: rect(el.querySelector('.research-index')), list: rect(el.querySelector('.research-list')),
+      heading: rect(el.querySelector('.research-heading')),
       filters: rect(el.querySelector('[data-research-controls]')),
       duplicate: !!el.querySelector('[data-research-selection],[data-research-first-pdf]'),
       rows: [...el.querySelectorAll('[data-paper]')].filter(row => row.getBoundingClientRect().height).map(row => ({
@@ -101,10 +102,11 @@ function compositionFailures(g, width) {
   if (g.book) require(g.map && g.atlas && g.map.height > 0 && g.map.height <= 300.5, 'book map visible and <=300px');
   else require(!g.map && !g.atlas, 'main has no duplicate research atlas');
   if (g.book && g.map && g.atlas && g.section.width >= 850) {
-    require(g.atlas.right <= g.index.left && g.index.left - g.atlas.right <= 32,
+    require(g.atlas.right <= g.index.left && g.index.left - g.atlas.right <= 32 &&
+      Math.abs(g.index.left - g.list.left) <= 1,
       'independent left atlas beside right index');
     require(g.map.width <= 340 && g.index.width >= 480, 'rail/index width balance');
-    require(g.atlas.height < g.index.height - 100, 'atlas not stretched to publication list');
+    require(g.atlas.height < g.list.bottom - g.index.top - 100, 'atlas not stretched to publication list');
   } else if (g.book && g.map && g.atlas) {
     require(g.map.bottom <= g.heading.top + 1 && g.heading.top - g.atlas.bottom <= 20,
       'map exits into compact heading');
@@ -165,6 +167,8 @@ async function assertComposition(library, name, width) {
 }
 
 async function falsifyStack(page, library, name, width) {
+  const columnFailure = 'independent left atlas beside right index';
+  const baseline = await composition(library);
   // Restore beb7dd2's actual mechanism: single full-width stack, capped copy,
   // separately stacked facts/actions/details. No arbitrary height injection.
   const style = await page.addStyleTag({ content: `
@@ -190,6 +194,10 @@ async function falsifyStack(page, library, name, width) {
     check(failures.some(f => f.includes('command line')), `${name} old separate details row fails unchanged command-line budget @${width}`);
     if (width >= 1152) check(failures.some(f => f.includes('whole research task')),
       `${name} old stack fails unchanged whole-section budget @${width}`);
+    if (baseline.book && baseline.section.width >= 850) {
+      check(!compositionFailures(baseline, width).includes(columnFailure) && failures.includes(columnFailure),
+        `book old map-over-list stack introduces the column failure @${width}`);
+    }
   } finally { await style.evaluate(node => node.remove()); }
 }
 

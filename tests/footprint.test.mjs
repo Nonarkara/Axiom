@@ -83,6 +83,7 @@ async function heroHarness(reduced = false) {
     return node;
   }
   const select = element('heroProjectSelect');
+  element('heroLeafletCss').sheet = {};
   select.firstElementChild = { remove() {} };
   const intervals = new Map();
   const timeouts = new Map();
@@ -92,6 +93,7 @@ async function heroHarness(reduced = false) {
   const flights = [];
   const point = (x, y) => ({ x, y, add(other) { return point(x + other.x, y + other.y); } });
   const map = {
+    getPane: () => ({}),
     on(name, callback) { handlers[name] = callback; },
     invalidateSize() {}, stop() {}, getSize: () => ({ x: 1280, y: 626 }),
     project: position => point(position[1] * 100, position[0] * 100),
@@ -103,7 +105,7 @@ async function heroHarness(reduced = false) {
       return this;
     },
   };
-  const layer = () => ({ addTo() { return this; }, clearLayers() {} });
+  const layer = () => ({ addTo() { return this; }, on() { return this; }, clearLayers() {} });
   const heroCopy = {
     hudWatching: 'SYSTEMS IN VIEW',
     theatres: Object.fromEntries(stops.map((stop, index) => [stop.key, {
@@ -134,6 +136,7 @@ async function heroHarness(reduced = false) {
     axiomMedia: { isTouch: false, isMobile: false, isReduced: reduced },
     document: { hidden: false, getElementById: element, querySelectorAll: () => [], querySelector: () => null, createElement: () => ({}), addEventListener() {} },
     ResizeObserver: class { observe() {} }, CustomEvent: class {}, escapeHtml: value => value,
+    getComputedStyle: () => ({ position: 'absolute' }),
     setTimeout(callback, delay) { const id = ++timerId; timeouts.set(id, { callback, delay }); return id; },
     clearTimeout: id => timeouts.delete(id),
     setInterval(callback) { const id = ++timerId; intervals.set(id, callback); return id; },

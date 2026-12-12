@@ -6378,10 +6378,10 @@ function initFlooddashCarousel() {
 
 (function initSatelliteHero() {
   const container = document.getElementById('heroMap');
-  if (!container || !window.L) return;
-  const useLiteMotion = axiomMedia.isTouch || axiomMedia.isReduced || axiomMedia.isMobile;
-
   const footprint = window.AXIOM_FOOTPRINT;
+  if (!container || !footprint?.stops.length) return;
+  const useLiteMotion = axiomMedia.isTouch || axiomMedia.isReduced || axiomMedia.isMobile;
+  const L = window.L;
   const PROJECTS = footprint.projects.map(project => {
     const stop = footprint.stops.find(item => item.key === project.stop);
     return { ...project, lat: project.lat ?? stop.lat, lng: project.lng ?? stop.lng, href: project.href || stop.href, scope: stop.scope };
@@ -6401,35 +6401,56 @@ function initFlooddashCarousel() {
     return { ...fallback, ...(local || {}) };
   }
 
-  // Touch: map is full-bleed — single-finger drag scrolls the page.
-  const map = L.map(container, {
-    center: [CITIES[0].lat, CITIES[0].lng],
-    zoom: CITIES[0].zoom,
-    minZoom: 3,
-    worldCopyJump: false,
-    zoomControl: false,
-    attributionControl: true,
-    dragging: !axiomMedia.isTouch,
-    scrollWheelZoom: false,
-    doubleClickZoom: true,
-    touchZoom: false,
-    keyboard: true,
-    boxZoom: true,
-    fadeAnimation: !useLiteMotion,
-    zoomAnimation: !useLiteMotion,
-  });
-  new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(container.parentElement);
+  const stylesheet = document.getElementById('heroLeafletCss');
+  let map;
+  // Without the stylesheet, Leaflet can mount but its panes cannot position.
+  try {
+    if (L && stylesheet?.sheet) map = L.map(container, {
+      center: [CITIES[0].lat, CITIES[0].lng],
+      zoom: CITIES[0].zoom,
+      minZoom: 3,
+      worldCopyJump: false,
+      zoomControl: false,
+      attributionControl: true,
+      dragging: !axiomMedia.isTouch,
+      scrollWheelZoom: false,
+      doubleClickZoom: true,
+      touchZoom: false,
+      keyboard: true,
+      boxZoom: true,
+      fadeAnimation: !useLiteMotion,
+      zoomAnimation: !useLiteMotion,
+    });
+    if (map && getComputedStyle(map.getPane('mapPane')).position !== 'absolute') {
+      map.remove();
+      map = null;
+    }
+  } catch {
+    // Keep location selection and links usable even if map initialization fails.
+  }
+  if (map) new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(container);
+  else document.getElementById('hero').classList.add('hero--map-unavailable');
 
   // ESRI World Dark Gray Canvas — free, no API key required.
   // Replaces the old Carto dark_all which now requires an account.
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+  const tileStatus = document.getElementById('heroTileStatus');
+  function localizeTileStatus() {
+    if (!tileStatus) return;
+    tileStatus.textContent = ({
+      en: 'Basemap unavailable', th: 'ไม่สามารถแสดงแผนที่ฐาน', zh: '底图不可用', ko: '기본 지도 없음',
+      ja: '背景地図を表示できません', vi: 'Không có bản đồ nền', ts: 'basemap: unavailable',
+    })[activeLocale];
+  }
+  if (map) L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
     maxZoom: 16,
     noWrap: true,
     attribution: 'Tiles &copy; Esri',
+  }).on('load', () => {
+    if (tileStatus) tileStatus.hidden = !!container.querySelector('.leaflet-tile-loaded');
   }).addTo(map);
 
-  const signalLayer = L.layerGroup().addTo(map);
-  const coverageLayer = L.layerGroup().addTo(map);
+  const signalLayer = map && L.layerGroup().addTo(map);
+  const coverageLayer = map && L.layerGroup().addTo(map);
   const projectMarkers = new Map();
 
   function signalLabel(type) {
@@ -6455,6 +6476,7 @@ function initFlooddashCarousel() {
   }
 
   function paintSignalMarkers(theatre) {
+    if (!map) return;
     PROJECTS.forEach(project => {
       // Co-located national/regional systems share a single coverage anchor.
       const owner = THEATRES[project.stop];
@@ -6509,7 +6531,7 @@ function initFlooddashCarousel() {
     const name = tCopy.name || theatre.key;
     const meta = tCopy.meta || theatre.signals.map((s) => s.type.toLowerCase()).join(' · ');
     const sitrep = selectedProject ? `${name} · ${meta}. ${selectedProject.system}.` : tCopy.sitrep || '';
-    const featuredNameText = selectedProject?.system || tCopy.featuredName || theatre.featured.name;
+    const featuredNameText = selectedProject?.system || theatre.featured.name;
     const eventId = tCopy.event || `EVENT_ID: ${theatre.eventId}`;
     const signals = selectedProject ? [selectedProject] : theatre.signals;
     const signalTypes = signals.map((s) => signalLabel(s.type)).join(' · ');
@@ -6560,7 +6582,7 @@ function initFlooddashCarousel() {
         const rail = document.getElementById('heroNodeRail') || button.parentElement;
         if (rail && typeof rail.scrollTo === 'function') {
           const targetLeft = button.offsetLeft - (rail.clientWidth / 2) + (button.clientWidth / 2);
-          rail.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+          rail.scrollTo({ left: Math.max(0, targetLeft), behavior: motionPreference.matches ? 'instant' : 'smooth' });
         }
       }
     });
@@ -6583,7 +6605,7 @@ function initFlooddashCarousel() {
       const xLine = document.querySelector('.telemetry-axis-x');
       const yLine = document.querySelector('.telemetry-axis-y');
       const tracker = document.querySelector('.hero-tracker');
-      map.on('move', () => {
+      map?.on('move', () => {
         const center = map.getCenter();
         const screenPos = map.latLngToContainerPoint(center);
         if (xLine) xLine.style.top = screenPos.y + 'px';
@@ -6603,13 +6625,12 @@ function initFlooddashCarousel() {
   const mapModePause = document.getElementById('mapModePause');
   const mapModePlay = document.getElementById('mapModePlay');
 
-  let autoTour = !axiomMedia.isReduced;
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let autoTour = !!map && !motionPreference.matches && !axiomMedia.isReduced && !document.hidden;
   let cityIndex = 0;
   let driftTimer = null;
   let driftInterval = null;
-  let resumeTimeout = null;
   const tourIntervalMs = 9000;
-  const tourDuration = 2.5;
 
   function modeLabels() {
     const h = uiCopy[activeLocale]?.hero || uiCopy.en?.hero || {};
@@ -6652,36 +6673,24 @@ function initFlooddashCarousel() {
   }
 
   function moveToStop(city) {
-    // Keep the geographic anchor in the uncovered map column, away from the
-    // headline AND away from the console. The offset used to be a fixed
-    // tenth of the map width, which put the anchor at 60% — exactly where
-    // the Decision Systems Console now stands, so the panel covered the
-    // label of the very theatre the tour was on. The clear column is
-    // measured from the grid instead of guessed.
-    const size = map.getSize();
-    const viewport = document.querySelector('.hero-map-space');
-    const bounds = viewport?.getBoundingClientRect();
-    const mapBounds = (container.getBoundingClientRect && container.getBoundingClientRect()) || { left: 0, top: 0, width: size.x, height: size.y };
+    if (!map) return;
+    // The map has its own column; center in the actual map, not the old overlay.
     const phone = window.matchMedia('(max-width: 600px)').matches;
-    const targetY = phone && bounds ? bounds.top - mapBounds.top + bounds.height / 2 : size.y / 2;
-    let offsetX = phone ? 0 : -size.x * 0.1;
-    if (!phone) {
-      const rectOf = (el) => (el && el.getBoundingClientRect && el.getBoundingClientRect()) || null;
-      const copyRect = rectOf(document.querySelector('.hero-copy'));
-      const consoleRect = rectOf(document.getElementById('heroConsole'));
-      const left = copyRect ? copyRect.right - mapBounds.left : 0;
-      const right = consoleRect ? consoleRect.left - mapBounds.left : size.x;
-      if (right > left + 80) offsetX = (left + right) / 2 - size.x / 2;
-    }
-    const offset = L.point(offsetX, size.y / 2 - targetY);
     const zoom = phone && city.zoom <= 5 ? Math.max(3, city.zoom - 1) : city.zoom;
-    const center = map.unproject(map.project([city.lat, city.lng], zoom).add(offset), zoom);
-    map.flyTo(center, zoom, { duration: tourDuration, animate: !axiomMedia.isReduced });
+    movingToStop = true;
+    const location = selectedProject || city;
+    try {
+      map.flyTo([location.lat, location.lng], zoom, {
+        duration: autoTour ? 0.9 : 0.32,
+        animate: !useLiteMotion && !motionPreference.matches,
+      });
+    }
+    finally { movingToStop = false; }
   }
 
   function selectStop(city, project = null) {
     if (!city) return;
-    pauseTour(true);
+    pauseTour();
     selectedProject = project;
     cityIndex = CITIES.findIndex(item => item.key === city.key);
     syncTheatre(city, { shouldScroll: true });
@@ -6689,35 +6698,28 @@ function initFlooddashCarousel() {
   }
 
   function startTour() {
+    const bounds = container.getBoundingClientRect();
+    if (document.hidden || bounds.bottom <= 0 || bounds.top >= window.innerHeight) return;
     if (driftInterval) clearInterval(driftInterval);
     if (driftTimer) { clearTimeout(driftTimer); driftTimer = null; }
     autoTour = true;
     setModeUI(true);
-    if (resumeTimeout) { clearTimeout(resumeTimeout); resumeTimeout = null; }
     driftToNext();
     driftInterval = setInterval(driftToNext, tourIntervalMs);
   }
 
-  function pauseTour(fromUser) {
+  function pauseTour() {
     autoTour = false;
     setModeUI(false);
     if (driftInterval) { clearInterval(driftInterval); driftInterval = null; }
     if (driftTimer) { clearTimeout(driftTimer); driftTimer = null; }
-    map.stop();
-
-    if (fromUser && resumeTimeout) clearTimeout(resumeTimeout);
-    if (fromUser) {
-      resumeTimeout = setTimeout(() => {
-        if (mapModeBtn) mapModeBtn.classList.add('map-mode-btn-pulse');
-        setTimeout(() => { if (mapModeBtn) mapModeBtn.classList.remove('map-mode-btn-pulse'); }, 3000);
-      }, 20000);
-    }
+    map?.stop();
   }
 
-  if (mapModeBtn) {
+  if (mapModeBtn && map) {
     mapModeBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (autoTour) pauseTour(true);
+      if (autoTour) pauseTour();
       else startTour();
     });
   }
@@ -6726,22 +6728,22 @@ function initFlooddashCarousel() {
     button.addEventListener('click', () => {
       const city = CITIES.find((item) => item.key === button.dataset.city);
       selectStop(city);
+      featuredBadge?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
     });
   });
 
-  map.on('dragstart', () => { if (autoTour) pauseTour(true); });
-  map.on('zoomstart', () => {
-    if (autoTour && !map._flyInProgress) pauseTour(true);
-  });
-
-  const origFlyTo = map.flyTo.bind(map);
-  map.flyTo = function(latlng, zoom, options) {
-    map._flyInProgress = true;
-    return origFlyTo(latlng, zoom, options);
-  };
-  map.on('moveend', () => {
-    map._flyInProgress = false;
-  });
+  let movingToStop = false;
+  const holdTour = () => { if (autoTour) pauseTour(); };
+  container.addEventListener('pointerdown', holdTour);
+  container.addEventListener('focusin', holdTour);
+  featuredBadge?.addEventListener('focus', holdTour);
+  map?.on('dragstart', holdTour);
+  map?.on('zoomstart', () => { if (!movingToStop) holdTour(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTour(); });
+  motionPreference.addEventListener?.('change', event => { if (event.matches) pauseTour(); });
+  if (map && typeof IntersectionObserver !== 'undefined') {
+    new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) pauseTour(); }).observe(container);
+  }
 
   if (autoTour) {
     driftTimer = setTimeout(() => {
@@ -6750,28 +6752,15 @@ function initFlooddashCarousel() {
     }, tourIntervalMs);
   }
 
-  if (!useLiteMotion) {
-    let rafId;
-    document.addEventListener('mousemove', (e) => {
-      if (!autoTour) return;
-      if (rafId) cancelAnimationFrame(rafId);
-      rafId = requestAnimationFrame(() => {
-        if (!autoTour || map._flyInProgress) return;
-        const dx = (e.clientX / window.innerWidth - 0.5) * 0.003;
-        const dy = (e.clientY / window.innerHeight - 0.5) * 0.003;
-        const center = map.getCenter();
-        map.panTo([center.lat + dy, center.lng + dx], { animate: false });
-      });
-    });
-  }
-
   window.addEventListener('axiom:localechange', () => {
+    localizeTileStatus();
     setModeUI(autoTour);
     const theatre = THEATRES[activeTheatreKey] || CITIES[0];
     syncTheatre(theatre);
   });
 
   syncTheatre(CITIES[0]);
+  localizeTileStatus();
   setModeUI(autoTour);
   moveToStop(CITIES[0]);
 

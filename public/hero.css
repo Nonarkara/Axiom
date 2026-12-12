@@ -1626,6 +1626,17 @@
   z-index: 5;
   margin: 0;
 }
+#hero .hero-tile-status {
+  position: absolute;
+  top: 12px;
+  right: calc(100% - var(--hero-map-width) + 12px);
+  z-index: 5;
+  margin: 0;
+  padding: 4px 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--t-12);
+}
 #hero .sat-hud {
   grid-area: tools;
   margin: 10px 12px 4px;
@@ -1671,33 +1682,35 @@
 #hero .hero-subtitle { font-size: var(--t-14); line-height: 1.4; color: var(--ink); opacity: 1; }
 #hero .hero-badge { padding: 0; background: none; color: var(--accent); }
 #hero .hero-badge-dot { background: var(--accent); }
-#hero .hero-actions { margin: 0; gap: 6px; }
+#hero .hero-actions { flex-flow: row wrap; align-items: center; margin: 0; gap: 8px; }
 #hero .hero-actions .btn { padding: 6px 8px; font-size: var(--t-12); }
 #hero .hero-node-strip { flex: 0 0 auto; }
-/* Two columns of content-sized pills. Long scopes wrap inside a capped
-   measure so both columns always fit the narrow instrument panel — no pill
-   is ever hidden behind a scroll (307px of the row used to be clipped). */
+#hero .hero-project-link {
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 4px 0;
+  color: var(--accent);
+  font-size: var(--t-body, 16px);
+  overflow-wrap: anywhere;
+}
+/* Pack the choices at their own widths, including in the tablet column. */
 #hero .hero-node-strip-scroller {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, max-content));
-  justify-content: start;
-  justify-items: start;
-  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
-#hero .hero-node { padding: 4px 6px; min-height: 44px; background: transparent; color: var(--ink); border-color: var(--line); }
+#hero .hero-node { padding: 4px 6px; min-height: 44px; max-width: 100%; overflow-wrap: anywhere; background: transparent; color: var(--ink); border-color: var(--line); }
 #hero .hero-node.is-active { background: var(--accent); color: var(--paper); }
 #hero .hero-node-name { font-size: var(--t-12); }
 #hero .hero-node-meta { max-width: 160px; overflow-wrap: anywhere; }
+@media (min-width: 701px) {
+  #hero .hero-node { max-width: calc((100% - 8px) / 2); }
+}
 
-/* A panel too narrow for two pill columns takes one — every theatre stays
-   visible at every width. */
-@media (min-width: 701px) and (max-width: 1199px) {
-  #hero .hero-node-strip-scroller { grid-template-columns: minmax(0, max-content); }
-}
-@media (max-width: 380px) {
-  #hero .hero-node-strip-scroller { grid-template-columns: minmax(0, max-content); }
-}
 #hero .hero-stats { flex: 0 0 auto; align-self: start; gap: 12px; }
 #hero .hero-stat-value { font-size: var(--t-22); color: var(--ink); }
 #hero .hero-stat-label { color: var(--ink); opacity: 1; }
@@ -1742,9 +1755,8 @@
   #hero .hero-stats { gap: 2px; margin-top: -4px; }
   #hero .hero-stat-value { font-size: var(--t-16); }
   #hero .hero-stat-label { font-size: var(--t-7); }
-  #hero .hero-actions { gap: 0; margin-top: 0; }
-  #hero .hero-actions .btn { padding: 2px 4px; font-size: var(--t-9); }
-  #hero .hero-actions .hero-link { font-size: var(--t-10); padding: 0 1px; }
+  #hero .hero-actions .btn { padding: 4px 8px; font-size: var(--t-12); }
+  #hero .hero-actions .hero-link { font-size: var(--t-12); padding: 0 4px; }
   #hero .sat-hud { justify-self: start; margin: 0 12px 0; }
   #hero .sat-hud-row { font-size: var(--t-7); gap: 0 3px; }
   #hero .sat-hud-row:has(.sat-hud-signals),
@@ -1752,3 +1764,10 @@
   #hero .sat-hud-row:first-child { display: flex; }
   #hero .hero-console__panel { max-height: 180px; }
 }
+
+#hero.hero--map-unavailable {
+  grid-template: 'tools' auto 'content' auto 'brief' auto / minmax(0, 1fr);
+  min-height: 0;
+  max-height: none;
+}
+#hero.hero--map-unavailable :is(#heroMap, #heroCanvas, .hero-map-space, #mapMode) { display: none; }
