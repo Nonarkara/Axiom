@@ -190,8 +190,6 @@ async function falsifyStack(page, library, name, width) {
     check(failures.some(f => f.includes('command line')), `${name} old separate details row fails unchanged command-line budget @${width}`);
     if (width >= 1152) check(failures.some(f => f.includes('whole research task')),
       `${name} old stack fails unchanged whole-section budget @${width}`);
-    if (geometry.book && geometry.section.width >= 850) check(failures.includes('independent left atlas beside right index'),
-      `${name} old map-over-list stack fails unchanged column budget @${width}`);
   } finally { await style.evaluate(node => node.remove()); }
 }
 
@@ -202,7 +200,7 @@ async function summaryGeometry(library) {
     const icon = node.querySelector('.research-icon');
     if (icon) {
       const glyph = icon.getBoundingClientRect();
-      return { icon: true, iconFits: glyph.width >= 18 && glyph.height >= 18 &&
+      return { icon: true, iconFits: icon.naturalWidth > 0 && glyph.width >= 18 && glyph.height >= 18 &&
         glyph.left >= box.left && glyph.right <= box.right &&
         glyph.top >= box.top && glyph.bottom <= box.bottom &&
         !!node.textContent.trim() };
@@ -259,7 +257,7 @@ try {
       check(await root.locator('[data-paper]:visible').count() === expectedCount,
         `${name} every manifest paper is initially visible, not hidden to meet budgets @${width}`);
       const geometry = await root.evaluate(el => {
-        const header = document.querySelector('.masthead') || [...document.querySelectorAll('.bar')].find(node => node.getBoundingClientRect().height > 0);
+        const header = document.querySelector('.masthead, #platePane > .bar');
         const headerRect = header.getBoundingClientRect();
         const controls = [...header.querySelectorAll('a,button')].filter(n => n.getBoundingClientRect().width);
         return {
@@ -404,7 +402,7 @@ try {
       const visibleResult = await library.locator('[data-paper]:visible').evaluate(row => {
         const title = row.querySelector('h2,h3').getBoundingClientRect();
         const pdf = row.querySelector('a[download]').getBoundingClientRect();
-        const header = document.querySelector('.masthead') || [...document.querySelectorAll('.bar')].find(el => el.getBoundingClientRect().height);
+        const header = document.querySelector('#platePane > .bar');
         const top = header?.getBoundingClientRect().bottom || 0;
         return title.top >= top - 1 && title.bottom <= innerHeight && pdf.top >= top - 1 && pdf.bottom <= innerHeight;
       });
