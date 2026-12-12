@@ -44,8 +44,9 @@ try {
     await page.goto(new URL('?lang=en', main).href);
     await page.locator('#heroMap .leaflet-tile-loaded').first().waitFor();
     assert.equal(await page.locator('.sys-cell[data-arch]').count(), catalogue.systems.length);
-    assert.equal(await page.locator('#stages .cx-bars > li').count(), 6);
-    assert.equal(await page.locator('#evidenceStages').textContent(), '6');
+    const stageCount = await page.locator('#stages .cx-bars > li').count();
+    assert.ok(stageCount >= 6, 'prior release stage evidence is preserved');
+    assert.equal(Number(await page.locator('#evidenceStages').textContent()), stageCount);
     assert.equal(await page.locator('#evidenceVerified time').textContent(), '2026-11-25');
     const evidenceLink = await page.locator('#evidenceVerified').boundingBox();
     assert.ok(evidenceLink.width >= 44 && evidenceLink.height >= 44);
@@ -59,10 +60,7 @@ try {
       assert.equal(await badge.textContent(), versionLabel(arch));
       assert.equal(await badge.getAttribute('title'), versionTitle(arch));
     }
-    for (const tab of await page.locator('.hero-console__tab').all()) {
-      await tab.click();
-      assert.equal(await tab.getAttribute('aria-selected'), 'true');
-    }
+    assert.equal(await page.locator('#heroConsole:visible, .hero-console__tab:visible').count(), 0);
     for (const link of await page.locator('.cluster-jump a').all()) {
       const hash = await link.getAttribute('href');
       await link.click();
@@ -81,13 +79,15 @@ try {
     }
     for (const base of [main, book]) {
       await page.goto(new URL('#research', base).href);
-      const root = page.locator('[data-research-library][data-map-state="ready"]');
-      await root.waitFor();
+      const root = page.locator('[data-research-library]:visible');
+      await root.locator('[data-research-controls]').waitFor();
       assert.equal(await root.locator('[data-paper]').count(), papers.length);
       if (base === book) {
+        await root.locator('[data-research-map] svg').waitFor({ state: 'visible' });
+        assert.equal(await root.getAttribute('data-map-state'), 'ready');
         assert.equal(await page.evaluate(() => scrollY), 0);
         assert.ok(await page.locator('.plate-shell .bar, .reader .bar, #barKicker').last().isVisible());
-      }
+      } else assert.equal(await root.locator('.research-atlas, [data-research-map]').count(), 0);
       const preview = root.locator('[data-research-preview]').first();
       await preview.click();
       const dialog = root.locator('dialog[open][data-reader-state="ready"]');
@@ -98,7 +98,7 @@ try {
       assert.ok(await preview.evaluate(el => el === document.activeElement));
     }
     assert.deepEqual(errors, []);
-    console.log(`PASS ${width}px: catalogue, locales, console, jumps and both research readers`);
+    console.log(`PASS ${width}px: catalogue, locales, retired console, jumps and both research readers`);
     await page.close();
   }
   for (const base of [main, book]) for (const paper of papers) {

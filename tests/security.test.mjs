@@ -4,7 +4,8 @@ import http from 'node:http';
 import path from 'node:path';
 import os from 'node:os';
 import { randomBytes } from 'node:crypto';
-import { mkdtemp, readFile, rm, symlink } from 'node:fs/promises';
+import { copyFile, mkdtemp, readFile, rm, symlink } from 'node:fs/promises';
+import { DatabaseSync } from 'node:sqlite';
 import { spawn, execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { once } from 'node:events';
@@ -13,8 +14,16 @@ import { renderPagesHeaders } from '../lib/security.mjs';
 const root = new URL('../', import.meta.url);
 const exec = promisify(execFile);
 
-async function startServer(password = '') {
+async function startServer(password = '', snapshot) {
   const directory = await mkdtemp(path.join(os.tmpdir(), 'axiom-security-'));
+  if (snapshot) {
+    try {
+      await copyFile(snapshot, path.join(directory, 'axiom.sqlite'));
+    } catch (error) {
+      await rm(directory, { recursive: true, force: true });
+      throw error;
+    }
+  }
   const child = spawn(process.execPath, ['server.mjs'], {
     cwd: root,
     env: { ...process.env, PORT: '0', AXIOM_DATA_DIR: directory, AXIOM_ADMIN_USER: 'admin', AXIOM_ADMIN_PASSWORD: password },
@@ -47,6 +56,38 @@ async function startServer(password = '') {
     throw error;
   }
 }
+
+test('a SQLite snapshot restores a pipeline record and note through the app', async () => {
+  const password = randomBytes(24).toString('hex');
+  const source = await startServer(password);
+  try {
+    const headers = { Authorization: source.authorization, 'Content-Type': 'application/json' };
+    const route = '/api/admin/pipeline';
+    const created = await request(source, route, {
+      method: 'POST', headers, body: JSON.stringify({ projectName: 'Restore drill', clientName: 'Synthetic' }),
+    });
+    assert.equal(created.status, 201);
+    const record = `${route}/${created.json.item.id}`;
+    const note = await request(source, record + '/notes', {
+      method: 'POST', headers, body: JSON.stringify({ body: 'Snapshot canary' }),
+    });
+    assert.equal(note.status, 201);
+    const snapshot = path.join(source.directory, 'restore.sqlite');
+    const db = new DatabaseSync(path.join(source.directory, 'axiom.sqlite'));
+    try { db.prepare('VACUUM INTO ?').run(snapshot); }
+    finally { db.close(); }
+    const restored = await startServer(password, snapshot);
+    try {
+      assert.equal((await request(restored, record)).status, 401);
+      const result = await request(restored, record, { headers });
+      assert.equal(result.status, 200);
+      assert.equal(result.json.item.projectName, created.json.item.projectName);
+      const notes = await request(restored, record + '/notes', { headers });
+      assert.equal(notes.status, 200);
+      assert.deepEqual(notes.json.items.map(item => item.body), ['Snapshot canary']);
+    } finally { await restored.stop(); }
+  } finally { await source.stop(); }
+});
 
 function request(server, target, { method = 'GET', headers = {}, body } = {}) {
   return new Promise((resolve, reject) => {
