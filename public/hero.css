@@ -1764,7 +1764,7 @@
   #hero .hero-stat-value { font-size: var(--t-16); }
   #hero .hero-stat-label { font-size: var(--t-7); }
   #hero .hero-actions .btn { padding: 4px 8px; font-size: var(--t-12); }
-  #hero .hero-actions .hero-link:not(.hero-project-link) { font-size: var(--t-12); padding: 0 4px; }
+  #hero .hero-actions .hero-link { font-size: var(--t-12); padding: 0 4px; }
   #hero .sat-hud { justify-self: start; margin: 0 12px 0; }
   #hero .sat-hud-row { font-size: var(--t-7); gap: 0 3px; }
   #hero .sat-hud-row:has(.sat-hud-signals),
