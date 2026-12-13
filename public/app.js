@@ -5104,60 +5104,7 @@ const i18nPitch = {
       cta: 'See FloodDash live',
       ctaBriefings: 'Daily Briefings (112K Followers)'
     },
-    heroConsole: {
-      title: 'DECISION SYSTEMS CONSOLE',
-      tabSystems: 'Systems & Problems',
-      tabImpact: 'Project reach',
-      tabTrends: 'Tech DNA & Trends',
-      tabDossier: 'Active Brief',
-      systemsLabel: 'Labelled Live',
-      problemsLabel: 'Domains shown',
-      slideDecksLabel: 'Other statuses',
-      tagFlood: 'DISASTER & FLOOD',
-      floodTitle: 'Rainfall, river levels and flood context',
-      floodDesc: 'FloodDash and NST-01 bring rainfall, water levels and flood context into a shared view.',
-      tagAir: 'AIR QUALITY & SMOKE',
-      airTitle: 'Air-quality readings and smoke context',
-      airDesc: 'AirDash brings air-quality readings and smoke context together. Source times are shown in the system.',
-      tagPorts: 'SEAPORTS & LOGISTICS',
-      portsTitle: 'Port-area traffic and city operations',
-      portsDesc: 'Laem Chabang Operations brings city and port-area information into an operations view.',
-      tagAirspace: 'TRANSIT & MOBILITY',
-      airspaceTitle: 'Bus routes and city mobility',
-      airspaceDesc: 'Phuket Smart Bus connects route and mobility information for a coastal city.',
-      tagCivic: 'MUNICIPAL & CULTURE',
-      civicTitle: 'Municipal operations and cultural context',
-      civicDesc: 'Sikhio Operations and BKKx Culture organise municipal information around local decisions.',
-      tagSecurity: 'SOVEREIGN & INTEL',
-      securityTitle: 'Regional watch from open sources',
-      securityDesc: 'Middle East Monitor and World Console organise open-source regional information.',
-      citizensLabel: 'Mapped systems',
-      provincesLabel: 'Tour stops',
-      countriesLabel: 'Named currencies',
-      socialTitle: 'Public access',
-      socialDesc: 'Open a linked system to inspect its coverage. Geographic reach is not a count of users or people protected.',
-      feedsTitle: 'Source provenance',
-      feedsDesc: 'Sources, update times and data limitations belong to each linked system. This page is not a feed-health monitor.',
-      speedTitle: 'Pilot target',
-      speedDesc: 'The proposed proof is two weeks. Data access, the decision and acceptance criteria are agreed before work starts.',
-      costTitle: 'Delivery scope',
-      costDesc: 'Hosting, data licences, maintenance and handover are agreed per engagement. Public access does not imply zero operating cost.',
-      dna1Title: 'Browser-Native Vector & Canvas Engines',
-      dna1Desc: 'Maps, telemetry views and canvas animation render in the browser. Performance depends on the device, data and connection.',
-      dna2Title: 'Automated Multi-Source Sensor Fusion',
-      dna2Desc: 'Ingesting disjointed C-band radar sweeps, river sensors, IoT air monitors, and satellite passes into unified situational models.',
-      dna3Title: 'Mathematical Provincial Hazard Indexing',
-      dna3Desc: 'Replacing qualitative consultant opinions with quantitative vulnerability formulas: rainfall anomaly, slope saturation, drainage runoff.',
-      dna4Title: 'Local-First Sovereign RAG & Intelligence',
-      dna4Desc: 'Air-gapped and local-first document retrieval engines that analyze municipal datasets and regulations without leaking sovereign data abroad.',
-      footerLabel: 'Reference data',
-      scopePrefix: 'Active scope',
-      socialValue: 'Direct',
-      feedsValue: 'In-system',
-      speedValue: '2 weeks',
-      costValue: 'Agreed',
-    },
-    pitch: {
+        pitch: {
       kicker: 'The problem we solve',
       meta: 'For governors · mayors · agency heads · operators',
       title: 'The flood arrives at 2 a.m. <em>The dashboard arrives next fiscal year.</em>',
@@ -5222,60 +5169,7 @@ const i18nPitch = {
       cta: 'ดู FloodDash สด',
       ctaBriefings: 'สรุปสถานการณ์ประจำวัน (ผู้ติดตาม 112K)'
     },
-    heroConsole: {
-      title: 'คอนโซลระบบข้อมูลเพื่อการตัดสินใจ',
-      tabSystems: 'ระบบและปัญหา',
-      tabImpact: 'ขอบเขตโครงการ',
-      tabTrends: 'เทคโนโลยีและดีเอ็นเอ',
-      tabDossier: 'สรุปสถานการณ์',
-      systemsLabel: 'ระบุสถานะ Live',
-      problemsLabel: 'ด้านที่แสดง',
-      slideDecksLabel: 'สถานะอื่น',
-      tagFlood: 'ภัยพิบัติและน้ำท่วม',
-      floodTitle: 'ฝน ระดับน้ำในแม่น้ำ และบริบทน้ำท่วม',
-      floodDesc: 'FloodDash และ NST-01 รวมฝน ระดับน้ำ และบริบทน้ำท่วมไว้ในภาพเดียวกัน',
-      tagAir: 'คุณภาพอากาศและฝุ่นควัน',
-      airTitle: 'ค่าคุณภาพอากาศและบริบทฝุ่นควัน',
-      airDesc: 'AirDash รวมค่าคุณภาพอากาศและบริบทฝุ่นควัน โดยแสดงเวลาของแหล่งข้อมูลในระบบ',
-      tagPorts: 'ท่าเรือและโลจิสติกส์',
-      portsTitle: 'การจราจรพื้นที่ท่าเรือและปฏิบัติการเมือง',
-      portsDesc: 'Laem Chabang Operations รวมข้อมูลเมืองและพื้นที่ท่าเรือไว้ในมุมมองปฏิบัติการ',
-      tagAirspace: 'ขนส่งและการเดินทาง',
-      airspaceTitle: 'เส้นทางรถโดยสารและการเดินทางในเมือง',
-      airspaceDesc: 'Phuket Smart Bus เชื่อมข้อมูลเส้นทางและการเดินทางของเมืองชายฝั่ง',
-      tagCivic: 'เทศบาลและวัฒนธรรม',
-      civicTitle: 'ปฏิบัติการเทศบาลและบริบทวัฒนธรรม',
-      civicDesc: 'Sikhio Operations และ BKKx Culture จัดข้อมูลเทศบาลให้สัมพันธ์กับการตัดสินใจในพื้นที่',
-      tagSecurity: 'ความมั่นคงและยุทธศาสตร์',
-      securityTitle: 'เฝ้าระวังภูมิภาคจากแหล่งข้อมูลเปิด',
-      securityDesc: 'Middle East Monitor และ World Console จัดข้อมูลภูมิภาคจากแหล่งเปิด',
-      citizensLabel: 'ระบบบนแผนที่',
-      provincesLabel: 'จุดในเส้นทางชม',
-      countriesLabel: 'สกุลเงินที่ระบุ',
-      socialTitle: 'การเข้าถึงสาธารณะ',
-      socialDesc: 'เปิดระบบที่เชื่อมไว้เพื่อตรวจสอบขอบเขตพื้นที่ พื้นที่ครอบคลุมไม่ใช่จำนวนผู้ใช้หรือผู้ที่ได้รับการคุ้มครอง',
-      feedsTitle: 'ที่มาของข้อมูล',
-      feedsDesc: 'แต่ละระบบระบุแหล่งข้อมูล เวลาอัปเดต และข้อจำกัดของตนเอง หน้านี้ไม่ได้ตรวจสุขภาพแหล่งข้อมูล',
-      speedTitle: 'เป้าหมายงานนำร่อง',
-      speedDesc: 'ข้อเสนองานพิสูจน์ใช้เวลาสองสัปดาห์ โดยตกลงสิทธิ์เข้าถึงข้อมูล การตัดสินใจ และเกณฑ์รับมอบก่อนเริ่มงาน',
-      costTitle: 'ขอบเขตการส่งมอบ',
-      costDesc: 'ตกลงโฮสติ้ง ใบอนุญาตข้อมูล การบำรุงรักษา และการส่งมอบเป็นรายโครงการ การเปิดให้เข้าถึงไม่ได้แปลว่าไม่มีต้นทุนดำเนินงาน',
-      dna1Title: 'เอนจินเวกเตอร์และแคนวาสบนเบราว์เซอร์',
-      dna1Desc: 'แผนที่ มุมมองข้อมูลตรวจวัด และภาพเคลื่อนไหวแคนวาสแสดงผลในเบราว์เซอร์ ประสิทธิภาพขึ้นอยู่กับอุปกรณ์ ข้อมูล และการเชื่อมต่อ',
-      dna2Title: 'การผสานเซนเซอร์หลากแหล่งอัตโนมัติ',
-      dna2Desc: 'เชื่อมโยงเรดาร์ C-band เซนเซอร์ระดับน้ำ เซนเซอร์ตรวจวัดอากาศ และดาวเทียมเป็นแบบจำลองเดียว',
-      dna3Title: 'ดัชนีชี้วัดความเสี่ยงเชิงคณิตศาสตร์',
-      dna3Desc: 'แทนที่ความเห็นส่วนบุคคลด้วยสูตรความเปราะบางเชิงปริมาณ: ความผิดปกติของฝน ความอิ่มตัวดิน การระบาย',
-      dna4Title: 'ระบบ RAG อัจฉริยะแบบ Local-First',
-      dna4Desc: 'ระบบค้นคืนเอกสารและกฎหมายเมืองที่ทำงานในเครื่อง ไม่ส่งออกข้อมูลอธิปไตยของชาติไปภายนอก',
-      footerLabel: 'ข้อมูลอ้างอิง',
-      scopePrefix: 'ขอบเขตที่เลือก',
-      socialValue: 'เปิดตรง',
-      feedsValue: 'ในระบบ',
-      speedValue: '2 สัปดาห์',
-      costValue: 'ตามข้อตกลง',
-    },
-    pitch: {
+        pitch: {
       kicker: 'ปัญหาที่ผมแก้',
       meta: 'สำหรับผู้ว่าฯ · นายกเทศมนตรี · หัวหน้าหน่วยงาน · ผู้ดำเนินการ',
       title: 'น้ำมาตอนตีสอง <em>แดชบอร์ดมาปีงบประมาณหน้า</em>',
@@ -5340,60 +5234,7 @@ const i18nPitch = {
       cta: '查看 FloodDash 实时系统',
       ctaBriefings: '每日防汛简报（112K 关注）'
     },
-    heroConsole: {
-      title: '决策系统指挥台',
-      tabSystems: '系统与议题',
-      tabImpact: '项目范围',
-      tabTrends: '技术基因与趋势',
-      tabDossier: '当前简报',
-      systemsLabel: '标记为 Live',
-      problemsLabel: '展示领域',
-      slideDecksLabel: '其他状态',
-      tagFlood: '灾害与防汛',
-      floodTitle: '降雨、河流水位与洪水背景',
-      floodDesc: 'FloodDash 和 NST-01 将降雨、水位与洪水背景放在同一视图中。',
-      tagAir: '空气质量与烟雾',
-      airTitle: '空气质量读数与烟霾背景',
-      airDesc: 'AirDash 汇集空气质量读数与烟霾背景，来源时间在系统内标示。',
-      tagPorts: '港口航运与物流',
-      portsTitle: '港区交通与城市运营',
-      portsDesc: 'Laem Chabang Operations 将城市与港区信息汇入运营视图。',
-      tagAirspace: '交通与出行',
-      airspaceTitle: '公交线路与城市出行',
-      airspaceDesc: 'Phuket Smart Bus 整合沿海城市的线路与出行信息。',
-      tagCivic: '市政与文化',
-      civicTitle: '市政运营与文化背景',
-      civicDesc: 'Sikhio Operations 和 BKKx Culture 围绕地方决策组织市政信息。',
-      tagSecurity: '地缘安全与开源情报',
-      securityTitle: '基于公开来源的区域观察',
-      securityDesc: 'Middle East Monitor 和 World Console 整理来自公开来源的区域信息。',
-      citizensLabel: '地图中的系统',
-      provincesLabel: '巡览站点',
-      countriesLabel: '标示币种',
-      socialTitle: '公开访问',
-      socialDesc: '打开所链接的系统核查其覆盖范围。地域范围不等于用户数或受保护人数。',
-      feedsTitle: '数据来源',
-      feedsDesc: '每个链接系统说明自己的来源、更新时间与数据限制。本页不是数据源健康监控器。',
-      speedTitle: '试点目标',
-      speedDesc: '所提议的验证期为两周。开始前先约定数据访问、决策任务与验收标准。',
-      costTitle: '交付范围',
-      costDesc: '托管、数据许可、维护与移交按项目约定。公开访问并不代表零运营成本。',
-      dna1Title: '浏览器原生矢量与 Canvas 引擎',
-      dna1Desc: '地图、遥测视图与画布动画在浏览器中呈现。性能取决于设备、数据与连接。',
-      dna2Title: '自动化多源传感器融合机制',
-      dna2Desc: '将离散的 C 波段雷达扫描、河道浮标、空气传感器与卫星影像整合成统一态势。',
-      dna3Title: '严密数学化的省域风险指数',
-      dna3Desc: '以量化致灾公式取代顾问主观打分：异常雨量、土壤含水饱和度与排涝径流函数。',
-      dna4Title: '本土化优先的主权级 RAG 检索',
-      dna4Desc: '离线私有化运行的政策与规章智能检索系统，不泄露任何关键国家与市政遥测数据。',
-      footerLabel: '参考信息',
-      scopePrefix: '当前范围',
-      socialValue: '直达',
-      feedsValue: '系统内',
-      speedValue: '2 周',
-      costValue: '按约定',
-    },
-    pitch: {
+        pitch: {
       kicker: '我们解决的问题',
       meta: '面向府尹 · 市长 · 部门负责人 · 运营方',
       title: '洪水凌晨两点到来。<em>仪表盘下个财年才到。</em>',
@@ -5458,60 +5299,7 @@ const i18nPitch = {
       cta: 'FloodDash 실시간 보기',
       ctaBriefings: '일일 홍수 브리핑 (112K 구독)'
     },
-    heroConsole: {
-      title: '의사결정 시스템 콘솔',
-      tabSystems: '시스템 및 이슈',
-      tabImpact: '프로젝트 범위',
-      tabTrends: '기술 DNA 및 트렌드',
-      tabDossier: '활성 브리프',
-      systemsLabel: 'Live로 표시',
-      problemsLabel: '표시된 분야',
-      slideDecksLabel: '다른 상태',
-      tagFlood: '재난 및 홍수 방재',
-      floodTitle: '강우, 하천 수위와 홍수 맥락',
-      floodDesc: 'FloodDash와 NST-01은 강우, 수위와 홍수 맥락을 한 화면에 모읍니다.',
-      tagAir: '대기질 및 산불 연무',
-      airTitle: '대기질 수치와 연기 맥락',
-      airDesc: 'AirDash는 대기질 수치와 연기 맥락을 모읍니다. 출처 시각은 시스템에 표시됩니다.',
-      tagPorts: '항만 및 물류 관제',
-      portsTitle: '항만 지역 교통과 도시 운영',
-      portsDesc: 'Laem Chabang Operations는 도시와 항만 지역 정보를 운영 화면에 모읍니다.',
-      tagAirspace: '대중교통 및 이동',
-      airspaceTitle: '버스 노선과 도시 이동',
-      airspaceDesc: 'Phuket Smart Bus는 해안 도시의 노선과 이동 정보를 연결합니다.',
-      tagCivic: '지자체 및 문화',
-      civicTitle: '지자체 운영과 문화 맥락',
-      civicDesc: 'Sikhio Operations와 BKKx Culture는 지역 의사결정에 맞춰 도시 정보를 정리합니다.',
-      tagSecurity: '주권 안보 및 오픈소스 인텔',
-      securityTitle: '공개 출처 기반 지역 관측',
-      securityDesc: 'Middle East Monitor와 World Console은 공개 출처의 지역 정보를 정리합니다.',
-      citizensLabel: '지도상의 시스템',
-      provincesLabel: '순회 지점',
-      countriesLabel: '표시된 통화',
-      socialTitle: '공개 접근',
-      socialDesc: '연결된 시스템을 열어 범위를 확인하세요. 지리적 범위는 사용자 수나 보호받은 인구 수가 아닙니다.',
-      feedsTitle: '데이터 출처',
-      feedsDesc: '출처, 갱신 시각과 데이터 한계는 각 연결 시스템에 표시됩니다. 이 페이지는 피드 상태를 감시하지 않습니다.',
-      speedTitle: '시범 목표',
-      speedDesc: '제안하는 검증 기간은 2주입니다. 데이터 접근, 의사결정과 인수 기준은 착수 전에 합의합니다.',
-      costTitle: '납품 범위',
-      costDesc: '호스팅, 데이터 라이선스, 유지보수와 인계는 계약별로 합의합니다. 공개 접근이 운영비 0원을 뜻하지는 않습니다.',
-      dna1Title: '브라우저 네이티브 벡터 및 캔버스 엔진',
-      dna1Desc: '지도, 관측 화면과 캔버스 애니메이션은 브라우저에서 그려집니다. 성능은 기기, 데이터와 연결에 따라 달라집니다.',
-      dna2Title: '자동화된 다원 센서 융합 메커니즘',
-      dna2Desc: 'C-밴드 레이더 스위프, 하천 센서, IoT 공기질 감시기와 위성 신호를 단일 모델로 결합.',
-      dna3Title: '엄밀한 수학적 주 단위 위험 지수화',
-      dna3Desc: '컨설턴트의 주관적 의견 대신 강우 편차, 토양 포화도, 배수 유출 공식 기반 정량화.',
-      dna4Title: '로컬 우선 주권형 RAG 인텔리전스',
-      dna4Desc: '국가 주권 데이터를 해외로 유출하지 않고 내부에서 규정과 지자체 문서를 분석하는 검색 엔진.',
-      footerLabel: '참고 정보',
-      scopePrefix: '선택 범위',
-      socialValue: '직접',
-      feedsValue: '시스템 내',
-      speedValue: '2주',
-      costValue: '합의',
-    },
-    pitch: {
+        pitch: {
       kicker: '우리가 푸는 문제',
       meta: '주지사 · 시장 · 기관장 · 운영자를 위해',
       title: '홍수는 새벽 2시에 옵니다. <em>대시보드는 다음 회계연도에 옵니다.</em>',
@@ -5576,60 +5364,7 @@ const i18nPitch = {
       cta: 'FloodDash ライブを見る',
       ctaBriefings: '日次洪水ブリーフィング（登録11.2万）'
     },
-    heroConsole: {
-      title: '意思決定システム統合司令台',
-      tabSystems: 'システムと課題',
-      tabImpact: 'プロジェクト範囲',
-      tabTrends: '技術DNAと動向',
-      tabDossier: '現在ブリーフ',
-      systemsLabel: 'Live 表示',
-      problemsLabel: '掲載分野',
-      slideDecksLabel: 'その他の状態',
-      tagFlood: '防災・洪水監視',
-      floodTitle: '降雨、河川水位と洪水の状況',
-      floodDesc: 'FloodDash と NST-01 は、降雨、水位、洪水の状況を同じ画面にまとめます。',
-      tagAir: '大気質と煙霧',
-      airTitle: '大気質の測定値と煙霧の状況',
-      airDesc: 'AirDash は大気質の測定値と煙霧の状況をまとめます。出典の時刻はシステム内に表示します。',
-      tagPorts: '港湾と物流',
-      portsTitle: '港湾地域の交通と都市運用',
-      portsDesc: 'Laem Chabang Operations は都市と港湾地域の情報を運用画面にまとめます。',
-      tagAirspace: '公共交通と移動',
-      airspaceTitle: 'バス路線と都市の移動',
-      airspaceDesc: 'Phuket Smart Bus は沿岸都市の路線と移動情報をつなぎます。',
-      tagCivic: '自治体と文化',
-      civicTitle: '自治体運用と文化の背景',
-      civicDesc: 'Sikhio Operations と BKKx Culture は、地域の判断に沿って自治体情報を整理します。',
-      tagSecurity: '主権安全保障とOSINT',
-      securityTitle: '公開情報による地域観測',
-      securityDesc: 'Middle East Monitor と World Console は、公開情報から地域の状況を整理します。',
-      citizensLabel: '地図上のシステム',
-      provincesLabel: '巡回地点',
-      countriesLabel: '表示通貨',
-      socialTitle: '公開アクセス',
-      socialDesc: 'リンク先を開いて対象範囲を確認できます。地理的な広がりは、利用者数や保護された人数ではありません。',
-      feedsTitle: 'データの出典',
-      feedsDesc: '出典、更新時刻、データの制約は各システムに表示します。このページはフィードの稼働監視ではありません。',
-      speedTitle: '試行の目標',
-      speedDesc: '提案する検証期間は2週間です。データへのアクセス、判断課題、受入基準は着手前に合意します。',
-      costTitle: '納品範囲',
-      costDesc: 'ホスティング、データ利用許諾、保守、引継ぎは案件ごとに合意します。公開アクセスは運用費ゼロを意味しません。',
-      dna1Title: 'ブラウザネイティブのベクター＆Canvasエンジン',
-      dna1Desc: '地図、観測画面、キャンバスのアニメーションはブラウザーで描画します。性能は端末、データ、接続に依存します。',
-      dna2Title: '自律的多源センサーフュージョン機構',
-      dna2Desc: 'Cバンドレーダースキャン、河川ブイ、IoT大気監視機、衛星画像を統一モデルに統合。',
-      dna3Title: '厳密な数学的地域リスクインデックス',
-      dna3Desc: 'コンサルの主観的見解を排し、降雨偏差・土壌水分飽和度・排水流出の定量的公式で算出。',
-      dna4Title: 'ローカルファーストの主権型RAGインテリジェンス',
-      dna4Desc: '国家機密や市政データを海外に漏洩させることなく、内部で法規や都市文書を解析する検索基盤。',
-      footerLabel: '参考情報',
-      scopePrefix: '選択範囲',
-      socialValue: '直接',
-      feedsValue: 'システム内',
-      speedValue: '2週間',
-      costValue: '合意',
-    },
-    pitch: {
+        pitch: {
       kicker: '私たちが解く問題',
       meta: '知事 · 市長 · 機関の長 · 事業者のために',
       title: '洪水は午前2時に来る。<em>ダッシュボードは来年度に来る。</em>',
@@ -5694,60 +5429,7 @@ const i18nPitch = {
       cta: 'Xem FloodDash trực tiếp',
       ctaBriefings: 'Điểm tin lũ hàng ngày (112K người theo dõi)'
     },
-    heroConsole: {
-      title: 'BÀN ĐIỀU KHIỂN HỆ THỐNG RA QUYẾT ĐỊNH',
-      tabSystems: 'Hệ thống & Vấn đề',
-      tabImpact: 'Phạm vi dự án',
-      tabTrends: 'DNA công nghệ',
-      tabDossier: 'Hồ sơ đang mở',
-      systemsLabel: 'Gắn nhãn Live',
-      problemsLabel: 'Lĩnh vực hiển thị',
-      slideDecksLabel: 'Trạng thái khác',
-      tagFlood: 'THIÊN TAI & LŨ LỤT',
-      floodTitle: 'Lượng mưa, mực nước sông và bối cảnh lũ',
-      floodDesc: 'FloodDash và NST-01 đưa lượng mưa, mực nước và bối cảnh ngập lụt vào cùng một góc nhìn.',
-      tagAir: 'CHẤT LƯỢNG KHÔNG KHÍ',
-      airTitle: 'Số đo chất lượng không khí và bối cảnh khói bụi',
-      airDesc: 'AirDash tập hợp số đo chất lượng không khí và bối cảnh khói bụi. Thời điểm nguồn được ghi trong hệ thống.',
-      tagPorts: 'CẢNG BIỂN & HẬU CẦN',
-      portsTitle: 'Giao thông khu cảng và vận hành đô thị',
-      portsDesc: 'Laem Chabang Operations tập hợp thông tin đô thị và khu vực cảng trong một góc nhìn vận hành.',
-      tagAirspace: 'GIAO THÔNG & ĐI LẠI',
-      airspaceTitle: 'Tuyến xe buýt và đi lại trong đô thị',
-      airspaceDesc: 'Phuket Smart Bus kết nối thông tin tuyến và đi lại của một thành phố ven biển.',
-      tagCivic: 'ĐÔ THỊ & VĂN HÓA',
-      civicTitle: 'Vận hành đô thị và bối cảnh văn hóa',
-      civicDesc: 'Sikhio Operations và BKKx Culture tổ chức thông tin đô thị theo quyết định tại địa phương.',
-      tagSecurity: 'AN NINH CHỦ QUYỀN & TÌNH BÁO',
-      securityTitle: 'Theo dõi khu vực từ nguồn mở',
-      securityDesc: 'Middle East Monitor và World Console tổ chức thông tin khu vực từ nguồn mở.',
-      citizensLabel: 'Hệ thống trên bản đồ',
-      provincesLabel: 'Điểm trong hành trình',
-      countriesLabel: 'Tiền tệ được ghi',
-      socialTitle: 'Truy cập công khai',
-      socialDesc: 'Mở hệ thống được liên kết để kiểm tra phạm vi. Phạm vi địa lý không phải số người dùng hay người được bảo vệ.',
-      feedsTitle: 'Nguồn gốc dữ liệu',
-      feedsDesc: 'Mỗi hệ thống ghi nguồn, thời điểm cập nhật và giới hạn dữ liệu riêng. Trang này không giám sát tình trạng nguồn.',
-      speedTitle: 'Mục tiêu thử nghiệm',
-      speedDesc: 'Đề xuất là hai tuần để kiểm chứng. Quyền truy cập dữ liệu, quyết định và tiêu chí nghiệm thu được thống nhất trước khi bắt đầu.',
-      costTitle: 'Phạm vi bàn giao',
-      costDesc: 'Lưu trữ, giấy phép dữ liệu, bảo trì và bàn giao được thống nhất theo từng dự án. Truy cập công khai không có nghĩa là chi phí vận hành bằng không.',
-      dna1Title: 'Động cơ đồ họa Canvas & Vector trên trình duyệt',
-      dna1Desc: 'Bản đồ, góc nhìn quan trắc và hoạt ảnh canvas được vẽ trong trình duyệt. Hiệu năng tùy thuộc thiết bị, dữ liệu và kết nối.',
-      dna2Title: 'Cơ chế hợp nhất cảm biến đa nguồn tự động',
-      dna2Desc: 'Kết hợp các lượt quét radar băng C, trạm đo thủy văn, máy đo IoT và ảnh vệ tinh thành mô hình thống nhất.',
-      dna3Title: 'Chỉ số hóa rủi ro cấp tỉnh bằng toán học',
-      dna3Desc: 'Thay thế ý kiến chủ quan bằng công thức định lượng: lượng mưa bất thường, độ bão hòa đất, dòng chảy thoát nước.',
-      dna4Title: 'Trí tuệ RAG bảo vệ chủ quyền dữ liệu',
-      dna4Desc: 'Công cụ tra cứu tài liệu và quy chuẩn chạy biệt lập tại chỗ, không xuất dữ liệu nhạy cảm ra nước ngoài.',
-      footerLabel: 'Dữ liệu tham khảo',
-      scopePrefix: 'Phạm vi đang chọn',
-      socialValue: 'Trực tiếp',
-      feedsValue: 'Trong hệ thống',
-      speedValue: '2 tuần',
-      costValue: 'Thỏa thuận',
-    },
-    pitch: {
+        pitch: {
       kicker: 'Vấn đề chúng tôi giải quyết',
       meta: 'Dành cho tỉnh trưởng · thị trưởng · lãnh đạo cơ quan · đơn vị vận hành',
       title: 'Lũ đến lúc 2 giờ sáng. <em>Dashboard đến vào năm tài khóa sau.</em>',
@@ -5812,64 +5494,7 @@ const i18nPitch = {
       cta: 'FloodDash.live()',
       ctaBriefings: 'dailyBriefings.view({ followers: "112k" })'
     },
-    heroConsole: {
-      title: 'DECISION_SYSTEMS_CONSOLE',
-      // The four view names have to fit inside a quarter of the console on a
-      // phone. The long ones did not: "systems.domains()" is wider than the
-      // column it sat in, and the column clipped it — the reader saw
-      // "04 ACTIVE.DOSSIE" and a fourth view they could not name.
-      tabSystems: 'systems()',
-      tabImpact: 'project.scope',
-      tabTrends: 'tech.dna()',
-      tabDossier: 'dossier()',
-      systemsLabel: 'status === Live',
-      problemsLabel: 'shownDomains.length',
-      slideDecksLabel: 'status !== Live',
-      tagFlood: 'DISASTER_FLOOD',
-      floodTitle: 'rainfall + riverLevels + floodContext',
-      floodDesc: 'FloodDash + NST01: rainfall + waterLevels + floodContext.',
-      tagAir: 'AIR_QUALITY_SMOKE',
-      airTitle: 'airReadings + smokeContext',
-      airDesc: 'AirDash: airReadings + smokeContext; timestamps.atSource.',
-      tagPorts: 'SEAPORTS_LOGISTICS',
-      portsTitle: 'portAreaTraffic + cityOperations',
-      portsDesc: 'LaemChabangOperations: city + portArea -> operationsView.',
-      tagAirspace: 'TRANSIT_MOBILITY',
-      airspaceTitle: 'busRoutes + cityMobility',
-      airspaceDesc: 'PhuketSmartBus: routes + mobility -> coastalCity.',
-      tagCivic: 'MUNICIPAL_CULTURE',
-      civicTitle: 'municipalOperations + culturalContext',
-      civicDesc: 'SikhioOperations + BKKxCulture: municipalData -> localDecisions.',
-      tagSecurity: 'SOVEREIGN_INTEL',
-      securityTitle: 'openSources -> regionalWatch',
-      securityDesc: 'MiddleEastMonitor + WorldConsole: openSources -> regionalContext.',
-      citizensLabel: 'mappedSystems.length',
-      provincesLabel: 'tourStops.length',
-      countriesLabel: 'namedCurrencies.size',
-      socialTitle: 'public.access',
-      socialDesc: 'linkedSystem.inspect(coverage); coverage !== users && coverage !== peopleProtected;',
-      feedsTitle: 'source.provenance',
-      feedsDesc: 'linkedSystem.sources + timestamps + limitations; thisPage !== feedHealthMonitor;',
-      speedTitle: 'pilot.target',
-      speedDesc: 'target = twoWeeks; agree(dataAccess, decision, acceptanceCriteria).before(start);',
-      costTitle: 'delivery.scope',
-      costDesc: 'agree(hosting, dataLicences, maintenance, handover).perEngagement; public !== zeroCost;',
-      dna1Title: 'browserNative.vectorEngines',
-      dna1Desc: 'browser.render(map, telemetry, canvas); performance.dependsOn(device, data, connection);',
-      dna2Title: 'automatedMultiSource.sensorFusion',
-      dna2Desc: 'fuse({ cbandRadar, telemetry, airSensors, satellite })',
-      dna3Title: 'mathematical.provincialScoring',
-      dna3Desc: 'vulnerabilityIndex = f(rainAnomaly, soilSaturation, drainage)',
-      dna4Title: 'localFirst.sovereignRAG',
-      dna4Desc: 'airGappedDocumentRetrieval // sovereignData.exported: false',
-      footerLabel: '// referenceData',
-      scopePrefix: 'activeScope',
-      socialValue: 'direct',
-      feedsValue: 'inSystem',
-      speedValue: '2 weeks',
-      costValue: 'agreed',
-    },
-    pitch: {
+        pitch: {
       kicker: 'problem.solve()',
       meta: '// for: governor | mayor | agencyHead | operator',
       title: 'flood.arrivesAt("02:00") <em>// dashboard.arrivesAt("nextFiscalYear")</em>',
@@ -5990,20 +5615,13 @@ const DOC_TITLES = {
 };
 
 function renderCatalogueCounts() {
-  const catalog = document.querySelectorAll('.sys-cell__link').length;
-  const live = document.querySelectorAll('.sys-cell[data-arch] [data-i18n="sysStatus.live"]').length;
-  const footprint = window.AXIOM_FOOTPRINT;
+  // Only figures the page actually shows are derived here: the hero stats
+  // and the footer line. (The retired console's domains/mapped/stops
+  // figures had no visible surface once it was removed.)
   const counts = {
-    catalog,
-    live,
-    domains: document.querySelectorAll('#panelSystems .hero-console__item').length,
-    'other-statuses': catalog - live,
+    catalog: document.querySelectorAll('.sys-cell__link').length,
+    live: document.querySelectorAll('.sys-cell[data-arch] [data-i18n="sysStatus.live"]').length,
   };
-  if (footprint && footprint.projects && footprint.stops) {
-    counts['mapped-systems'] = new Set(footprint.projects.map(project => project.key)).size;
-    counts['tour-stops'] = footprint.stops.length;
-    counts.currencies = new Set(footprint.stops.flatMap(stop => String(stop.currency).split(' · ')).filter(currency => /^[A-Z]{3}$/.test(currency))).size;
-  }
   for (const [key, count] of Object.entries(counts)) {
     for (const el of document.querySelectorAll(`[data-count="${key}"]`)) {
       el.textContent = String(count);
@@ -6376,36 +5994,6 @@ function initFlooddashCarousel() {
   arm();
 }
 
-// ── Hero featured carousel — rotates background screenshots ────────────────
-(function initHeroFeatured() {
-  const bg = document.getElementById('heroFeaturedBg');
-  if (!bg) return;
-  const slides = Array.from(bg.querySelectorAll('[data-featured-slide]'));
-  const dots = Array.from(document.querySelectorAll('[data-featured-dot]'));
-  if (slides.length < 2) return;
-  const isReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const INTERVAL = isReduced ? 12000 : 6000;
-  let idx = 0;
-  let timer = null;
-  function show(n) {
-    idx = (n + slides.length) % slides.length;
-    slides.forEach((s, i) => s.classList.toggle('is-active', i === idx));
-    dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
-  }
-  function tick() { show(idx + 1); }
-  function arm() {
-    if (timer) clearInterval(timer);
-    if (isReduced) return;
-    timer = setInterval(tick, INTERVAL);
-  }
-  // Pause when tab hidden so the cycle doesn't burn cycles
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) { if (timer) clearInterval(timer); }
-    else arm();
-  });
-  arm();
-})();
-
 (function initSatelliteHero() {
   const container = document.getElementById('heroMap');
   const footprint = window.AXIOM_FOOTPRINT;
@@ -6539,7 +6127,24 @@ function initFlooddashCarousel() {
     (footprint.coverage[theatre.key] || []).forEach(bounds => {
       L.rectangle(bounds, { color: '#e2b540', weight: 1, dashArray: '5 5', fill: false, interactive: false }).addTo(coverageLayer);
     });
+    syncMarkerTabOrder();
   }
+
+  // Pins outside the current bounds are translated off-screen but kept
+  // tabbable by Leaflet, so a keyboard reader tabs through invisible stops.
+  // Only pins the map actually shows stay in the tab order; the moveend
+  // handler re-syncs after every tour flight and pan.
+  function syncMarkerTabOrder() {
+    if (!map || typeof map.getBounds !== 'function') return;
+    const bounds = map.getBounds();
+    projectMarkers.forEach(marker => {
+      const element = marker.getElement();
+      if (element && typeof marker.getLatLng === 'function') {
+        element.tabIndex = bounds.contains(marker.getLatLng()) ? 0 : -1;
+      }
+    });
+  }
+  if (map) map.on('moveend zoomend', syncMarkerTabOrder);
 
   const heroCityLabel = document.getElementById('heroCityLabel');
   const heroNodeButtons = Array.from(document.querySelectorAll('.hero-node'));
@@ -6547,9 +6152,7 @@ function initFlooddashCarousel() {
   const satSignals = document.getElementById('satSignals');
   const satWatching = document.getElementById('satWatching');
   const featuredBadge = document.getElementById('heroFeaturedBadge');
-  const featuredEvent = document.getElementById('heroFeaturedEvent');
   const featuredName = document.getElementById('heroFeaturedName');
-  const featuredLede = document.getElementById('heroFeaturedLede');
   let activeTheatreKey = CITIES[0].key;
   let selectedProject = null;
 
@@ -6560,9 +6163,7 @@ function initFlooddashCarousel() {
     const tCopy = theatreCopy(theatre.key);
     const name = tCopy.name || theatre.key;
     const meta = tCopy.meta || theatre.signals.map((s) => s.type.toLowerCase()).join(' · ');
-    const sitrep = selectedProject ? `${name} · ${meta}. ${selectedProject.system}.` : tCopy.sitrep || '';
     const featuredNameText = selectedProject?.system || theatre.featured.name;
-    const eventId = tCopy.event || `EVENT_ID: ${theatre.eventId}`;
     const signals = selectedProject ? [selectedProject] : theatre.signals;
     const signalTypes = signals.map((s) => signalLabel(s.type)).join(' · ');
     const watchingLabel = theatreCopy('_hud')?.watching
@@ -6575,23 +6176,8 @@ function initFlooddashCarousel() {
     if (satSignals) satSignals.textContent = meta;
     if (satWatching) satWatching.textContent = `${watchingLabel} · ${signals.length}`;
 
-    // Sync the canvas-rendered pretext text (city + signal types) so the
-    // overlay shares the data lines' coordinate system instead of sitting
-    // on a separate DOM chip.
-    if (window.__axiomCanvasText) {
-      window.__axiomCanvasText.city = String(name).toUpperCase();
-      window.__axiomCanvasText.signals = signalTypes;
-    }
-
     if (featuredBadge) featuredBadge.href = selectedProject?.href || theatre.featured.href;
-    if (featuredEvent) featuredEvent.textContent = eventId;
     if (featuredName) featuredName.textContent = featuredNameText;
-    if (featuredLede) featuredLede.textContent = sitrep;
-    const consoleFootScope = document.getElementById('consoleFootScope');
-    if (consoleFootScope) {
-      const prefix = uiCopy[activeLocale]?.heroConsole?.scopePrefix || uiCopy.en?.heroConsole?.scopePrefix || 'Active scope';
-      consoleFootScope.textContent = `${prefix.toUpperCase()}: ${String(name).toUpperCase()}`;
-    }
     const projectSelect = document.getElementById('heroProjectSelect');
     if (projectSelect) {
       projectSelect.value = theatre.key;
@@ -6686,11 +6272,6 @@ function initFlooddashCarousel() {
     if (mapModePlay) mapModePlay.style.display = touring ? 'none' : 'block';
     const heroEl = document.getElementById('hero');
     if (heroEl) heroEl.classList.toggle('is-touring', touring);
-    // Sync the canvas-rendered mode label (pretext overlay) so the
-    // text is on the same coordinate system as the data lines.
-    if (window.__axiomCanvasText) {
-      window.__axiomCanvasText.mode = touring ? labels.tour : labels.hold;
-    }
   }
 
   function driftToNext() {
@@ -6794,20 +6375,6 @@ function initFlooddashCarousel() {
   setModeUI(autoTour);
   moveToStop(CITIES[0]);
 
-  const consoleTabs = Array.from(document.querySelectorAll('.hero-console__tab'));
-  consoleTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const targetId = tab.getAttribute('aria-controls');
-      consoleTabs.forEach(t => {
-        const isCurrent = t === tab;
-        t.classList.toggle('is-active', isCurrent);
-        t.setAttribute('aria-selected', String(isCurrent));
-      });
-      document.querySelectorAll('.hero-console__panel').forEach(panel => {
-        panel.hidden = panel.id !== targetId;
-      });
-    });
-  });
 })();
 (function initDataLines() {
   const canvas = document.getElementById('heroCanvas');
@@ -6866,93 +6433,6 @@ function initFlooddashCarousel() {
     signalCount = (e.detail && e.detail.signals && e.detail.signals.length) || 4;
     rebuildNodes();
   });
-
-  // ── Pretext-style canvas text ───────────────────────────────
-  // Pure-canvas text overlay for the city name + signal types.
-  // Cached measureText (pretext's core trick) keeps it cheap at 60fps.
-  // Synced from syncTheatre() and setModeUI() above.
-  const canvasText = {
-    city: document.getElementById('satTheatre')?.textContent || 'THAILAND',
-    signals: document.getElementById('satSignals')?.textContent || '',
-    mode: document.getElementById('mapModeLabel')?.textContent || 'AUTO TOUR',
-  };
-  const _measureCache = new Map();
-  function measure(str, font) {
-    const key = font + '\u0001' + str;
-    if (_measureCache.has(key)) return _measureCache.get(key);
-    ctx.font = font;
-    const w = ctx.measureText(str).width;
-    _measureCache.set(key, w);
-    return w;
-  }
-  // Position: top-right corner, mirrors the legacy .hero-city-label coordinates
-  // so the canvas text replaces the DOM chip without layout drift.
-  const FONT_CITY = '600 11px "IBM Plex Mono", ui-monospace, "JetBrains Mono", monospace';
-  const FONT_META = '700 9.5px "IBM Plex Mono", ui-monospace, "JetBrains Mono", monospace';
-  const FONT_MODE = '700 10px "IBM Plex Mono", ui-monospace, "JetBrains Mono", monospace';
-  const hud = document.getElementById('satHud');
-  let labelTop = 114;
-  let labelRight = 40;
-  function positionCanvasLabels() {
-    if (!hud) return;
-    const bounds = canvas.parentElement.getBoundingClientRect();
-    const hudBounds = hud.getBoundingClientRect();
-    labelTop = hudBounds.bottom - bounds.top + 16;
-    labelRight = bounds.right - hudBounds.right;
-  }
-  new ResizeObserver(positionCanvasLabels).observe(canvas.parentElement);
-  positionCanvasLabels();
-
-  function drawCanvasText() {
-    const cw = canvas.offsetWidth;
-    const ch = canvas.offsetHeight;
-    if (!cw || !ch) return;
-    // When the rich decision console is active, the DOM HUD and console
-    // render the theatre metadata with zero clutter; skip canvas text overlay.
-    if (document.getElementById('heroConsole')) return;
-    // On mobile, the Leaflet map covers the canvas — skip the canvas
-    // tick overlay (the DOM HUD pill is visible on top of the map).
-    if (useLiteCanvas) return;
-    // Keep the canvas label below the live HUD's current bounds.
-    const top = labelTop;
-    const right = labelRight;
-    const isMobile = cw < 600;
-    const cityFont = isMobile ? '600 10px "IBM Plex Mono", ui-monospace, "JetBrains Mono", monospace' : FONT_CITY;
-
-    // City name (right-aligned, paper color, sub-pixel)
-    ctx.font = cityFont;
-    ctx.textAlign = 'right';
-    ctx.textBaseline = 'top';
-    ctx.fillStyle = 'rgba(250, 249, 247, 0.95)';
-    ctx.fillText(canvasText.city, cw - right, top);
-
-    // Signal types (right-aligned, smaller, accent underline)
-    const sigW = measure(canvasText.signals, FONT_META);
-    const sigTop = top + (isMobile ? 16 : 18);
-    ctx.font = FONT_META;
-    ctx.fillStyle = `rgba(${OCHER}, 0.85)`;
-    ctx.fillText(canvasText.signals, cw - right, sigTop);
-
-    // Hairline tick under signals to tie to grid — visual "data" mark
-    ctx.strokeStyle = `rgba(${OCHER}, 0.4)`;
-    ctx.lineWidth = 0.5;
-    ctx.beginPath();
-    ctx.moveTo(cw - right - sigW, sigTop + 12);
-    ctx.lineTo(cw - right, sigTop + 12);
-    ctx.stroke();
-
-    // Mode indicator (right-aligned, below the tick, smaller)
-    const modeTop = sigTop + 18;
-    ctx.font = FONT_MODE;
-    const touring = canvasText.mode === 'AUTO TOUR';
-    ctx.fillStyle = touring ? `rgba(${OCHER}, 0.9)` : 'rgba(250, 249, 247, 0.95)';
-    ctx.fillText(canvasText.mode, cw - right, modeTop);
-  }
-  // Make canvasText mutable from outside this IIFE so the existing
-  // syncTheatre() / setModeUI() handlers can update the rendered text
-  // without redrawing the DOM chip.
-  window.__axiomCanvasText = canvasText;
-  window.__axiomClearMeasureCache = () => _measureCache.clear();
 
   function drawGrid() {
     const cw = canvas.offsetWidth;
@@ -7029,10 +6509,6 @@ function initFlooddashCarousel() {
       }
     }
 
-    // Canvas-rendered pretext text (city + signals + mode).
-    // This shares the canvas coordinate system with the data lines and
-    // signal nodes above — so the text "is" the data, not chrome on top.
-    drawCanvasText();
   }
 
   document.addEventListener('visibilitychange', () => {

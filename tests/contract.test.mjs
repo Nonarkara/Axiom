@@ -46,7 +46,7 @@ test('every feature the contract names is still in the page', () => {
 });
 
 test('the classes that carry the aesthetic are still in the page', () => {
-  for (const cls of ['sys-cell', 'cx-bar', 'sat-hud', 'hero-console', 't-label']) {
+  for (const cls of ['sys-cell', 'cx-bar', 'sat-hud', 'hero-node', 't-label']) {
     assert.ok(html.includes(cls), `the "${cls}" pattern is missing from public/index.html`);
   }
 });

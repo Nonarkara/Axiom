@@ -28,8 +28,7 @@ const measure = () => {
     hero: box('#hero'), why: box('#why'), field: box('#groundTruth'), contact: box('#contact'), footer: box('.foot'),
     map: box('#heroMap'), mapWindow: box('.hero-map-space'),
     chrome: box('.masthead'), title: box('.hero-title'), actions: box('.hero-actions'),
-    console: box('.hero-console'), nodes: rows('.hero-node'),
-    consoleName: box('.hero-console__title-wrap'),
+    nodes: rows('.hero-node'),
     fieldVideo: box('.field-band__video-wrap'), fieldActions: box('.field-band__actions'),
     fieldLead: box('.field-band__line'), firstPoint: box('.field-band__point'),
     proofs: rows('#why .grid--4 > .cell'), faq: rows('#why .numbered'),
@@ -44,7 +43,7 @@ const measure = () => {
     })(),
     copy: text('#why [data-i18n], #groundTruth [data-i18n], #contact [data-i18n]'),
     font: getComputedStyle(document.querySelector('#why .t-body-2')).fontSize,
-    targets: [...document.querySelectorAll('.hero-actions .btn, .hero-node, .hero-console__tab, #mapModeBtn, #why .btn, #groundTruth .btn, .field-band__play-btn, #contact .btn')].filter(e => e.getBoundingClientRect().width).map(e => ({ text: e.textContent.trim(), height: e.getBoundingClientRect().height })),
+    targets: [...document.querySelectorAll('.hero-actions .btn, .hero-node, #mapModeBtn, #why .btn, #groundTruth .btn, .field-band__play-btn, #contact .btn')].filter(e => e.getBoundingClientRect().width).map(e => ({ text: e.textContent.trim(), height: e.getBoundingClientRect().height })),
     overflow: document.documentElement.scrollWidth - innerWidth
   };
 };
@@ -54,10 +53,14 @@ try {
     const context = await browser.newContext({ viewport: { width, height: width === 390 ? 844 : 900 } });
     if (mode === 'falsify') {
       assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname), 'falsification is local only');
-      for (const file of ['index.html', 'rams.css', 'hero.css']) {
-        const body = execFileSync('git', ['show', budgets.beforeCommit + ':public/' + file], { encoding: 'utf8', maxBuffer: 2000000 });
+      // Serve a coherent old page: old HTML with new scripts never loads its
+      // tiles (the map init moved), so the falsifier timed out instead of
+      // failing on height. Every stylesheet and script the old page names
+      // comes from the old commit.
+      for (const file of ['index.html', 'rams.css', 'hero.css', 'editorial.css', 'circuit.css', 'app.js', 'i18n-regional.js', 'footprint.js']) {
+        const body = execFileSync('git', ['show', budgets.beforeCommit + ':public/' + file], { encoding: 'utf8', maxBuffer: 4000000 });
         await context.route(url => url.origin === new URL(base).origin && url.pathname === (file === 'index.html' ? '/' : '/' + file),
-          route => route.fulfill({ body, contentType: file.endsWith('.css') ? 'text/css' : 'text/html' }));
+          route => route.fulfill({ body, contentType: file.endsWith('.css') ? 'text/css' : file.endsWith('.html') ? 'text/html' : 'text/javascript' }));
       }
     }
     const page = await context.newPage();
@@ -113,9 +116,11 @@ try {
       }
       if (m.actions.bottom > (width === 390 ? 844 : 900)) violations.push('primary actions below first screen');
       if (m.fieldActions.bottom - m.field.top + m.chrome.height > (width === 390 ? 844 : 900)) violations.push('video and its next action are separated beyond the first field screen');
-      if (m.fieldActions.top - m.fieldVideo.bottom > 100) violations.push('video action too far from its evidence');
+      // Side-by-side only: at phone widths the actions close the points below
+      // the video in reading order, so their distance is the points' length.
+      if (width >= 760 && m.fieldActions.top - m.fieldVideo.bottom > 100) violations.push('video action too far from its evidence');
       if (m.firstPoint.top - m.fieldLead.bottom > 24) violations.push('field lead-in separated from its points');
-      if (m.consoleName.width <= 1 || m.consoleName.height <= 1) violations.push('console name hidden');
+      if (m.nodes.length < 4) violations.push('theatre choices missing');
       if (width === 390 && m.mapWindow.height < 180) violations.push('operating map window shrank');
       if (m.map.height < b.minMapHeight) violations.push('map too small');
       // Baseline earned content (from beforeCommit): 75 systems, 20 pins, canvas painted, 64 copy, 8 FAQ.
@@ -128,13 +133,17 @@ try {
       m.violations = violations;
       if (violations.length) failures.push({ width, locale, violations });
     }
-    // Every view and native fold remains reachable; no new collapsed content.
-    for (const id of ['tabBtnSystems', 'tabBtnImpact', 'tabBtnTrends', 'tabBtnDossier']) {
-      const tab = page.locator('#' + id);
-      await tab.click();
-      assert.equal(await page.locator('.hero-console__panel:not([hidden])').count(), 1);
-      assert.equal(await tab.getAttribute('aria-selected'), 'true');
-      assert.equal(await page.locator('#' + await tab.getAttribute('aria-controls')).getAttribute('hidden'), null);
+    // The hero console is retired: it must stay invisible if its markup is
+    // still served, and every visible theatre choice must select its scope.
+    // (Falsify serves the pre-retirement page, where the console was live.)
+    if (mode !== 'falsify') {
+      assert.equal(await page.locator('#heroConsole:visible, .hero-console__tab:visible').count(), 0, 'retired console stays hidden');
+      for (const node of await page.locator('.hero-node').all()) {
+        await node.click();
+        assert.equal(await node.getAttribute('aria-pressed'), 'true', 'theatre choice selects');
+        assert.equal(await page.locator('.hero-node[aria-pressed="true"]').count(), 1, 'exactly one theatre is selected');
+        assert.ok((await page.locator('#heroFeaturedBadge').getAttribute('href'))?.startsWith('http'), 'selected project link resolves');
+      }
     }
     if (locale === 'en' && width === 1280) {
       const frame = await page.locator('#heroCanvas').evaluate(c => c.toDataURL());

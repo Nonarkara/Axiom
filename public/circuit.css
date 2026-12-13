@@ -227,7 +227,7 @@
   display: inline-flex;
   align-items: center;
   align-self: flex-start;
-  min-height: 24px;
+  min-height: 32px;
 }
 
 .cx-bar__venue {

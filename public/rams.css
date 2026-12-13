@@ -719,10 +719,11 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 3px;
-  /* When the points run longer than the video, the caption closes the column
-     instead of leaving a hole under the poster. When the video is the taller
-     one this does nothing. */
-  margin-top: auto;
+  /* The caption belongs to the video: it sits directly under the poster at
+     every width. Pinning it to the column foot detached it from its evidence
+     by 82–174px at tablet widths (the spatial gate's dead-space finding) —
+     the empty space belongs below the media group, not between a video and
+     the words that name it. */
   font-family: var(--mono, ui-monospace, "JetBrains Mono", monospace);
 }
 
@@ -2155,12 +2156,23 @@ summary:focus-visible {
 
 /* A ruled strip of tags. Tags are labels, not a comparison: each takes its
    own width and the row packs left. Equal 1fr tracks would stretch short
-   tags to fill the row, so columns size to content instead. */
+   tags to fill the row, so columns size to content instead. The column
+   count is decided per width band — 2, then 4, then all seven on one row —
+   so a resize cannot strand a tag wherever the flex pack happened to break.
+   Seven is prime: bands with 2 or 3 rows still end with the last tag alone,
+   which is the end of the list, recorded in the spatial baseline. */
 .tags {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  justify-content: start;
   gap: 4px;
   background: transparent;
+}
+@media (min-width: 901px) {
+  .tags { grid-template-columns: repeat(4, minmax(0, max-content)); }
+}
+@media (min-width: 1280px) {
+  .tags { grid-template-columns: repeat(7, minmax(0, max-content)); }
 }
 
 .tags span {
@@ -2176,15 +2188,19 @@ summary:focus-visible {
 }
 
 /* creds chips, built-with stack */
-/* Credentials wrap at their own widths, without stretching short labels. */
+/* Four credentials in a decided 2×2: two columns divide four exactly, so the
+   flex pack's 3+1 orphan ("Visiting Lecturer · MIT" alone) cannot happen.
+   Tracks size to content and shrink with minmax(0,…) when the column narrows. */
 .chips {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  justify-content: start;
   align-items: start;
   gap: 6px;
   margin-top: 10px;
 }
 .chip {
+  overflow-wrap: anywhere;
   font-size: var(--t-label);
   font-weight: 600;
   letter-spacing: var(--tr-label);
@@ -2536,11 +2552,6 @@ summary:focus-visible {
 .pitch-steps .numbered__body { display: none; }
 .sys-cell__link { display: none; }
 
-.hero-console__item-desc,
-.hero-console__impact-desc,
-.hero-console__dna-desc,
-.hero-console__keywords-strip { display: none; }
-
 .masthead-cta {
   color: var(--ink);
   font-size: var(--t-micro);
@@ -2888,7 +2899,7 @@ summary:focus-visible {
 .cred-list li {
   font-size: var(--t-body);
   line-height: 1.45;
-  min-height: 28px;
+  min-height: 32px;
   display: flex;
   align-items: center;
 }
@@ -2899,8 +2910,9 @@ summary:focus-visible {
   text-decoration-color: var(--line-2);
   text-underline-offset: 3px;
   padding: 6px 0;
-  display: inline-block;
-  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
 }
 
 .cred-list a:hover {
@@ -3081,8 +3093,6 @@ html:not([lang="th"]) .foot-th-only { display: none; }
   .sandbox-note__tag { font-size: var(--t-label) !important; }
   .s-head__meta { font-size: var(--t-micro) !important; }
   .locale-btn { font-size: var(--t-micro) !important; min-height: 32px; padding: 6px 8px; }
-  .hero-featured-badge__kicker { font-size: var(--t-label) !important; }
-  .hero-featured-badge__event { font-size: var(--t-label) !important; }
   .hero-city-label { font-size: var(--t-label) !important; }
   .hero-node-strip-label { font-size: var(--t-label) !important; }
   .hero-node-meta { font-size: var(--t-label) !important; }
@@ -3112,8 +3122,6 @@ html:not([lang="th"]) .foot-th-only { display: none; }
   .hero-stat-label { font-size: var(--t-label) !important; }
   .hero-node-strip-label { font-size: var(--t-label) !important; }
   .hero-node-meta { font-size: var(--t-label) !important; }
-  .hero-featured-badge__kicker { font-size: var(--t-label) !important; }
-  .hero-featured-badge__event { font-size: var(--t-label) !important; }
   .hero-city-label { font-size: var(--t-label) !important; }
   .sat-hud-provider,
   .sat-hud-coord,

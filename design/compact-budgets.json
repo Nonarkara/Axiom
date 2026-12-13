@@ -1,10 +1,10 @@
 {
   "beforeCommit": "9773ae5f01a4fd8ac4e852b1411484c53b877e6b",
-  "purpose": "Bring the argument, field evidence and its next action together without shrinking type or removing content. Keep the 180px phone map window, full-width live map, canvas, all four console views and native 44px controls.",
+  "purpose": "Bring the argument, field evidence and its next action together without shrinking type or removing content. Keep the full-width live map, canvas and native 44px controls. Desktop hero ceilings were re-derived 2026-12-13: MSH B9 (map >=60% of first screen after controls, hero-journey guard) cannot coexist with the previous fixed 640/610/620px caps at a 900px viewport — 640px x 70% map width is 49.8% of a 1024x900 screen before controls. The hero floor is now 89svh by design (measured 801px at 900px viewport); ceilings carry 16px tolerance. The retired hero console is no longer exercised; visible theatre choices are.",
   "widths": {
     "390": { "maxHeights": { "hero": 1240, "why": 1980, "field": 1050, "contact": 550, "footer": 1137 }, "minMapHeight": 180 },
-    "1024": { "maxHeights": { "hero": 640, "why": 1180, "field": 700, "contact": 310, "footer": 505 }, "minMapHeight": 500 },
-    "1280": { "maxHeights": { "hero": 610, "why": 1120, "field": 550, "contact": 310, "footer": 496 }, "minMapHeight": 500 },
-    "1440": { "maxHeights": { "hero": 620, "why": 1120, "field": 550, "contact": 310, "footer": 496 }, "minMapHeight": 500 }
+    "1024": { "maxHeights": { "hero": 817, "why": 1180, "field": 700, "contact": 310, "footer": 505 }, "minMapHeight": 500 },
+    "1280": { "maxHeights": { "hero": 817, "why": 1120, "field": 550, "contact": 310, "footer": 496 }, "minMapHeight": 500 },
+    "1440": { "maxHeights": { "hero": 817, "why": 1120, "field": 550, "contact": 310, "footer": 496 }, "minMapHeight": 500 }
   }
 }
