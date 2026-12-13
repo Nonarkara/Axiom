@@ -6150,9 +6150,19 @@ function renderStaticCopy() {
     if (typeof value === 'string') node.innerHTML = renderInlineMarkup(value);
   });
 
-  document.querySelectorAll('#localeSwitch [data-locale], #localeSwitchMobile [data-locale]').forEach((btn) => {
-    btn.classList.toggle('active', btn.dataset.locale === activeLocale);
+  const languageLabel = { en: 'Language', th: 'ภาษา', zh: '语言', ko: '언어', ja: '言語', vi: 'Ngôn ngữ', ts: 'Language' }[activeLocale];
+  const desktopLanguage = document.getElementById('localeSwitch');
+  const mobileLanguage = document.getElementById('localeSwitchMobile');
+  desktopLanguage?.setAttribute('aria-label', languageLabel);
+  desktopLanguage?.querySelectorAll('[data-locale]').forEach((btn) => {
+    const selected = btn.dataset.locale === activeLocale;
+    btn.classList.toggle('active', selected);
+    btn.setAttribute('aria-pressed', String(selected));
   });
+  if (mobileLanguage) {
+    mobileLanguage.value = activeLocale;
+    mobileLanguage.setAttribute('aria-label', languageLabel);
+  }
 }
 
 function setPageLocale(locale, options = {}) {
@@ -6171,12 +6181,12 @@ function setPageLocale(locale, options = {}) {
 window.setAxiomLocale = setPageLocale;
 
 function bindLocaleSwitch() {
-  ['localeSwitch', 'localeSwitchMobile'].forEach((id) => {
-    document.getElementById(id)?.addEventListener('click', (e) => {
-      const btn = e.target instanceof HTMLElement ? e.target.closest('[data-locale]') : null;
-      if (!btn) return;
-      setPageLocale(btn.dataset.locale || 'en');
-    });
+  document.getElementById('localeSwitch')?.addEventListener('click', (e) => {
+    const btn = e.target instanceof HTMLElement ? e.target.closest('[data-locale]') : null;
+    if (btn) setPageLocale(btn.dataset.locale || 'en');
+  });
+  document.getElementById('localeSwitchMobile')?.addEventListener('change', (e) => {
+    setPageLocale(e.currentTarget.value);
   });
 }
 

@@ -52,19 +52,19 @@
   <link
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=optional"
     rel="stylesheet">
-  <link rel="stylesheet" href="rams.css?v=20261210b">
+  <link rel="stylesheet" href="rams.css?v=20261213b">
   <link rel="stylesheet" href="research.css?v=20261213a">
   <script src="research.js?v=20261125recovery1"></script>
   <script src="research-geography.js?v=20261104map1"></script>
   <script defer src="research-ui.js?v=20261210c"></script>
-  <link rel="stylesheet" href="hero.css?v=20261213a">
+  <link rel="stylesheet" href="hero.css?v=20261213b">
   <link rel="stylesheet" id="heroLeafletCss" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
   <script src="i18n-regional.js?v=20261117club1"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="footprint.js?v=20261027a"></script>
-  <script defer src="app.js?v=20261213a"></script>
+  <script defer src="app.js?v=20261213b"></script>
 
   <!-- Cloudflare Insights (skips localhost) -->
   <script>
@@ -196,15 +196,24 @@
         <a href="#press" data-i18n="navCurrent.press">Press</a>
         <a href="#credentials" data-i18n="navCurrent.credentials">Credentials</a>
       </nav>
-      <div id="localeSwitch" class="locale-switch" aria-label="Language">
+      <div id="localeSwitch" class="locale-switch" role="group" aria-label="Language">
         <button data-locale="en" class="active" aria-label="English">EN</button>
         <button data-locale="th" lang="th" aria-label="ภาษาไทย">TH</button>
         <button data-locale="zh" lang="zh-Hans" aria-label="中文（简体）">ZH</button>
-        <button data-locale="ko" aria-label="한국어">KO</button>
-        <button data-locale="ja" aria-label="日本語">JA</button>
-        <button data-locale="vi" aria-label="Tiếng Việt">VI</button>
+        <button data-locale="ko" lang="ko" aria-label="한국어">KO</button>
+        <button data-locale="ja" lang="ja" aria-label="日本語">JA</button>
+        <button data-locale="vi" lang="vi" aria-label="Tiếng Việt">VI</button>
         <button data-locale="ts" class="locale-btn--ts" aria-label="TypeScript">&lt;/&gt;</button>
       </div>
+      <select id="localeSwitchMobile" class="locale-select" aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="th" lang="th">ภาษาไทย</option>
+        <option value="zh" lang="zh-Hans">简体中文</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="vi" lang="vi">Tiếng Việt</option>
+        <option value="ts" lang="en">TypeScript</option>
+      </select>
       <a href="#contact" class="masthead-cta" data-i18n="navCurrent.cta">Work With Us</a>
     </div>
   </header>

@@ -50,14 +50,43 @@ async function selected(page, key) {
     ['bangkok', 'phuket', 'middle-east', 'southeast-asia'].includes(key) ? [key] : []);
 }
 
+async function firstScreen(page) {
+  return page.evaluate(() => {
+    const map = document.getElementById('heroMap');
+    const within = el => {
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight + 1 &&
+        r.left >= 0 && r.right <= innerWidth + 1;
+    };
+    const steps = 96;
+    let points = 0;
+    for (let y = 0; y < steps; y++) for (let x = 0; x < steps; x++) {
+      const hit = document.elementFromPoint((x + 0.5) * innerWidth / steps, (y + 0.5) * innerHeight / steps);
+      if (hit && map.contains(hit) && !hit.closest('.leaflet-control-container')) points++;
+    }
+    return {
+      share: 100 * points / (steps * steps),
+      project: within(document.getElementById('heroFeaturedBadge')),
+      contact: within(document.querySelector('.hero-actions [href="#contact"]')),
+      next: innerHeight - document.getElementById('why').getBoundingClientRect().top,
+    };
+  });
+}
+
 try {
-  for (const width of [390, 1024, 1440]) {
-    const { page, errors } = await open(width, { reducedMotion: 'reduce' });
+  for (const [width, height] of [[390, 844], [701, 768], [1024, 900], [1280, 720], [1440, 900]]) {
+    const { page, errors } = await open(width, { height, reducedMotion: 'reduce' });
     const mode = page.locator('#mapModeBtn');
     assert.equal(await mode.getAttribute('aria-pressed'), 'false');
-    if (width === 390) {
-      const link = await page.locator('#heroFeaturedBadge').boundingBox();
-      assert.ok(link.height >= 44 && link.y + link.height <= 844, 'first project action fits the phone screen');
+    const first = await firstScreen(page);
+    assert.ok(first.share >= 60 && first.project && first.contact,
+      `${width}: visible map plus both actions: ${JSON.stringify(first)}`);
+    if (width > 390) assert.ok(first.next >= 16, 'desktop shows the beginning of the next section');
+    console.log(`PASS ${width}: ${first.share.toFixed(1)}% map after controls; both actions in view`);
+    if (width === 1440) {
+      const old = await page.addStyleTag({ content: '#hero { --hero-map-width: 68%; min-height: 540px; }' });
+      assert.ok((await firstScreen(page)).share < 60, 'old desktop map extent fails the same visible-area test');
+      await old.evaluate(node => node.remove());
     }
     const pin = page.locator('[data-project="kmitl"]');
     await pin.press('Enter');

@@ -235,8 +235,10 @@ async function inspectHomepage(browser, name, contextOptions) {
   });
 
   const localeStates = [];
+  const mobileLocale = page.locator('#localeSwitchMobile');
   for (const locale of ['th', 'zh', 'ts', 'en']) {
-    await page.click(`#localeSwitch [data-locale="${locale}"]`);
+    if (await mobileLocale.isVisible()) await mobileLocale.selectOption(locale);
+    else await page.click(`#localeSwitch [data-locale="${locale}"]`);
     await page.waitForTimeout(120);
     localeStates.push(await page.evaluate((expectedLocale) => ({
       expectedLocale,

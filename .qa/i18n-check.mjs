@@ -184,43 +184,43 @@ for (const b of switchReport.buttons) {
   if (!b.active) failures.push(`the switch did not mark "${b.locale}" as the chosen language`);
 }
 if (!switchReport.hasDesktop) failures.push('the language switch is missing');
-if (switchReport.hasMobile) {
-  notes.push('there are two language switches in the markup (desktop and mobile)');
-}
+if (!switchReport.hasMobile) failures.push('the phone language picker is missing');
 
 // The switch has to be reachable on a phone, where most of the readers are.
 // A switch that exists in the markup but cannot be tapped is not a switch.
 const phone = await browser.newPage({ viewport: { width: 390, height: 844 } });
 await phone.goto(BASE, { waitUntil: 'domcontentloaded' });
 await waitForCopy(phone);
-const phoneSwitch = await phone.evaluate(() => {
-  const sw = document.getElementById('localeSwitch');
-  if (!sw) return { missing: true };
-  const r = sw.getBoundingClientRect();
-  const style = getComputedStyle(sw);
-  const buttons = [...sw.querySelectorAll('[data-locale]')].map((b) => {
-    const br = b.getBoundingClientRect();
-    return { loc: b.dataset.locale, w: Math.round(br.width), h: Math.round(br.height), visible: br.width > 0 && br.height > 0 && getComputedStyle(b).visibility !== 'hidden' };
+const picker = phone.locator('#localeSwitchMobile');
+for (const width of [320, 390, 560]) {
+  await phone.setViewportSize({ width, height: 844 });
+  const phoneSwitch = await phone.evaluate(() => {
+    const select = document.querySelector('#localeSwitchMobile');
+    const r = select?.getBoundingClientRect();
+    const desktop = document.querySelector('#localeSwitch');
+    return {
+      fits: r && r.width >= 44 && r.height >= 44 && r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth,
+      desktopHidden: desktop && !desktop.getClientRects().length,
+      options: select && Array.from(select.options, opt => opt.value),
+    };
   });
-  return {
-    missing: false,
-    inViewport: r.width > 0 && r.height > 0 && r.top < window.innerHeight && r.left < window.innerWidth && r.right > 0 && r.bottom > 0,
-    display: style.display,
-    buttons,
-  };
-});
-if (phoneSwitch.missing) failures.push('the language switch is missing on a phone');
-else {
-  if (!phoneSwitch.inViewport) failures.push('the language switch is not on the phone screen');
-  if (phoneSwitch.display === 'none') failures.push('the language switch is hidden on a phone');
-  const hidden = phoneSwitch.buttons.filter((b) => !b.visible).map((b) => b.loc);
-  if (hidden.length) failures.push(`the language switch has hidden buttons on a phone: ${hidden.join(', ')}`);
-  const tiny = phoneSwitch.buttons.filter((b) => b.visible && b.h < 20).map((b) => b.loc);
-  if (tiny.length) failures.push(`the language switch has buttons too small to read on a phone: ${tiny.join(', ')}`);
-  console.log(`phone switch            : ${phoneSwitch.buttons.length} buttons, all visible: ${phoneSwitch.buttons.every((b) => b.visible)}`);
+  if (!phoneSwitch.fits || !phoneSwitch.desktopHidden) failures.push(`phone picker does not fit as the only language control at ${width}px`);
+  if (phoneSwitch.options?.join() !== LOCALES.join()) failures.push(`phone picker options differ from the seven editions at ${width}px`);
 }
+for (const locale of LOCALES) {
+  await picker.selectOption(locale);
+  const applied = await phone.evaluate(() => document.documentElement.dataset.locale);
+  if (applied !== locale) failures.push(`phone picker did not apply ${locale} (rendered ${applied})`);
+}
+await phone.reload({ waitUntil: 'domcontentloaded' });
+await waitForCopy(phone);
+if (await picker.inputValue() !== 'ts') failures.push('phone picker did not restore the selected edition after reload');
+await phone.setViewportSize({ width: 561, height: 844 });
+if (!await picker.isHidden() || await phone.locator('#localeSwitch [data-locale="ts"]').getAttribute('aria-pressed') !== 'true') {
+  failures.push('desktop language strip did not take over with the selected edition at 561px');
+}
+console.log('phone switch            : 7 editions in one native picker');
 await phone.setViewportSize({ width: 360, height: 844 });
-await phone.locator('#localeSwitch [data-locale="ts"]').click();
 const sourceCounters = await phone.evaluate(() => [...document.querySelectorAll('.hero-stat-label')].map(el => {
   const range = document.createRange();
   range.selectNodeContents(el);

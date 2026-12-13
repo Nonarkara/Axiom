@@ -1506,13 +1506,11 @@
    an implicit grid row. Map and instruments occupy separate tracks. */
 #hero {
   --hero-display: 32px;
-  --hero-map-width: 68%;
-  /* Height constrained to compact budget at each breakpoint.
-     The map fills the hero (see #heroMap). */
+  --hero-map-width: 70%;
   max-height: calc(100svh - var(--masthead-offset, 58px));
   min-height: 540px;
   padding: 0;
-  grid-template-columns: minmax(0, 68fr) minmax(0, 32fr);
+  grid-template-columns: minmax(0, var(--hero-map-width)) minmax(0, 1fr);
   /* Three rows: tools (auto), content (max-content), brief (max-content).
      The map fills the hero (see #heroMap). */
   grid-template-rows: auto max-content max-content;
@@ -1529,7 +1527,12 @@
   #hero { max-height: calc(100svh - var(--masthead-offset, 58px)); }
 }
 @media (min-width: 701px) {
-  #hero { position: relative; max-height: none; }
+  #hero {
+    position: relative;
+    max-height: none;
+    /* 70% × 89% leaves room for controls while keeping the map over 60%. */
+    min-height: max(540px, 89svh);
+  }
 }
 
 /* Desktop compact overrides — reduce hero height to meet compact budget.
@@ -1710,6 +1713,11 @@
 @media (min-width: 701px) {
   #hero .hero-node { max-width: calc((100% - 8px) / 2); }
 }
+@media (701px <= width <= 900px) {
+  #hero { min-height: max(540px, 90svh); }
+  #hero .hero-title { font-size: var(--t-28); }
+  #hero .hero-node-meta { display: none; }
+}
 
 #hero .hero-stats { flex: 0 0 auto; align-self: start; gap: 12px; }
 #hero .hero-stat-value { font-size: var(--t-22); color: var(--ink); }
@@ -1732,17 +1740,18 @@
   #hero {
     --hero-map-width: 100%;
     grid-template-columns: minmax(0, 1fr);
-    /* Map must cover >=60% of first screen on phone (MSH B9). 60svh gives exactly 60% of viewport. */
-    grid-template-rows: 60svh max-content max-content max-content;
+    /* Leave a small allowance for the tour control and map attribution. */
+    --hero-map-height: 64svh;
+    grid-template-rows: var(--hero-map-height) max-content max-content max-content;
     grid-template-areas: 'map' 'tools' 'content' 'brief';
     min-height: 0;
     max-height: none;
     overflow: visible;
   }
-  #heroCanvas { height: 60svh; max-height: 60svh; }
+  #heroCanvas { height: var(--hero-map-height); max-height: var(--hero-map-height); }
   #heroMap { position: relative; grid-area: map; inset: auto; width: 100%; height: 100%; }
-  #hero .hero-map-space { height: 60svh; }
-  #hero .hero-content { overflow: visible; }
+  #hero .hero-map-space { height: var(--hero-map-height); }
+  #hero .hero-content { gap: 4px; overflow: visible; }
   #hero .hero-title { font-size: var(--t-24); }
   #hero .hero-copy { gap: 2px; }
   #hero .hero-subtitle { font-size: var(--t-10); line-height: 1.2; }

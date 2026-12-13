@@ -486,6 +486,20 @@ summary:focus-visible {
   background: var(--panel);
 }
 
+.locale-select {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0 8px;
+  border: 1px solid var(--line-2);
+  border-radius: 0;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: max(1rem, 16px);
+}
+
 .locale-switch button {
   appearance: none;
   background: transparent;
@@ -530,17 +544,10 @@ summary:focus-visible {
   color: var(--paper);
 }
 
-.locale-switch button:focus-visible {
+.locale-switch button:focus-visible,
+.locale-select:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
-}
-
-/* Seven buttons at 44px run 6px past a 320px screen. A dense text group may
-   be narrower: 40px wide, still 44px tall. */
-@media (max-width: 359px) {
-  .locale-switch button {
-    min-width: 40px;
-  }
 }
 
 /* ============================================================
@@ -2682,8 +2689,9 @@ summary:focus-visible {
 }
 
 @media (max-width: 560px) {
-  .masthead__inner { flex-wrap: nowrap; gap: 4px; }
-  .locale-switch button { min-width: 29px; padding-inline: 3px; }
+  .masthead__inner { flex-wrap: nowrap; gap: 4px; padding-block: 4px; }
+  #localeSwitch { display: none; }
+  .locale-select { display: block; }
   .field-band__actions, .contact .btn-row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 4px; }
   .field-band__actions .btn, .contact .btn-row .btn {
     min-width: 0;
