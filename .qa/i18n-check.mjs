@@ -215,10 +215,15 @@ for (const locale of LOCALES) {
 await phone.reload({ waitUntil: 'domcontentloaded' });
 await waitForCopy(phone);
 if (await picker.inputValue() !== 'ts') failures.push('phone picker did not restore the selected edition after reload');
+await picker.focus();
 await phone.setViewportSize({ width: 561, height: 844 });
-if (!await picker.isHidden() || await phone.locator('#localeSwitch [data-locale="ts"]').getAttribute('aria-pressed') !== 'true') {
+const selectedDesktop = phone.locator('#localeSwitch [data-locale="ts"]');
+if (!await picker.isHidden() || await selectedDesktop.getAttribute('aria-pressed') !== 'true') {
   failures.push('desktop language strip did not take over with the selected edition at 561px');
 }
+if (!await selectedDesktop.evaluate(el => el === document.activeElement)) failures.push('widening lost language focus');
+await phone.setViewportSize({ width: 560, height: 844 });
+if (!await picker.evaluate(el => el === document.activeElement)) failures.push('narrowing lost language focus');
 console.log('phone switch            : 7 editions in one native picker');
 await phone.setViewportSize({ width: 360, height: 844 });
 const sourceCounters = await phone.evaluate(() => [...document.querySelectorAll('.hero-stat-label')].map(el => {

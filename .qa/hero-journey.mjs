@@ -74,6 +74,18 @@ async function firstScreen(page) {
 }
 
 try {
+  const editions = await open(390, { reducedMotion: 'reduce' });
+  for (const locale of ['en', 'th', 'zh', 'ko', 'ja', 'vi', 'ts']) {
+    await editions.page.selectOption('#localeSwitchMobile', locale);
+    const first = await firstScreen(editions.page);
+    assert.ok(first.project && first.contact, `390 ${locale}: project and contact actions are fully in view`);
+  }
+  await editions.page.selectOption('#localeSwitchMobile', 'en');
+  await editions.page.setViewportSize({ width: 320, height: 844 });
+  assert.ok((await firstScreen(editions.page)).project, '320 English: project action stays in view');
+  console.log('PASS 390: all seven editions keep both actions in view; 320: English project action fits');
+  await editions.page.close();
+
   for (const [width, height] of [[390, 844], [701, 768], [1024, 900], [1280, 720], [1440, 900]]) {
     const { page, errors } = await open(width, { height, reducedMotion: 'reduce' });
     const mode = page.locator('#mapModeBtn');

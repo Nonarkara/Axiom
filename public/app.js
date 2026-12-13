@@ -6181,12 +6181,32 @@ function setPageLocale(locale, options = {}) {
 window.setAxiomLocale = setPageLocale;
 
 function bindLocaleSwitch() {
-  document.getElementById('localeSwitch')?.addEventListener('click', (e) => {
+  const desktop = document.getElementById('localeSwitch');
+  const mobile = document.getElementById('localeSwitchMobile');
+  desktop?.addEventListener('click', (e) => {
     const btn = e.target instanceof HTMLElement ? e.target.closest('[data-locale]') : null;
     if (btn) setPageLocale(btn.dataset.locale || 'en');
   });
-  document.getElementById('localeSwitchMobile')?.addEventListener('change', (e) => {
+  mobile?.addEventListener('change', (e) => {
     setPageLocale(e.currentTarget.value);
+  });
+  if (!desktop || !mobile) return;
+  let languageFocus = null;
+  const isLanguageControl = target => target === mobile || desktop.contains(target);
+  document.addEventListener('focusin', (e) => {
+    languageFocus = isLanguageControl(e.target) ? e.target : null;
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (!isLanguageControl(e.target)) languageFocus = null;
+  });
+  window.matchMedia('(max-width: 560px)').addEventListener('change', ({ matches }) => {
+    // CSS can remove focus before the media-query change is delivered.
+    const previous = matches ? desktop : mobile;
+    const active = document.activeElement;
+    if (!languageFocus || !previous.contains(languageFocus) ||
+        (active !== document.body && !previous.contains(active))) return;
+    const replacement = matches ? mobile : desktop.querySelector('[aria-pressed="true"]');
+    replacement?.focus({ preventScroll: true });
   });
 }
 
