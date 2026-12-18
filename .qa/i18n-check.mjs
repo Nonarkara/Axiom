@@ -221,9 +221,12 @@ const selectedDesktop = phone.locator('#localeSwitch [data-locale="ts"]');
 if (!await picker.isHidden() || await selectedDesktop.getAttribute('aria-pressed') !== 'true') {
   failures.push('desktop language strip did not take over with the selected edition at 561px');
 }
-if (!await selectedDesktop.evaluate(el => el === document.activeElement)) failures.push('widening lost language focus');
+// Chromium may acknowledge the viewport before delivering matchMedia's change event.
+const receivesFocus = selector => phone.waitForFunction(s => document.activeElement?.matches(s), selector,
+  { timeout: 1500 }).then(() => true, () => false);
+if (!await receivesFocus('#localeSwitch [data-locale="ts"]')) failures.push('widening lost language focus');
 await phone.setViewportSize({ width: 560, height: 844 });
-if (!await picker.evaluate(el => el === document.activeElement)) failures.push('narrowing lost language focus');
+if (!await receivesFocus('#localeSwitchMobile')) failures.push('narrowing lost language focus');
 console.log('phone switch            : 7 editions in one native picker');
 await phone.setViewportSize({ width: 360, height: 844 });
 const sourceCounters = await phone.evaluate(() => [...document.querySelectorAll('.hero-stat-label')].map(el => {

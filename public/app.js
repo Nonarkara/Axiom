@@ -5601,6 +5601,114 @@ if (window.AXIOM_FOOTPRINT && window.AXIOM_FOOTPRINT.copy) Object.entries(window
 
 const REGIONAL_LOCALES = new Set(['ko', 'ja', 'vi']);
 
+const pilotCopy = {
+  en: {
+    title: 'One decision. <em>Two weeks.</em>',
+    offer: 'Our founders build a working pilot with your team, using the data you have.',
+    cta: 'Tell us your decision',
+    caseLabel: 'Field evidence', caseTitle: 'How long from gauge to alert?',
+    minutes: 'min', gauge: 'Gauge reading', alert: 'Alert generated', receipt: 'Receipt not measured',
+    finding: 'Median from gauge reading to alert generation across 162 matched water-level and precursor alerts. The study did not establish whether residents received the alert.',
+    open: 'Open FloodDash', study: 'Read the preprint (PDF)',
+    cost: 'Ask us for a quote once we know the decision and the data. A pilot is not a production rollout or a support agreement.',
+    after: 'At the pilot review, decide whether to stop or scope a rollout. Agree on handover and ongoing support separately before committing.',
+    scope: 'At two weeks, you review a working pilot for one agreed decision. Production rollout and support are separate.',
+    data: 'Start with public data or approved samples. Before using internal data, agree what can be shared, who can access it, and where it will be handled. Don’t send sensitive records in the first email.',
+    dataFit: 'We check whether the data you can access is recent and detailed enough for the decision. If an essential source is missing, we flag it before proposing a pilot.',
+    contactTitle: 'Tell us your decision.',
+    reply: 'We’ll write back with a yes, a no, or a sharper question. Please leave sensitive data out of the first email.',
+    briefDecision: 'We need to decide ___.', briefSources: 'Today we rely on ___.', briefOwner: 'The person making the call is ___.',
+    subject: 'Axiom pilot brief',
+  },
+  th: {
+    title: 'หนึ่งโจทย์ <em>สองสัปดาห์</em>',
+    offer: 'ผู้ก่อตั้งกับทีมคุณสร้างระบบนำร่องจากข้อมูลที่มี',
+    cta: 'เล่าโจทย์ให้ฟัง',
+    caseLabel: 'หลักฐานภาคสนาม', caseTitle: 'จากวัดระดับน้ำถึงแจ้งเตือน ใช้เวลานานแค่ไหน?',
+    minutes: 'นาที', gauge: 'อ่านค่าระดับน้ำ', alert: 'สร้างการแจ้งเตือน', receipt: 'ไม่ได้วัดการรับแจ้ง',
+    finding: 'ค่ามัธยฐานจากการอ่านค่าระดับน้ำถึงการสร้างการแจ้งเตือน จากการเตือนระดับน้ำและสัญญาณล่วงหน้าที่จับคู่ได้ 162 ครั้ง งานวิจัยไม่ได้ยืนยันว่าประชาชนได้รับแจ้งหรือไม่',
+    open: 'เปิด FloodDash', study: 'อ่านบทความก่อนตีพิมพ์ (PDF)',
+    cost: 'ขอใบเสนอราคาได้เมื่อทราบโจทย์และข้อมูล ระบบนำร่องไม่ใช่การเปิดใช้งานเต็มรูปแบบหรือข้อตกลงดูแลระบบ',
+    after: 'เมื่อทบทวนระบบนำร่อง ให้ตัดสินใจว่าจะหยุดหรือวางขอบเขตสำหรับการใช้งานจริง ตกลงเรื่องการส่งมอบและการดูแลระยะยาวแยกกันก่อนเริ่ม',
+    scope: 'ครบสองสัปดาห์ คุณจะได้ทดลองระบบนำร่องที่ทำงานได้จริงสำหรับหนึ่งโจทย์ที่ตกลงกัน การใช้งานจริงและการดูแลระบบตกลงแยกกัน',
+    data: 'เริ่มจากข้อมูลสาธารณะหรือตัวอย่างที่ได้รับอนุญาต ก่อนใช้ข้อมูลภายใน ให้ตกลงว่าจะแชร์อะไร ใครเข้าถึงได้ และจัดการข้อมูลที่ไหน กรุณาไม่ส่งข้อมูลอ่อนไหวในอีเมลแรก',
+    dataFit: 'ผมจะดูว่าข้อมูลที่เข้าถึงได้เป็นปัจจุบันและละเอียดพอสำหรับโจทย์หรือไม่ ถ้าขาดแหล่งข้อมูลสำคัญ ผมจะแจ้งก่อนเสนอระบบนำร่อง',
+    contactTitle: 'เล่าเรื่องที่คุณต้องตัดสินใจ',
+    reply: 'ผมจะตอบว่าทำได้ ทำไม่ได้ หรือต้องถามอะไรเพิ่ม กรุณาไม่ส่งข้อมูลอ่อนไหวในอีเมลแรก',
+    briefDecision: 'เรื่องที่ต้องตัดสินใจคือ ___', briefSources: 'ข้อมูลที่ใช้ตอนนี้คือ ___', briefOwner: 'ผู้ตัดสินใจคือ ___',
+    subject: 'โจทย์ระบบนำร่อง Axiom',
+  },
+  zh: {
+    title: '一个决策，<em>两周。</em>', offer: '创始人与你的团队一起，用现有数据做出可运行的试点。', cta: '告诉我们你的决策',
+    caseLabel: '实地证据', caseTitle: '从水位读数到生成预警需要多久？',
+    minutes: '分钟', gauge: '水位读数', alert: '生成预警', receipt: '未测量接收情况',
+    finding: '162 条匹配的水位及前兆预警中，从水位读数到生成预警的用时中位数。研究未确定居民是否收到预警。',
+    open: '打开 FloodDash', study: '阅读预印本（PDF）',
+    cost: '明确决策和数据后，可向我们询价。试点不等于正式上线或支持协议。',
+    after: '评审试点后，决定是停止还是商定上线范围。承诺上线前，另行约定交接和后续支持。',
+    scope: '两周后，评审针对一项约定决策的可运行试点。正式上线和支持另行约定。',
+    data: '先使用公开数据或获准使用的样本。使用内部数据前，约定可共享的范围、访问权限和处理地点。首次来信请勿附上敏感数据。',
+    dataFit: '我们会核对可访问的数据是否够新、够细，能否支持这项决策。如果缺少关键来源，会在提出试点方案前说明。',
+    contactTitle: '告诉我们你需要做什么决策。',
+    reply: '我们会回复是否可行，或进一步确认问题。首次来信请勿附上敏感数据。',
+    briefDecision: '我们需要决定 ___。', briefSources: '目前我们依赖 ___。', briefOwner: '负责决策的是 ___。',
+    subject: 'Axiom 试点需求',
+  },
+  ko: {
+    title: '하나의 결정, <em>2주.</em>', offer: '창업자가 팀과 함께 보유 데이터로 작동하는 시범 시스템을 만듭니다.', cta: '결정 과제 알려주기',
+    caseLabel: '현장 근거', caseTitle: '수위 측정에서 경보 생성까지 얼마나 걸릴까?',
+    minutes: '분', gauge: '수위 측정', alert: '경보 생성', receipt: '수신 여부는 미측정',
+    finding: '측정값과 짝이 맞는 수위·전조 경보 162건에서 수위 측정부터 경보 생성까지 걸린 시간의 중앙값입니다. 주민의 경보 수신 여부는 확인하지 않았습니다.',
+    open: 'FloodDash 열기', study: '프리프린트 읽기 (PDF)',
+    cost: '결정 과제와 데이터를 확인한 뒤 견적을 문의하세요. 시범 구축은 정식 운영이나 지원 계약이 아닙니다.',
+    after: '시범 결과를 검토한 뒤 중단할지, 정식 도입 범위를 정할지 결정합니다. 인수인계와 후속 지원은 별도로 합의합니다.',
+    scope: '2주 뒤, 합의한 하나의 결정을 위한 시범 시스템을 검토합니다. 정식 도입과 지원은 별도입니다.',
+    data: '공개 데이터나 승인된 표본으로 시작합니다. 내부 데이터를 쓰기 전 공유 범위, 접근 권한, 처리 장소를 합의합니다. 첫 메일에는 민감한 데이터를 넣지 마세요.',
+    dataFit: '접근 가능한 데이터가 결정을 내리기에 충분히 최신이고 상세한지 확인합니다. 필수 자료가 없으면 시범 구축을 제안하기 전에 알려드립니다.',
+    contactTitle: '어떤 결정이 필요한지 알려주세요.',
+    reply: '가능 여부를 답하거나 더 구체적인 질문을 드리겠습니다. 첫 메일에는 민감한 데이터를 넣지 마세요.',
+    briefDecision: '결정할 일은 ___입니다.', briefSources: '현재 참고하는 자료는 ___입니다.', briefOwner: '결정권자는 ___입니다.',
+    subject: 'Axiom 시범 구축 문의',
+  },
+  ja: {
+    title: 'ひとつの判断。<em>2週間。</em>', offer: '創業者が現場のチームと、手元のデータで動く試験システムを作ります。', cta: '判断の課題を伝える',
+    caseLabel: '現場の検証', caseTitle: '水位の観測から警報の生成まで何分か？',
+    minutes: '分', gauge: '水位の観測', alert: '警報の生成', receipt: '受信は未測定',
+    finding: '照合できた162件の水位・前兆警報について、水位の観測から警報生成までの中央値。住民が警報を受信したかは確認していません。',
+    open: 'FloodDash を開く', study: 'プレプリントを読む（PDF）',
+    cost: '判断の課題とデータを確認したうえで、お見積りをご相談ください。試験導入は本番稼働や保守契約とは異なります。',
+    after: '試験結果を確認し、終了するか、本番導入の範囲を決めます。導入前に引き継ぎと継続支援を別途合意します。',
+    scope: '2週間後、合意したひとつの判断に使える試験システムを確認します。本番導入と保守は別途ご相談ください。',
+    data: '公開データまたは承認済みのサンプルから始めます。内部データの利用前に、共有範囲、アクセス権、取り扱い場所を合意します。最初のメールに機密データは含めないでください。',
+    dataFit: '利用できるデータが判断に必要な鮮度と粒度を満たすか確認します。不可欠な情報源がなければ、試験導入を提案する前にお伝えします。',
+    contactTitle: 'どんな判断が必要か教えてください。',
+    reply: '対応の可否、または確認したい点をお返しします。最初のメールには機密データを含めないでください。',
+    briefDecision: '判断したいことは ___。', briefSources: 'いま使っている情報は ___。', briefOwner: '判断する担当者は ___。',
+    subject: 'Axiom 試験導入の相談',
+  },
+  vi: {
+    title: 'Một quyết định. <em>Hai tuần.</em>', offer: 'Nhà sáng lập cùng đội ngũ của bạn làm hệ thống thử nghiệm chạy được trên dữ liệu sẵn có.', cta: 'Nêu quyết định của bạn',
+    caseLabel: 'Bằng chứng thực địa', caseTitle: 'Từ số đo mực nước đến cảnh báo mất bao lâu?',
+    minutes: 'phút', gauge: 'Số đo mực nước', alert: 'Cảnh báo được tạo', receipt: 'Chưa đo việc nhận tin',
+    finding: 'Thời gian trung vị từ số đo đến lúc tạo cảnh báo, trên 162 cảnh báo mực nước và dấu hiệu báo trước ghép được với số đo. Nghiên cứu không xác định người dân có nhận được cảnh báo hay không.',
+    open: 'Mở FloodDash', study: 'Đọc bản tiền ấn phẩm (PDF)',
+    cost: 'Hãy hỏi báo giá khi đã rõ quyết định và dữ liệu. Thử nghiệm không phải là triển khai chính thức hay thỏa thuận hỗ trợ.',
+    after: 'Khi đánh giá thử nghiệm, hãy quyết định dừng hay xác định phạm vi triển khai. Thống nhất riêng việc bàn giao và hỗ trợ trước khi cam kết.',
+    scope: 'Sau hai tuần, bạn xem hệ thống thử nghiệm cho một quyết định đã thống nhất. Triển khai chính thức và hỗ trợ được thỏa thuận riêng.',
+    data: 'Bắt đầu với dữ liệu công khai hoặc mẫu đã được duyệt. Trước khi dùng dữ liệu nội bộ, thống nhất phạm vi chia sẻ, quyền truy cập và nơi xử lý. Đừng gửi hồ sơ nhạy cảm trong email đầu tiên.',
+    dataFit: 'Chúng tôi kiểm tra dữ liệu bạn truy cập được có đủ mới và đủ chi tiết cho quyết định hay không. Nếu thiếu nguồn thiết yếu, chúng tôi sẽ báo trước khi đề xuất thử nghiệm.',
+    contactTitle: 'Cho chúng tôi biết bạn cần quyết định gì.',
+    reply: 'Chúng tôi sẽ trả lời có làm được không hoặc hỏi rõ hơn. Đừng gửi dữ liệu nhạy cảm trong email đầu tiên.',
+    briefDecision: 'Chúng tôi cần quyết định ___.', briefSources: 'Hiện chúng tôi dựa vào ___.', briefOwner: 'Người ra quyết định là ___.',
+    subject: 'Yêu cầu thử nghiệm Axiom',
+  },
+};
+
+Object.entries(pilotCopy).forEach(([locale, pilot]) => {
+  uiCopy[locale].pilot = pilot;
+});
+uiCopy.ts.pilot = pilotCopy.en;
+
 // One tab title per locale. Kept out of the uiCopy tables on purpose: it is
 // keyed BY locale, not contained in one, and putting it inside them would mean
 // seven tables each carrying seven titles.
@@ -5767,6 +5875,13 @@ function renderStaticCopy() {
     const value = lookup(node.getAttribute('data-i18n-html'));
     if (typeof value === 'string') node.innerHTML = renderInlineMarkup(value);
   });
+
+  const pilotEmail = document.getElementById('pilot-email');
+  if (pilotEmail) {
+    const body = ['briefDecision', 'briefSources', 'briefOwner'].map(key => lookup('pilot.' + key)).join('\r\n');
+    pilotEmail.href = 'mailto:non@nonarkara.org?subject=' + encodeURIComponent(lookup('pilot.subject')) +
+      '&body=' + encodeURIComponent(body);
+  }
 
   const languageLabel = { en: 'Language', th: 'ภาษา', zh: '语言', ko: '언어', ja: '言語', vi: 'Ngôn ngữ', ts: 'Language' }[activeLocale];
   const desktopLanguage = document.getElementById('localeSwitch');

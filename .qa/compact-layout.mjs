@@ -41,9 +41,9 @@ const measure = () => {
       for (let i = 3; i < pixels.length; i += 4) if (pixels[i]) { painted = true; break; }
       return { width: c.width, height: c.height, painted };
     })(),
-    copy: text('#why [data-i18n], #groundTruth [data-i18n], #contact [data-i18n]'),
-    font: getComputedStyle(document.querySelector('#why .t-body-2')).fontSize,
-    targets: [...document.querySelectorAll('.hero-actions .btn, .hero-node, #mapModeBtn, #why .btn, #groundTruth .btn, .field-band__play-btn, #contact .btn')].filter(e => e.getBoundingClientRect().width).map(e => ({ text: e.textContent.trim(), height: e.getBoundingClientRect().height })),
+    pilot: !!document.querySelector('.pilot-case'),
+    font: getComputedStyle(document.querySelector('.pilot-figure figcaption, #why .t-body-2')).fontSize,
+    targets: [...document.querySelectorAll('.hero-actions .btn, .hero-node, #mapModeBtn, #why .btn, .pilot-links a, .pilot-exit a, #groundTruth .btn, .field-band__play-btn, #contact .btn')].filter(e => e.getBoundingClientRect().width).map(e => ({ text: e.textContent.trim(), height: e.getBoundingClientRect().height })),
     overflow: document.documentElement.scrollWidth - innerWidth
   };
 };
@@ -78,7 +78,7 @@ try {
       await page.evaluate(mode => {
         const next = key => document.querySelector('[data-i18n="pitch.' + key + '"]').nextElementSibling;
         next('howLabel').classList.add('pitch-steps');
-        const faq = next('faqLabel');
+        const faq = document.querySelector('[data-i18n="pitch.faqLabel"]').closest('summary').nextElementSibling;
         faq.classList.add('pitch-faq');
         if (mode === 'prototype-b') {
           const items = [...faq.children];
@@ -123,12 +123,12 @@ try {
       if (m.nodes.length < 4) violations.push('theatre choices missing');
       if (width === 390 && m.mapWindow.height < 180) violations.push('operating map window shrank');
       if (m.map.height < b.minMapHeight) violations.push('map too small');
-      // Baseline earned content (from beforeCommit): 75 systems, 20 pins, canvas painted, 64 copy, 8 FAQ.
-      // Current catalogue has 86 systems; copy count may vary with i18n. Check minimums.
-      if (m.systems < 75 || m.pins < 20 || !m.canvas.painted || m.copy.length < 50 || m.faq.length < 8) violations.push('earned content missing');
+      // Preserve systems, map pins, canvas and the eight process/FAQ rows.
+      // The pilot's case and contact content have their own task assertions.
+      if (m.systems < 75 || m.pins < 20 || !m.canvas.painted || m.faq.length < 8) violations.push('earned content missing');
       if (m.nodes.some(h => h < 44)) violations.push('theatre target below 44px');
       if (m.targets.some(t => t.height < 44)) violations.push('an affected control is below 44px');
-      if (m.font !== '13px') violations.push('body type changed');
+      if (Number.parseFloat(m.font) < (m.pilot ? 14 : 13)) violations.push('body type shrank');
       if (m.overflow > 0 || errors.length) violations.push('overflow or runtime error');
       m.violations = violations;
       if (violations.length) failures.push({ width, locale, violations });

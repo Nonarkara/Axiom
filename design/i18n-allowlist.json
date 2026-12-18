@@ -11,17 +11,13 @@
       "teamContent.pb2org": "Three organisations' names.",
       "teamContent.pb2for": "The title of a published handbook.",
       "teamContent.pb5org": "Two organisations' names.",
-      "credentialsSect.t2i5": "The name of a standards framework.",
-      "pitch.vsUsTitle": "The brand.",
-      "pitch.r1lbl": "A system's name."
+      "credentialsSect.t2i5": "The name of a standards framework."
     },
     "zh": {
       "cx.leap.v1": "The project's name.",
       "panels.ikigai.name": "The system's name.",
       "teamContent.pb5org": "Two organisations' names.",
-      "credentialsSect.t2i5": "The name of a standards framework.",
-      "pitch.vsUsTitle": "The brand.",
-      "pitch.r1lbl": "A system's name."
+      "credentialsSect.t2i5": "The name of a standards framework."
     },
     "ko": {
       "panels.ikigai.name": "The system's name.",
@@ -31,9 +27,7 @@
       "teamContent.pb5org": "Two organisations' names.",
       "credentialsSect.address": "The registered address, which stays as it is registered.",
       "credentialsSect.capital": "A currency amount.",
-      "credentialsSect.t2i5": "The name of a standards framework.",
-      "pitch.vsUsTitle": "The brand.",
-      "pitch.r1lbl": "A system's name."
+      "credentialsSect.t2i5": "The name of a standards framework."
     },
     "ja": {
       "cx.leap.v1": "The project's name. ko transliterates it (오빗럴); Japanese keeps the name as it is written.",
@@ -44,9 +38,7 @@
       "teamContent.pb5org": "Two organisations' names.",
       "credentialsSect.address": "The registered address, which stays as it is registered.",
       "credentialsSect.capital": "A currency amount.",
-      "credentialsSect.t2i5": "The name of a standards framework.",
-      "pitch.vsUsTitle": "The brand.",
-      "pitch.r1lbl": "A system's name."
+      "credentialsSect.t2i5": "The name of a standards framework."
     },
     "vi": {
       "cats.c43": "'Podcast' is the word Vietnamese uses.",
@@ -64,9 +56,7 @@
       "teamContent.pb5org": "Two organisations' names.",
       "credentialsSect.address": "The registered address, which stays as it is registered.",
       "credentialsSect.capital": "A currency amount.",
-      "credentialsSect.t2i5": "The name of a standards framework.",
-      "pitch.vsUsTitle": "The brand.",
-      "pitch.r1lbl": "A system's name."
+      "credentialsSect.t2i5": "The name of a standards framework."
     }
   }
 }
