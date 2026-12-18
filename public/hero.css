@@ -1263,3 +1263,18 @@
   max-height: none;
 }
 #hero.hero--map-unavailable :is(#heroMap, #heroCanvas, .hero-map-space, #mapMode) { display: none; }
+
+/* The map owns the scale. The offer is its short, two-line exit label. */
+#hero .hero-title[data-i18n-html="pilot.title"] { font-size: var(--t-36); letter-spacing: 0; }
+#hero .hero-title[data-i18n-html="pilot.title"] em { display: block; }
+@media (min-width: 1440px) {
+  #hero .hero-title[data-i18n-html="pilot.title"] { font-size: var(--t-48); }
+}
+@media (701px <= width <= 900px) {
+  #hero .hero-title[data-i18n-html="pilot.title"] { font-size: var(--t-28); }
+}
+@media (max-width: 700px) {
+  #hero .hero-title[data-i18n-html="pilot.title"] { font-size: var(--t-22); }
+  #hero .hero-title[data-i18n-html="pilot.title"] em { display: inline; }
+  #hero .hero-subtitle[data-i18n="pilot.offer"] { font-size: var(--t-12); }
+}
